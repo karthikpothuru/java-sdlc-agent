@@ -1,0 +1,1389 @@
+{
+  "P01": {
+    "title": "P01 execution sequence",
+    "lanes": [
+      "Developer",
+      "Copilot host / tools",
+      "SDLC Orchestrator",
+      "Skills / workflow",
+      "Context / run ledger"
+    ],
+    "steps": [
+      [
+        0,
+        2,
+        "Supply trusted start parameters and finite budget"
+      ],
+      [
+        2,
+        1,
+        "Check authorised root and ignored storage"
+      ],
+      [
+        2,
+        3,
+        "Resolve exact governance profile before bootstrap"
+      ],
+      [
+        2,
+        4,
+        "Create verified BOOTSTRAP in unused run directory"
+      ],
+      [
+        2,
+        4,
+        "Validate prerequisites and persist P01 entry"
+      ],
+      [
+        2,
+        4,
+        "Verify intent before any monitored readiness probe"
+      ],
+      [
+        2,
+        1,
+        "Inspect available Git, JDK and wrapper facts"
+      ],
+      [
+        1,
+        2,
+        "Return observed availability and scope evidence"
+      ],
+      [
+        2,
+        4,
+        "Verify readiness and persist P01 exit"
+      ],
+      [
+        2,
+        0,
+        "Report P01 result or precise blocker"
+      ]
+    ],
+    "note": "Minimum root/storage preflight precedes bootstrap. Post-bootstrap monitored probes require verified intent."
+  },
+  "P01-activity": {
+    "title": "P01 decisions and activities",
+    "activities": [
+      "Root and story bound",
+      "Profile and budget verified",
+      "Unused run bootstrapped",
+      "Capability preflight",
+      "P01 PASSED"
+    ],
+    "note": "Gate: Profile and readiness proof, memory controls and exact baseline evidence. See the phase entry, exit and recovery sections for conditional outcomes.",
+    "decision": [
+      "Validate pinned root, profile and protected storage",
+      "Trusted prerequisites verified?",
+      "Bootstrap verified run and enter P01",
+      "Pause or block before story dispatch"
+    ]
+  },
+  "P02": {
+    "title": "P02 execution sequence",
+    "lanes": [
+      "Developer",
+      "Copilot host / tools",
+      "SDLC Orchestrator",
+      "Role / skills",
+      "Context / run ledger"
+    ],
+    "steps": [
+      [
+        0,
+        2,
+        "Supply approved source or trusted clarification"
+      ],
+      [
+        2,
+        1,
+        "Verify approved source, connector and policy"
+      ],
+      [
+        2,
+        4,
+        "Verify current checkpoint and P02 entry"
+      ],
+      [
+        2,
+        3,
+        "Load exact Jira retrieval and requirements contracts"
+      ],
+      [
+        2,
+        4,
+        "Reserve and checkpoint each monitored read"
+      ],
+      [
+        2,
+        1,
+        "Resolve cloud ID and read exact issue if live"
+      ],
+      [
+        1,
+        2,
+        "Return approved evidence or classified failure"
+      ],
+      [
+        2,
+        3,
+        "Normalize criteria from verified returned evidence"
+      ],
+      [
+        2,
+        4,
+        "Record receipts and select verified revision for 01/08"
+      ],
+      [
+        2,
+        0,
+        "Report selection or the precise unresolved gap"
+      ]
+    ],
+    "note": "For monitored dispatch verify current authority and INTENT first. The orchestrator writes shared state and verifies any exit."
+  },
+  "P02-activity": {
+    "title": "P02 decisions and activities",
+    "activities": [
+      "Verify governed source",
+      "Resolve exact issue identity",
+      "Retrieve and sanitize",
+      "Select complete revision or block"
+    ],
+    "note": "Gate: Source and scope, ambiguity resolution, criteria and independent enforcement. See the phase entry, exit and recovery sections for conditional outcomes.",
+    "decision": [
+      "Verify permitted source and normalize current story",
+      "Source and mandatory criteria verified?",
+      "Select immutable R1 and link 01/08",
+      "Classify failure or request clarification"
+    ]
+  },
+  "P03": {
+    "title": "P03 execution sequence",
+    "lanes": [
+      "Developer",
+      "Copilot host / tools",
+      "SDLC Orchestrator",
+      "Role / skills",
+      "Context / run ledger"
+    ],
+    "steps": [
+      [
+        0,
+        2,
+        "Confirm target product and repository"
+      ],
+      [
+        2,
+        1,
+        "Read approved Git status and base"
+      ],
+      [
+        2,
+        4,
+        "Reconcile evidence and verify phase entry"
+      ],
+      [
+        2,
+        3,
+        "Apply repository analysis to bounded source"
+      ],
+      [
+        2,
+        4,
+        "Record observed SHA and workspace evidence"
+      ],
+      [
+        2,
+        1,
+        "Inspect approved module and build manifests"
+      ],
+      [
+        1,
+        2,
+        "Return 02 candidate and alignment evidence"
+      ],
+      [
+        3,
+        2,
+        "Return scoped analysis and evidence"
+      ],
+      [
+        2,
+        4,
+        "Validate root, product and module match"
+      ],
+      [
+        2,
+        0,
+        "Report phase result, next action or blocker"
+      ]
+    ],
+    "note": "For monitored dispatch verify current authority and INTENT first. The orchestrator writes shared state and verifies any exit."
+  },
+  "P03-activity": {
+    "title": "P03 decisions and activities",
+    "activities": [
+      "Pin repository and pre-state",
+      "Inspect approved build and source",
+      "Compare product/module",
+      "Record alignment or block"
+    ],
+    "note": "Gate: Pinned evidence and positive product/module alignment. See the phase entry, exit and recovery sections for conditional outcomes.",
+    "decision": [
+      "Compare pinned repository and module to Jira scope",
+      "Positive repository alignment?",
+      "Write 02 and verify scope evidence",
+      "Record REPOSITORY_MISMATCH or blocker"
+    ]
+  },
+  "P04": {
+    "title": "P04 execution sequence",
+    "lanes": [
+      "Developer",
+      "Copilot host / tools",
+      "SDLC Orchestrator",
+      "Role / skills",
+      "Context / run ledger"
+    ],
+    "steps": [
+      [
+        0,
+        2,
+        "Confirm affected behavior boundary"
+      ],
+      [
+        2,
+        1,
+        "Resolve baseline-scoped file references"
+      ],
+      [
+        2,
+        4,
+        "Reconcile evidence and verify phase entry"
+      ],
+      [
+        2,
+        3,
+        "Trace criteria to callers, data and tests"
+      ],
+      [
+        2,
+        4,
+        "Record candidate scope and evidence"
+      ],
+      [
+        2,
+        1,
+        "Read approved source and counterpart tests"
+      ],
+      [
+        1,
+        2,
+        "Return component impact and exclusions"
+      ],
+      [
+        3,
+        2,
+        "Return scoped analysis and evidence"
+      ],
+      [
+        2,
+        4,
+        "Validate 03 boundaries or flag uncertainty"
+      ],
+      [
+        2,
+        0,
+        "Report phase result, next action or blocker"
+      ]
+    ],
+    "note": "Validate current read scope and evidence. The orchestrator writes shared state and verifies any exit."
+  },
+  "P04-activity": {
+    "title": "P04 decisions and activities",
+    "activities": [
+      "Trace criteria",
+      "Find callers and tests",
+      "Record direct effects and invariants",
+      "Inspect excluded scope"
+    ],
+    "note": "Gate: Criterion-to-component and regression evidence; scope independently justified. See the phase entry, exit and recovery sections for conditional outcomes."
+  },
+  "P05": {
+    "title": "P05 execution sequence",
+    "lanes": [
+      "Developer",
+      "Copilot host / tools",
+      "SDLC Orchestrator",
+      "Role / skills",
+      "Context / run ledger"
+    ],
+    "steps": [
+      [
+        0,
+        2,
+        "Clarify behavior and interface constraints"
+      ],
+      [
+        2,
+        1,
+        "Verify current impact and selected revision"
+      ],
+      [
+        2,
+        4,
+        "Reconcile evidence and verify phase entry"
+      ],
+      [
+        2,
+        3,
+        "Apply HLD and LLD to bounded evidence"
+      ],
+      [
+        2,
+        4,
+        "Record context and design decisions"
+      ],
+      [
+        2,
+        1,
+        "Read allowed symbols and conventions"
+      ],
+      [
+        1,
+        2,
+        "Return designs, risks and criterion links"
+      ],
+      [
+        3,
+        2,
+        "Return scoped analysis and evidence"
+      ],
+      [
+        2,
+        4,
+        "Verify 04/05 and update 08"
+      ],
+      [
+        2,
+        0,
+        "Report phase result, next action or blocker"
+      ]
+    ],
+    "note": "Validate current read scope and evidence. The orchestrator writes shared state and verifies any exit."
+  },
+  "P05-activity": {
+    "title": "P05 decisions and activities",
+    "activities": [
+      "Confirm impact",
+      "Choose HLD boundary",
+      "Specify behavior and errors in LLD",
+      "Link criteria"
+    ],
+    "note": "Gate: HLD component fit, LLD behavior/errors/compatibility and criterion coverage. See the phase entry, exit and recovery sections for conditional outcomes."
+  },
+  "P06": {
+    "title": "P06 execution sequence",
+    "lanes": [
+      "Developer",
+      "Copilot host / tools",
+      "SDLC Orchestrator",
+      "Role / skills",
+      "Context / run ledger"
+    ],
+    "steps": [
+      [
+        0,
+        2,
+        "Confirm candidate paths and operation boundary"
+      ],
+      [
+        2,
+        1,
+        "Verify aligned base and current design"
+      ],
+      [
+        2,
+        4,
+        "Reconcile evidence and verify phase entry"
+      ],
+      [
+        2,
+        3,
+        "Prepare ordered implementation and tests"
+      ],
+      [
+        2,
+        4,
+        "Record proposed scope revision S1"
+      ],
+      [
+        2,
+        1,
+        "Read build/branch conventions as approved"
+      ],
+      [
+        1,
+        2,
+        "Return 06 and separate approval needs"
+      ],
+      [
+        3,
+        2,
+        "Return scoped analysis and evidence"
+      ],
+      [
+        2,
+        4,
+        "Verify bounded plan for P07"
+      ],
+      [
+        2,
+        0,
+        "Report phase result, next action or blocker"
+      ]
+    ],
+    "note": "Validate current read scope and evidence. The orchestrator writes shared state and verifies any exit."
+  },
+  "P06-activity": {
+    "title": "P06 decisions and activities",
+    "activities": [
+      "Order LLD changes",
+      "Bind paths and commands",
+      "Identify separate approvals",
+      "Freeze plan S1"
+    ],
+    "note": "Gate: Plan and report clarity, bounded paths and proposed commands. See the phase entry, exit and recovery sections for conditional outcomes."
+  },
+  "P07": {
+    "title": "P07 execution sequence",
+    "lanes": [
+      "Developer",
+      "Copilot host / tools",
+      "SDLC Orchestrator",
+      "Role / skills",
+      "Context / run ledger"
+    ],
+    "steps": [
+      [
+        0,
+        2,
+        "Confirm test evidence needs and runner scope"
+      ],
+      [
+        2,
+        1,
+        "Verify 06 and selected criteria"
+      ],
+      [
+        2,
+        4,
+        "Reconcile evidence and verify phase entry"
+      ],
+      [
+        2,
+        3,
+        "Plan normal, invalid, boundary and regressions"
+      ],
+      [
+        2,
+        4,
+        "Record planned IDs and links"
+      ],
+      [
+        2,
+        1,
+        "Read fixtures and approved command descriptions"
+      ],
+      [
+        1,
+        2,
+        "Return 07 and planned 08 coverage"
+      ],
+      [
+        3,
+        2,
+        "Return scoped analysis and evidence"
+      ],
+      [
+        2,
+        4,
+        "Gate P08 or record READ_ONLY scope complete"
+      ],
+      [
+        2,
+        0,
+        "Report phase result, next action or blocker"
+      ]
+    ],
+    "note": "Validate current read scope and evidence. The orchestrator writes shared state and verifies any exit."
+  },
+  "P07-activity": {
+    "title": "P07 decisions and activities",
+    "activities": [
+      "Select cases",
+      "Assign test IDs and required commands",
+      "Link each criterion",
+      "Continue if eligible; stop READ_ONLY after P07"
+    ],
+    "note": "Gate: Criteria mapping, changed-behavior coverage and report route. See the phase entry, exit and recovery sections for conditional outcomes."
+  },
+  "P08": {
+    "title": "P08 execution sequence",
+    "lanes": [
+      "Developer",
+      "Copilot host / tools",
+      "SDLC Orchestrator",
+      "Skills / workflow",
+      "Context / run ledger"
+    ],
+    "steps": [
+      [
+        0,
+        2,
+        "Provide trusted envelope or uncovered approval"
+      ],
+      [
+        2,
+        1,
+        "Verify independent decision provenance"
+      ],
+      [
+        2,
+        4,
+        "Reconcile evidence and verify phase entry"
+      ],
+      [
+        2,
+        3,
+        "Compare exact plan to authorization rules"
+      ],
+      [
+        2,
+        4,
+        "Record coverage, expiry and pending items"
+      ],
+      [
+        2,
+        1,
+        "Distinguish future tool consent"
+      ],
+      [
+        1,
+        2,
+        "Return verified permission evidence"
+      ],
+      [
+        3,
+        2,
+        "Return observations for exit gate"
+      ],
+      [
+        2,
+        4,
+        "Verify 10 and gate actual P09–P12 scope"
+      ],
+      [
+        2,
+        0,
+        "Report phase result, next action or blocker"
+      ]
+    ],
+    "note": "Validate current read scope and evidence. The orchestrator writes shared state and verifies any exit."
+  },
+  "P08-activity": {
+    "title": "P08 decisions and activities",
+    "activities": [
+      "Compare plan to envelope",
+      "Covered: register",
+      "Uncovered: pause for decision",
+      "Verify scope before exit"
+    ],
+    "note": "Gate: Valid approval coverage and evidence; unauthorized operations override score. See the phase entry, exit and recovery sections for conditional outcomes.",
+    "decision": [
+      "Compare exact plan and current envelope",
+      "Every required item covered?",
+      "Record 10, recheck validity, pass P08",
+      "Ask only for uncovered decisions or block"
+    ]
+  },
+  "P09": {
+    "title": "P09 execution sequence",
+    "lanes": [
+      "Developer",
+      "Copilot host / tools",
+      "SDLC Orchestrator",
+      "Skills / workflow",
+      "Context / run ledger"
+    ],
+    "steps": [
+      [
+        0,
+        2,
+        "Approve exact branch or isolation"
+      ],
+      [
+        2,
+        1,
+        "Verify current branch, root, SHA and status"
+      ],
+      [
+        2,
+        4,
+        "Reconcile evidence and verify phase entry"
+      ],
+      [
+        2,
+        3,
+        "Apply Git operations and isolation policy"
+      ],
+      [
+        2,
+        4,
+        "Persist approved branch intent"
+      ],
+      [
+        2,
+        1,
+        "Create/switch or inspect existing effect"
+      ],
+      [
+        1,
+        2,
+        "Observe branch/HEAD/ownership postcondition"
+      ],
+      [
+        3,
+        2,
+        "Return observations for exit gate"
+      ],
+      [
+        2,
+        4,
+        "Record outcome once and verify P09 exit"
+      ],
+      [
+        2,
+        0,
+        "Report phase result, next action or blocker"
+      ]
+    ],
+    "note": "For monitored dispatch verify current authority and INTENT first. The orchestrator writes shared state and verifies any exit."
+  },
+  "P09-activity": {
+    "title": "P09 decisions and activities",
+    "activities": [
+      "Check branch and worktree",
+      "Reuse verified outcome or record intent",
+      "Create/switch",
+      "Check postcondition"
+    ],
+    "note": "Gate: Branch/ref/ownership postcondition; no duplicate Git mutation. See the phase entry, exit and recovery sections for conditional outcomes.",
+    "decision": [
+      "Verify root, base, branch and owning worktree",
+      "Does a trusted prior effect already match?",
+      "Adopt original outcome without replay",
+      "If safe and approved, intent then create"
+    ]
+  },
+  "P10": {
+    "title": "P10 execution sequence",
+    "lanes": [
+      "Developer",
+      "Copilot host / tools",
+      "SDLC Orchestrator",
+      "Role / skills",
+      "Context / run ledger"
+    ],
+    "steps": [
+      [
+        0,
+        2,
+        "Approve exact production path and behavior"
+      ],
+      [
+        2,
+        1,
+        "Verify current branch and approved diff boundary"
+      ],
+      [
+        2,
+        4,
+        "Reconcile evidence and verify phase entry"
+      ],
+      [
+        2,
+        3,
+        "Load java-development and LLD"
+      ],
+      [
+        2,
+        4,
+        "Persist verified edit intent and scope"
+      ],
+      [
+        2,
+        1,
+        "Apply only approved production edits"
+      ],
+      [
+        1,
+        2,
+        "Observe path/symbol diff and postcondition"
+      ],
+      [
+        3,
+        2,
+        "Return scoped analysis and evidence"
+      ],
+      [
+        2,
+        4,
+        "Update 15/08 and confirm scoped exit"
+      ],
+      [
+        2,
+        0,
+        "Report phase result, next action or blocker"
+      ]
+    ],
+    "note": "For monitored dispatch verify current authority and INTENT first. The orchestrator writes shared state and verifies any exit."
+  },
+  "P10-activity": {
+    "title": "P10 decisions and activities",
+    "activities": [
+      "Verify production scope and design",
+      "Persist edit intent",
+      "Implement",
+      "Inspect actual scoped diff"
+    ],
+    "note": "Gate: Behavior and code quality within exact scope, diff evidence. See the phase entry, exit and recovery sections for conditional outcomes."
+  },
+  "P11": {
+    "title": "P11 execution sequence",
+    "lanes": [
+      "Developer",
+      "Copilot host / tools",
+      "SDLC Orchestrator",
+      "Role / skills",
+      "Context / run ledger"
+    ],
+    "steps": [
+      [
+        0,
+        2,
+        "Approve bounded test paths"
+      ],
+      [
+        2,
+        1,
+        "Verify feature branch and fixture conventions"
+      ],
+      [
+        2,
+        4,
+        "Reconcile evidence and verify phase entry"
+      ],
+      [
+        2,
+        3,
+        "Create planned cases with JUnit skills"
+      ],
+      [
+        2,
+        4,
+        "Persist verified test edit intent"
+      ],
+      [
+        2,
+        1,
+        "Edit approved test file and inspect symbols"
+      ],
+      [
+        1,
+        2,
+        "Return assertions and mapping evidence"
+      ],
+      [
+        3,
+        2,
+        "Return scoped analysis and evidence"
+      ],
+      [
+        2,
+        4,
+        "Record actual edit and planned verification"
+      ],
+      [
+        2,
+        0,
+        "Report phase result, next action or blocker"
+      ]
+    ],
+    "note": "For monitored dispatch verify current authority and INTENT first. The orchestrator writes shared state and verifies any exit."
+  },
+  "P11-activity": {
+    "title": "P11 decisions and activities",
+    "activities": [
+      "Load planned cases and fixture conventions",
+      "Verify edit scope",
+      "Add cases",
+      "Link implemented test IDs"
+    ],
+    "note": "Gate: Mapping, assertion and regression quality before observed execution. See the phase entry, exit and recovery sections for conditional outcomes."
+  },
+  "P12": {
+    "title": "P12 execution sequence",
+    "lanes": [
+      "Developer",
+      "Copilot host / tools",
+      "SDLC Orchestrator",
+      "Role / skills",
+      "Context / run ledger"
+    ],
+    "steps": [
+      [
+        0,
+        2,
+        "Approve wrapper command and cwd"
+      ],
+      [
+        2,
+        1,
+        "Verify current revision and old report state"
+      ],
+      [
+        2,
+        4,
+        "Reconcile evidence and verify phase entry"
+      ],
+      [
+        2,
+        3,
+        "Apply test-execution and approved suites"
+      ],
+      [
+        2,
+        4,
+        "Reserve each exact invocation with intent"
+      ],
+      [
+        2,
+        1,
+        "Run approved focused check and build"
+      ],
+      [
+        1,
+        2,
+        "Return exit status and fresh report counts"
+      ],
+      [
+        3,
+        2,
+        "Return scoped analysis and evidence"
+      ],
+      [
+        2,
+        4,
+        "Verify input identity, pass or open P13"
+      ],
+      [
+        2,
+        0,
+        "Report phase result, next action or blocker"
+      ]
+    ],
+    "note": "For monitored dispatch verify current authority and INTENT first. The orchestrator writes shared state and verifies any exit."
+  },
+  "P12-activity": {
+    "title": "P12 decisions and activities",
+    "activities": [
+      "Fingerprint inputs",
+      "Reserve invocation",
+      "Run approved suite/build",
+      "Check freshness and result",
+      "Pass or repair"
+    ],
+    "note": "Gate: Fresh suite discovery, counts, required build and same tested inputs. See the phase entry, exit and recovery sections for conditional outcomes.",
+    "decision": [
+      "Verify invocation result and fresh evidence",
+      "Required checks pass on current inputs?",
+      "Pass P12 and account for applicable P13",
+      "Observed failure → P13; uncertainty → reconcile"
+    ]
+  },
+  "P13": {
+    "title": "P13 execution sequence",
+    "lanes": [
+      "Developer",
+      "Copilot host / tools",
+      "SDLC Orchestrator",
+      "Role / skills",
+      "Context / run ledger"
+    ],
+    "steps": [
+      [
+        0,
+        2,
+        "Resolve missing repair decision if required"
+      ],
+      [
+        2,
+        1,
+        "Verify observed cause and consumed counts"
+      ],
+      [
+        2,
+        4,
+        "Reconcile evidence and verify phase entry"
+      ],
+      [
+        2,
+        3,
+        "Classify and propose one scoped correction"
+      ],
+      [
+        2,
+        4,
+        "Consume attempt and verify edit intent"
+      ],
+      [
+        2,
+        1,
+        "Apply approved correction if eligible"
+      ],
+      [
+        1,
+        2,
+        "Return actual before/after evidence"
+      ],
+      [
+        3,
+        2,
+        "Return scoped analysis and evidence"
+      ],
+      [
+        2,
+        4,
+        "Record repair disposition and return to P12"
+      ],
+      [
+        2,
+        0,
+        "Report phase result, next action or blocker"
+      ]
+    ],
+    "note": "For monitored dispatch verify current authority and INTENT first. The orchestrator writes shared state and verifies any exit."
+  },
+  "P13-activity": {
+    "title": "P13 decisions and activities",
+    "activities": [
+      "Classify observed failure",
+      "Check scope and capacity",
+      "Consume attempt and edit",
+      "Return to P12"
+    ],
+    "note": "Gate: Root cause, preserved counters, current rerun evidence, no weakened tests. See the phase entry, exit and recovery sections for conditional outcomes.",
+    "decision": [
+      "Check current P12 outcome and existing attempts",
+      "First-pass P12 success?",
+      "Record P13 SKIPPED and verify P14 eligibility",
+      "Repair if proved, authorized and within limit"
+    ]
+  },
+  "P14": {
+    "title": "P14 execution sequence",
+    "lanes": [
+      "Developer",
+      "Copilot host / tools",
+      "SDLC Orchestrator",
+      "Role / skills",
+      "Context / run ledger"
+    ],
+    "steps": [
+      [
+        0,
+        2,
+        "Resolve design or scope question if raised"
+      ],
+      [
+        2,
+        1,
+        "Verify current diff and P12/P13 evidence"
+      ],
+      [
+        2,
+        4,
+        "Reconcile evidence and verify phase entry"
+      ],
+      [
+        2,
+        3,
+        "Apply peer review guidance to current changes"
+      ],
+      [
+        2,
+        4,
+        "Record review context and finding evidence"
+      ],
+      [
+        2,
+        1,
+        "Read scoped diff and current results"
+      ],
+      [
+        1,
+        2,
+        "Return findings and dispositions"
+      ],
+      [
+        3,
+        2,
+        "Return scoped analysis and evidence"
+      ],
+      [
+        2,
+        4,
+        "Verify 13 or reopen affected work"
+      ],
+      [
+        2,
+        0,
+        "Report phase result, next action or blocker"
+      ]
+    ],
+    "note": "Validate current read scope and evidence. The orchestrator writes shared state and verifies any exit."
+  },
+  "P14-activity": {
+    "title": "P14 decisions and activities",
+    "activities": [
+      "Verify fresh diff and tests",
+      "Review behavior and scope",
+      "Resolve blocking findings or reopen"
+    ],
+    "note": "Gate: Behavior, correctness, assertions, regression and no blocking finding. See the phase entry, exit and recovery sections for conditional outcomes.",
+    "decision": [
+      "Review the current diff and fresh tests",
+      "Blocking review finding?",
+      "Reopen approved correction; invalidate evidence",
+      "Record 13 and verify P14 PASS"
+    ]
+  },
+  "P15": {
+    "title": "P15 execution sequence",
+    "lanes": [
+      "Developer",
+      "Copilot host / tools",
+      "SDLC Orchestrator",
+      "Role / skills",
+      "Context / run ledger"
+    ],
+    "steps": [
+      [
+        0,
+        2,
+        "Resolve blocking escalation if raised"
+      ],
+      [
+        2,
+        1,
+        "Verify current P14 and review boundaries"
+      ],
+      [
+        2,
+        4,
+        "Reconcile evidence and verify phase entry"
+      ],
+      [
+        2,
+        3,
+        "Inspect changed validation and data handling"
+      ],
+      [
+        2,
+        4,
+        "Record findings with redacted references"
+      ],
+      [
+        2,
+        1,
+        "Read authorised source and controls"
+      ],
+      [
+        1,
+        2,
+        "Return severity and mitigation disposition"
+      ],
+      [
+        3,
+        2,
+        "Return scoped analysis and evidence"
+      ],
+      [
+        2,
+        4,
+        "Verify 14 or route approved remediation"
+      ],
+      [
+        2,
+        0,
+        "Report phase result, next action or blocker"
+      ]
+    ],
+    "note": "Validate current read scope and evidence. The orchestrator writes shared state and verifies any exit."
+  },
+  "P15-activity": {
+    "title": "P15 decisions and activities",
+    "activities": [
+      "Locate changed boundaries",
+      "Verify validation, logging and controls",
+      "Record disposition",
+      "Gate acceptance"
+    ],
+    "note": "Gate: Trust boundaries, safe handling and no unresolved critical finding. See the phase entry, exit and recovery sections for conditional outcomes.",
+    "decision": [
+      "Inspect changed trust boundaries and controls",
+      "Blocking security finding?",
+      "Route scoped remediation or escalate",
+      "Record 14 and verify P15 PASS"
+    ]
+  },
+  "P16": {
+    "title": "P16 execution sequence",
+    "lanes": [
+      "Developer",
+      "Copilot host / tools",
+      "SDLC Orchestrator",
+      "Role / skills",
+      "Context / run ledger"
+    ],
+    "steps": [
+      [
+        0,
+        2,
+        "Provide trusted manual evidence if required"
+      ],
+      [
+        2,
+        1,
+        "Verify reviews and current test fingerprint"
+      ],
+      [
+        2,
+        4,
+        "Reconcile evidence and verify phase entry"
+      ],
+      [
+        2,
+        3,
+        "Match mandatory criteria to observations"
+      ],
+      [
+        2,
+        4,
+        "Record criterion disposition and evidence"
+      ],
+      [
+        2,
+        1,
+        "Read current reports and approved proof"
+      ],
+      [
+        1,
+        2,
+        "Return acceptance mapping and gaps"
+      ],
+      [
+        3,
+        2,
+        "Return scoped analysis and evidence"
+      ],
+      [
+        2,
+        4,
+        "Verify complete 08 or block/fail"
+      ],
+      [
+        2,
+        0,
+        "Report phase result, next action or blocker"
+      ]
+    ],
+    "note": "Validate current read scope and evidence. The orchestrator writes shared state and verifies any exit."
+  },
+  "P16-activity": {
+    "title": "P16 decisions and activities",
+    "activities": [
+      "Read selected criteria",
+      "Match design, diff and tests",
+      "Check revision and reviews",
+      "Validate each criterion"
+    ],
+    "note": "Gate: Each mandatory criterion backed by current observed behavior. See the phase entry, exit and recovery sections for conditional outcomes.",
+    "decision": [
+      "Connect every mandatory criterion to current proof",
+      "All mandatory criteria verified?",
+      "Record current 08 and pass P16",
+      "Block, fail or route approved correction"
+    ]
+  },
+  "P17": {
+    "title": "P17 execution sequence",
+    "lanes": [
+      "Developer",
+      "Copilot host / tools",
+      "SDLC Orchestrator",
+      "Role / skills",
+      "Context / run ledger"
+    ],
+    "steps": [
+      [
+        0,
+        2,
+        "Review evidence gap if requested"
+      ],
+      [
+        2,
+        1,
+        "Verify current exits and evidence mode"
+      ],
+      [
+        2,
+        4,
+        "Reconcile evidence and verify phase entry"
+      ],
+      [
+        2,
+        3,
+        "Apply mandatory overrides then rubric"
+      ],
+      [
+        2,
+        4,
+        "Record source-linked score and metrics"
+      ],
+      [
+        2,
+        1,
+        "Read fresh suite, approval and repair evidence"
+      ],
+      [
+        1,
+        2,
+        "Return 16 and rubric disposition"
+      ],
+      [
+        3,
+        2,
+        "Return scoped analysis and evidence"
+      ],
+      [
+        2,
+        4,
+        "Record P17 completed or interim evaluation"
+      ],
+      [
+        2,
+        0,
+        "Report phase result, next action or blocker"
+      ]
+    ],
+    "note": "Validate current read scope and evidence. The orchestrator writes shared state and verifies any exit."
+  },
+  "P17-activity": {
+    "title": "P17 decisions and activities",
+    "activities": [
+      "Check mandatory override conditions",
+      "Score supported evidence",
+      "Record rubric disposition",
+      "Hand over to P18"
+    ],
+    "note": "Gate: Hard failures first, integer evidence-based rubric, modes and autonomy metrics. See the phase entry, exit and recovery sections for conditional outcomes.",
+    "decision": [
+      "Validate evidence, mode and required predicates",
+      "Mandatory hard failure?",
+      "Record FAIL even if raw score is high",
+      "Apply score ranges and report disposition"
+    ]
+  },
+  "P18": {
+    "title": "P18 execution sequence",
+    "lanes": [
+      "Developer",
+      "Copilot host / tools",
+      "SDLC Orchestrator",
+      "Role / skills",
+      "Context / run ledger"
+    ],
+    "steps": [
+      [
+        0,
+        2,
+        "Review verified or limited final disposition"
+      ],
+      [
+        2,
+        1,
+        "Verify current report and phase dependencies"
+      ],
+      [
+        2,
+        4,
+        "Reconcile evidence and verify phase entry"
+      ],
+      [
+        2,
+        3,
+        "Reconcile 01–17 and completion contract"
+      ],
+      [
+        2,
+        4,
+        "Draft report and link planned generation"
+      ],
+      [
+        2,
+        1,
+        "Read matched Git, test and approval evidence"
+      ],
+      [
+        1,
+        2,
+        "Return terminal evidence and remaining issues"
+      ],
+      [
+        3,
+        2,
+        "Return scoped analysis and evidence"
+      ],
+      [
+        2,
+        4,
+        "Persist P18 and reread 09 before success"
+      ],
+      [
+        2,
+        0,
+        "Report phase result, next action or blocker"
+      ]
+    ],
+    "note": "Validate current read scope and evidence. The orchestrator writes shared state and verifies any exit."
+  },
+  "P18-activity": {
+    "title": "P18 decisions and activities",
+    "activities": [
+      "Reconcile phase evidence",
+      "Draft disposition",
+      "Persist P18 and 09",
+      "Verify before making claim"
+    ],
+    "note": "Gate: Current all-phase evidence, P13 disposition, PASS for success and read-back. See the phase entry, exit and recovery sections for conditional outcomes.",
+    "decision": [
+      "Reconcile current evidence and draft 17",
+      "All success predicates and read-back verified?",
+      "Record completion qualified by evidence mode",
+      "Record non-success or reconcile uncertainty"
+    ]
+  }
+}

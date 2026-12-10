@@ -1,0 +1,15 @@
+{
+  "stage": "D08",
+  "baseline_sha256": "8ae74f34ffcbd2f4ef6e3083edd27552d9ea83dfe338ff85c7b6900edf96a8d9",
+  "sha256": "22116ea31a05a276e08d42eac9dbf0547c9338393ce497c06bb6239b974bc23a",
+  "chapters": 46,
+  "figures": 13,
+  "tables": 24,
+  "navigation_matrices": 15,
+  "reused_developer_prompts": [
+    "U01",
+    "U06",
+    "U11"
+  ],
+  "acceptance": "PASS (formal Word visual verification pending)"
+}

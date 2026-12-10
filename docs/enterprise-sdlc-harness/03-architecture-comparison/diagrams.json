@@ -1,0 +1,394 @@
+{
+  "independent": {
+    "title": "Model A · Independent agents",
+    "flow": [
+      "Developer · chooses each role and owns transitions",
+      "Requirements and design · analysed inputs",
+      "Development and testing · local proposed effects",
+      "Review and reporting · results collated by developer"
+    ],
+    "note": "Conceptual model. Each role can use an independently approved workspace and tools."
+  },
+  "basic": {
+    "title": "Model B · Basic orchestration",
+    "flow": [
+      "Operator · submits job",
+      "Central router · orders tasks and hands off",
+      "Specialists · return scoped outputs",
+      "Shared task record · records configured status"
+    ],
+    "note": "Conceptual model. Further capabilities may be added to the shared task layer."
+  },
+  "harness": {
+    "title": "Model C · Existing declared architecture",
+    "flow": [
+      "Copilot host · model, tools and consent",
+      "SDLC Orchestrator · phase and approval gates",
+      "Specialist profiles and active skills · scoped work",
+      "Protected local checkpoint chain and artifacts · observed evidence"
+    ],
+    "note": "Canonical declared design. Enforcement depends on actual host and organisation controls."
+  },
+  "side": {
+    "title": "Three operating models",
+    "columns": [
+      [
+        "A · Conceptual independent agents",
+        "Human routes each task",
+        "Separate roles propose outputs",
+        "Developer checks evidence"
+      ],
+      [
+        "B · Conceptual basic orchestration",
+        "Router assigns tasks",
+        "Specialists return task results",
+        "Shared task status informs routing"
+      ],
+      [
+        "C · Existing declared harness",
+        "Controller derives eligible phase",
+        "Bounded role and tool actions",
+        "Verify state, approval and evidence"
+      ]
+    ],
+    "note": "A and B are conceptual comparison models."
+  },
+  "independent-seq": {
+    "title": "Model A · Manual task handoff",
+    "lanes": [
+      "Developer",
+      "Requirements / Design",
+      "Development / Testing",
+      "Review / Reporting"
+    ],
+    "steps": [
+      [
+        0,
+        1,
+        "Send DEMO-101 R1 and approved catalog-api scope"
+      ],
+      [
+        1,
+        0,
+        "Return decisions and scoped design"
+      ],
+      [
+        0,
+        2,
+        "Transfer approved plan and current scope"
+      ],
+      [
+        2,
+        0,
+        "Return approved diff and T04 failure"
+      ],
+      [
+        0,
+        3,
+        "Submit current reports and diff"
+      ],
+      [
+        3,
+        0,
+        "Return review and report"
+      ]
+    ],
+    "note": "Conceptual DEMO-101 sequence. The developer transfers R1, scope and fresh observations through each handoff."
+  },
+  "harness-seq": {
+    "title": "Model C · Canonical phase handoff",
+    "lanes": [
+      "Operator",
+      "Orchestrator",
+      "Specialist or skill",
+      "Host and ledger"
+    ],
+    "steps": [
+      [
+        0,
+        1,
+        "Supply verified DEMO-101 scope and decision"
+      ],
+      [
+        1,
+        3,
+        "Verify generation, actual tools and approval"
+      ],
+      [
+        1,
+        2,
+        "Provide phase, scope, evidence and allowed action"
+      ],
+      [
+        2,
+        1,
+        "Return role result and evidence references"
+      ],
+      [
+        1,
+        3,
+        "Reconcile F1 evidence and verify phase exit"
+      ],
+      [
+        1,
+        0,
+        "Report eligible next step or blocker"
+      ]
+    ],
+    "note": "Bounded sequential roles can follow the same contract. The orchestrator remains sole ledger writer."
+  },
+  "context": {
+    "title": "Context preparation",
+    "columns": [
+      [
+        "A · Conceptual independent agents",
+        "Developer chooses excerpts",
+        "Pass relevant facts by hand",
+        "Gaps resolved by rebriefing"
+      ],
+      [
+        "B · Conceptual basic orchestration",
+        "Router prepares task envelope",
+        "Roles read relevant shared data",
+        "Freshness depends on design"
+      ],
+      [
+        "C · Existing declared harness",
+        "Current constraints and evidence first",
+        "Minimal phase manifest",
+        "Rebuild on resume or invalidation"
+      ]
+    ],
+    "note": "Context selection is declarative in Model C."
+  },
+  "memory": {
+    "title": "Memory and execution state",
+    "columns": [
+      [
+        "A · Conceptual independent agents",
+        "Chat context and notes",
+        "Developer joins Git and events",
+        "External retention possible"
+      ],
+      [
+        "B · Conceptual basic orchestration",
+        "Shared task status",
+        "Additional stores optional",
+        "Durability depends on design"
+      ],
+      [
+        "C · Existing declared harness",
+        "Four memory types",
+        "Schema 2 verified lineage",
+        "09 derived view"
+      ]
+    ],
+    "note": "Model C uses local files and one orchestrator writer."
+  },
+  "recovery": {
+    "title": "Interrupted side-effect recovery",
+    "columns": [
+      [
+        "A · Conceptual independent agents",
+        "Inspect host output and Git",
+        "Human decides adopt or retry",
+        "Maintain manual audit trail"
+      ],
+      [
+        "B · Conceptual basic orchestration",
+        "Inspect available task receipts",
+        "Apply configured replay controls",
+        "Escalate ambiguous effect"
+      ],
+      [
+        "C · Existing declared harness",
+        "Validate state and writer",
+        "Adopt verified effect or block",
+        "Persist RECOVERY before reentry"
+      ]
+    ],
+    "note": "A retry always needs current authority and actual evidence where applicable."
+  },
+  "approval": {
+    "title": "Human authorization and consent",
+    "columns": [
+      [
+        "A · Conceptual independent agents",
+        "Human or external change ticket",
+        "Developer mediates each task",
+        "Host consent applies"
+      ],
+      [
+        "B · Conceptual basic orchestration",
+        "Router waits on an approval task",
+        "External reviewer rules vary",
+        "Host consent applies"
+      ],
+      [
+        "C · Existing declared harness",
+        "P08 compares actual plan",
+        "Scope/expiry rechecked before effect",
+        "Record owner and host consent separately"
+      ]
+    ],
+    "note": "Neither coordination style creates independent authority by itself."
+  },
+  "evaluation": {
+    "title": "Evaluation and evidence",
+    "columns": [
+      [
+        "A · Conceptual independent agents",
+        "Human or reviewer checks outputs",
+        "Developer joins reports",
+        "Scoring optional"
+      ],
+      [
+        "B · Conceptual basic orchestration",
+        "Evaluator can consume shared outputs",
+        "Task logs by configured router",
+        "Evidence granularity varies"
+      ],
+      [
+        "C · Existing declared harness",
+        "P17 rubric with hard failures",
+        "11 events, 16 scores and 17 report",
+        "P18 requires verified read-back"
+      ]
+    ],
+    "note": "Model C’s local evidence does not automatically become an audit service."
+  },
+  "trace": {
+    "title": "Traceability from requirement to test",
+    "columns": [
+      [
+        "A · Conceptual independent agents",
+        "Developer aligns story and diff",
+        "Pass criteria to tester",
+        "Manual review closes link"
+      ],
+      [
+        "B · Conceptual basic orchestration",
+        "Shared criterion IDs in tasks",
+        "Design and test handoffs",
+        "Verify configured outcomes"
+      ],
+      [
+        "C · Existing declared harness",
+        "01 selected revision and 04/05 design",
+        "08 criteria, 15 diffs and 12 checks",
+        "Invalidate affected evidence on change"
+      ]
+    ],
+    "note": "Model C traceability depends on fresh evidence and verified revision."
+  },
+  "trust": {
+    "title": "Enterprise trust boundaries",
+    "columns": [
+      [
+        "A · Conceptual independent agents",
+        "Operator verifies separate identities",
+        "Scope each agent independently",
+        "Reconcile external evidence"
+      ],
+      [
+        "B · Conceptual basic orchestration",
+        "Broker may enforce policy",
+        "Task context stays within policy",
+        "Provider permissions still apply"
+      ],
+      [
+        "C · Existing declared harness",
+        "Pin workspace and governance profile",
+        "Verify exact Jira read authority",
+        "Technical scope enforced externally"
+      ]
+    ],
+    "note": "The A/B architectures are conceptual. C contains procedural controls."
+  },
+  "story": {
+    "title": "DEMO-101 · Illustrative Jira-to-Java execution",
+    "columns": [
+      [
+        "A · Conceptual independent agents",
+        "Developer sends synthetic story",
+        "Coordinates design, edits and tests",
+        "Reconciles T04 failure and review"
+      ],
+      [
+        "B · Conceptual basic orchestration",
+        "Router runs analysis and delivery",
+        "Routes failed T04 for approved repair",
+        "Collects current task evidence"
+      ],
+      [
+        "C · Existing declared harness",
+        "P01–P08 select and authorize",
+        "P09–P13 test F0 and reverify F1",
+        "P14–P18 review and reconcile"
+      ]
+    ],
+    "note": "Synthetic only. No native tools or Jira were called for this comparison."
+  },
+  "evolution": {
+    "title": "Proposed future architecture · Not implemented",
+    "flow": [
+      "Versioned declarative contracts",
+      "Machine-validated state and deterministic controller",
+      "Transactional journal, isolation and verified tool gateway",
+      "Governed telemetry, evaluation and release readiness"
+    ],
+    "note": "Each addition needs design approval and independent implementation and qualification."
+  },
+  "basic-seq": {
+    "title": "Model B · Conceptual DEMO-101 orchestration",
+    "lanes": [
+      "Developer",
+      "Basic router",
+      "Design and development",
+      "Testing and review"
+    ],
+    "steps": [
+      [
+        0,
+        1,
+        "Submit DEMO-101 and approved task context"
+      ],
+      [
+        1,
+        2,
+        "Route bounded design and local edit tasks"
+      ],
+      [
+        2,
+        1,
+        "Return plan and approved diff"
+      ],
+      [
+        1,
+        3,
+        "Route test task with approved verification scope"
+      ],
+      [
+        3,
+        1,
+        "Return observed T04 failure"
+      ],
+      [
+        1,
+        2,
+        "Route approved correction if configured"
+      ],
+      [
+        1,
+        3,
+        "Request fresh tests and review"
+      ],
+      [
+        3,
+        1,
+        "Return current F1 evidence for reporting"
+      ]
+    ],
+    "note": "Conceptual sequence. Actual retry, approval and evidence controls depend on the design."
+  }
+}

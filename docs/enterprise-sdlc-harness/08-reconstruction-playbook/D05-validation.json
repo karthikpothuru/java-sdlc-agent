@@ -1,0 +1,23 @@
+{
+  "stage": "D05",
+  "baseline_sha256": "8ae74f34ffcbd2f4ef6e3083edd27552d9ea83dfe338ff85c7b6900edf96a8d9",
+  "D04_gate": "PASS",
+  "chapters": 17,
+  "foundation_prompts": 21,
+  "phase_prompts": 18,
+  "cross_cutting_prompts": 22,
+  "master_prompts": 1,
+  "complete_prompts": 62,
+  "prompt_fields": 38,
+  "prompt_word_fidelity": 62,
+  "diagrams": 2,
+  "tables": 12,
+  "matrices": 10,
+  "unique_creation_ownership": 119,
+  "canonical_paths": 112,
+  "all_dependencies_preceding": true,
+  "local_checker_reference_baseline": "PASS",
+  "actual_clean_room_execution": "Not performed",
+  "word_visual": "Pending approved renderer",
+  "sha256": "672e7882d65712673048599faf15830145c417170ab5e3b75b88e9840d661926"
+}

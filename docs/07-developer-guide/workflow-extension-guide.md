@@ -1,0 +1,5 @@
+# Workflow extension guide
+
+Change eligibility and evidence together. Identify predecessor exits, status transitions, responsible role, approval gates, current schema, evaluation and recovery edges. Update [phase table](../../harness/workflows/sdlc.md), [transition model](../../harness/workflows/state.md), [role contracts](../../harness/workflows/handoffs.md) and [phase rows](../../harness/templates/checkpoint.md) when adding an ID. Update artifact index and tests where impacted.
+
+Example before P07 links a unit test only. After it can include an approved project-specific integration suite without changing phase IDs. Change 07/P12/12 and 08 verification before adding a new phase. Test ordinary completion, denied authorization, failure/retry, and an existing checkpoint with old evidence. Schema changes need an explicit compatibility and migration plan. Restore phase table, role, schema and consumers together if rolling back. See [impact matrix](../08-maintenance/enhancement-impact-matrix.md).

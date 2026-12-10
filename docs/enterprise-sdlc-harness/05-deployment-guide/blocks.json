@@ -1,0 +1,42 @@
+{
+  "versions": {
+    "label": "Read-only workstation checks in PowerShell. This block does not run the wrapper or connect to a service.",
+    "text": "$PSVersionTable.PSVersion\ngit --version\njava -version\nGet-Command git, java -ErrorAction SilentlyContinue"
+  },
+  "clone": {
+    "label": "Approved clone example. Replace placeholders first. This command contacts the approved Git service and creates a directory.",
+    "text": "$approvedRepoUrl = '<approved repository URL>'\n$approvedNewPath = '<approved new local checkout path>'\nif (Test-Path -LiteralPath $approvedNewPath) { throw 'Select an approved unused destination.' }\ngit clone -- $approvedRepoUrl $approvedNewPath\nif ($LASTEXITCODE -ne 0) { throw 'Clone failed; inspect the approved connection.' }"
+  },
+  "verify-source": {
+    "label": "Read-only staging check. Select A for package, B for exact source, C for structural equivalence only.",
+    "text": "python -B '<approved path to verify_reconstruction.py>' --root '<exact staging root>' --approach A"
+  },
+  "reconstruction-request": {
+    "label": "Representative request for the approved assistant in the isolated reconstruction workspace.",
+    "text": "Use RM00 from the approved reconstruction playbook to plan approach C in <exact authorised root>. Verify R00 prerequisites, record the approved target and show the proposed scope. Do not change any files until the scope is approved. Do not connect to live services or overwrite existing shared files."
+  },
+  "env": {
+    "label": "Read-only example. Replace the placeholder with an actual application-required variable name. Values are not printed.",
+    "text": "$requiredName = '<application-required variable name>'\nif ([string]::IsNullOrEmpty([Environment]::GetEnvironmentVariable($requiredName))) {\n    throw 'Required application setting is missing.'\n}\n'Application setting is present.'"
+  },
+  "jetbrains-mcp": {
+    "label": "IntelliJ credential-free remote JSON. Merge this entry with the file opened by the client and verify target-build OAuth support.",
+    "text": "{\n  \"servers\": {\n    \"atlassian-jira\": {\n      \"url\": \"https://mcp.atlassian.com/v2/mcp\"\n    }\n  }\n}"
+  },
+  "vscode-mcp": {
+    "label": "VS Code native Copilot configuration and editor-managed alternative. Use only the appropriate one in its own client-opened file.",
+    "text": "{\n  \"mcpServers\": {\n    \"atlassian-jira\": {\n      \"type\": \"http\",\n      \"url\": \"https://mcp.atlassian.com/v2/mcp\"\n    }\n  }\n}\n\n{\n  \"servers\": {\n    \"atlassian-jira\": {\n      \"type\": \"http\",\n      \"url\": \"https://mcp.atlassian.com/v2/mcp\"\n    }\n  }\n}"
+  },
+  "git": {
+    "label": "Read-only Git and storage checks. Replace ref/branch and path placeholders with the exact approved values. An empty branch list means no matching local branch; ignore succeeds when it prints the intended path.",
+    "text": "git rev-parse --show-toplevel\ngit rev-parse --verify '<approved fully qualified base ref>'\ngit rev-parse HEAD\ngit status --porcelain=v1 --untracked-files=all\ngit branch --list '<exact feature branch>'\ngit check-ignore -- 'artifacts/DEMO-101/DEMO-101-r1/09-execution-state.md'\ngit ls-files -- artifacts"
+  },
+  "build": {
+    "label": "Illustrative DEMO-101 Maven commands. These execute project code in the authorized application root only after exact independent approval. Nothing was run during documentation.",
+    "text": ".\\mvnw.cmd -o -pl catalog-api '-Dtest=GreetingFormatterTest' test\n.\\mvnw.cmd -o -pl catalog-api verify"
+  },
+  "collision": {
+    "label": "Read-only conflict checks from the approved target. In the diff command replace the staging placeholder. Exit 1 means content differs; review it with the owner.",
+    "text": "Get-Item -LiteralPath '.github', 'AGENTS.md', '.github/copilot-instructions.md' -ErrorAction SilentlyContinue\ngit status --porcelain=v1 --untracked-files=all\ngit diff --no-index -- '<approved staging root>/AGENTS.md' 'AGENTS.md'"
+  }
+}

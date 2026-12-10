@@ -1,0 +1,33 @@
+{
+  "files": [
+    {
+      "relative_path": "manifests/release-manifest.json",
+      "filename": "release-manifest.json",
+      "file_type": "JSON",
+      "bytes": 15838,
+      "sha256": "6f51683a9cca24959111892e83d55770dbc3b856ad7b862bb0a0c26ef8538558",
+      "document_id": "D08-release-manifest",
+      "version": "1.0",
+      "generation_date": "2026-12-09",
+      "source_baseline_id": "8ae74f34ffcbd2f4ef6e3083edd27552d9ea83dfe338ff85c7b6900edf96a8d9",
+      "validation": "Verified locally",
+      "security_review": "Local review passed",
+      "visual_verification": "Not applicable to index or report"
+    },
+    {
+      "relative_path": "manifests/release-manifest.md",
+      "filename": "release-manifest.md",
+      "file_type": "MD",
+      "bytes": 9306,
+      "sha256": "e05f659a1a66883d43977cdc6635d228ad03b282453d5262731f3e8310304d72",
+      "document_id": "D08-release-manifest",
+      "version": "1.0",
+      "generation_date": "2026-12-09",
+      "source_baseline_id": "8ae74f34ffcbd2f4ef6e3083edd27552d9ea83dfe338ff85c7b6900edf96a8d9",
+      "validation": "Verified locally",
+      "security_review": "Local review passed",
+      "visual_verification": "Not applicable to index or report"
+    }
+  ],
+  "release_dir": "release"
+}

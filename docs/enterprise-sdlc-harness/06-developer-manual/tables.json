@@ -1,0 +1,804 @@
+{
+  "phase-index": {
+    "title": "P01–P18 operations at a glance",
+    "widths": [
+      0.17,
+      0.2,
+      0.18,
+      0.19,
+      0.26
+    ],
+    "rows": [
+      [
+        "Phase",
+        "Specialist and skills",
+        "Verify input",
+        "Inspect output",
+        "Success, blocker and next action"
+      ],
+      [
+        "P01 Initialization",
+        "SDLC Orchestrator · context, memory and checkpoint skills",
+        "Start and approved root/base/profile",
+        "09/11, verified bootstrap",
+        "PASSED after prerequisites; stop on identity, scope or storage. Verify exact run ID."
+      ],
+      [
+        "P02 Requirements",
+        "Requirements · Jira integration, Jira requirements, requirements analysis",
+        "Verified P01 and approved Jira source",
+        "01/08 and revision/receipt",
+        "COMPLETED after source and measurable criteria. Resolve missing fields."
+      ],
+      [
+        "P03 Repository",
+        "Code analysis · repository analysis and Git operations",
+        "01/08 and approved base",
+        "02 plus pinned worktree evidence",
+        "COMPLETED on project/module alignment; stop on mismatch."
+      ],
+      [
+        "P04 Impact",
+        "Code analysis · impact analysis",
+        "01/02 and criteria",
+        "03 scope and regression references",
+        "COMPLETED after bounded impact; resolve uncertain callers before design."
+      ],
+      [
+        "P05 Architecture",
+        "Architecture · high-level-design, low-level-design",
+        "01/02/03",
+        "04/05 and 08 links",
+        "COMPLETED after consistent design. Clarify edge cases."
+      ],
+      [
+        "P06 Development planning",
+        "Architecture · implementation-planning",
+        "05 and 03 scope",
+        "06 and scope revision",
+        "COMPLETED with exact paths/behavior and separate approval items."
+      ],
+      [
+        "P07 Test planning",
+        "Testing · junit-generation planning use",
+        "01/05/06/08",
+        "07 and planned 08 IDs",
+        "COMPLETED on criterion coverage and runners. READ_ONLY stops here."
+      ],
+      [
+        "P08 Human approval",
+        "SDLC Orchestrator · governance and checkpoint lifecycle",
+        "Actual 01/06/07 + trusted scope",
+        "10 and decision evidence",
+        "PASSED only on scoped approval. Uncovered authority waits."
+      ],
+      [
+        "P09 Branch creation",
+        "SDLC Orchestrator · git-operations",
+        "10 and actual Git/base",
+        "09/11 pre/post branch evidence",
+        "COMPLETED on exact approved branch; reconcile old effect or stop."
+      ],
+      [
+        "P10 Implementation",
+        "Development · java-development",
+        "05/06/08/10 and actual branch/diff",
+        "15 and 08 mapping",
+        "COMPLETED on authorized diff. Stop unexpected edits/scope."
+      ],
+      [
+        "P11 JUnit generation",
+        "Testing · junit-generation",
+        "07/08/10 and current diff",
+        "Approved test symbols plus 08",
+        "COMPLETED on scoped test changes. Run proof is separate."
+      ],
+      [
+        "P12 Test execution",
+        "Testing · test-execution",
+        "07/10 and current input fingerprint",
+        "12 plus 08/11 links",
+        "PASSED with fresh checks; observed FAILED opens P13; unknown result reconcile."
+      ],
+      [
+        "P13 Failure and repair",
+        "Development · failure-analysis and java-development",
+        "Actual P12 failure or first-pass success",
+        "failure-history.md, 09/11 and diff",
+        "COMPLETED per bounded repair or SKIPPED on first pass. Rerun approved checks."
+      ],
+      [
+        "P14 Code review",
+        "Code review · code-review",
+        "Current diff/12 and P13 disposition",
+        "13 and current findings",
+        "PASSED with no blocking finding. Reopen approved corrections only."
+      ],
+      [
+        "P15 Security review",
+        "Security review · security-review",
+        "P14 and scoped diff",
+        "14 and findings",
+        "PASSED on no unresolved blocking issues. Escalate risk."
+      ],
+      [
+        "P16 Acceptance",
+        "Evaluation · acceptance-validation",
+        "Current 08/12/13/14/15",
+        "08 final criterion evidence",
+        "PASSED only when every mandatory criterion confirmed."
+      ],
+      [
+        "P17 Evaluation",
+        "Evaluation · agent-evaluation",
+        "Verified acceptance and reviewed records",
+        "16 and evaluation outcome",
+        "COMPLETED on evaluated evidence; inspect thresholds and hard failures."
+      ],
+      [
+        "P18 Final reporting",
+        "Reporting · execution-reporting",
+        "Current 01–16, state and outcome",
+        "15/17 and verified P18/09",
+        "COMPLETED reporting is separate from success. Verify read-back."
+      ]
+    ]
+  },
+  "artifact-index": {
+    "title": "Numbered run artifact guide",
+    "widths": [
+      0.22,
+      0.16,
+      0.22,
+      0.4
+    ],
+    "rows": [
+      [
+        "Exact filename under run root",
+        "Producer",
+        "Illustrative content",
+        "Review, related evidence and common error"
+      ],
+      [
+        "01-requirements-analysis.md",
+        "P02 Requirements",
+        "R1, source, AC1–AC3, Definition of Done",
+        "Check source and unresolved gaps; compare 08 and receipts. Missing revision blocks."
+      ],
+      [
+        "02-repository-analysis.md",
+        "P03 Repository",
+        "catalog-api, approved base and relevant paths",
+        "Check repo/module match and pinned SHA; compare 03 and 09. Wrong worktree invalidates analysis."
+      ],
+      [
+        "03-impact-analysis.md",
+        "P04 Impact",
+        "Scope and affected formatter/test",
+        "Compare 01/02, confirm exclusions and regression risk. Missing caller impact needs review."
+      ],
+      [
+        "04-high-level-design.md",
+        "P05 Architecture",
+        "Existing formatter boundary",
+        "Check components vs 03 and 08. Broadening scope requires approval."
+      ],
+      [
+        "05-low-level-design.md",
+        "P05 Architecture",
+        "U+0020-only scan, null preserved",
+        "Compare exact behavior and edge tests to 04 and 08. Avoid broad trim semantics."
+      ],
+      [
+        "06-implementation-plan.md",
+        "P06 Development planning",
+        "S1, DEV-1, TEST-1 and exact paths",
+        "Compare 05 and 10. Proposed paths and command choices are not approval."
+      ],
+      [
+        "07-test-plan.md",
+        "P07 Test planning",
+        "T01–T05, commands and reports",
+        "Trace AC1–AC3 in 08. Planned command is not an actual result."
+      ],
+      [
+        "08-requirements-traceability.md",
+        "P02 starts; P05/P07/P10–P12/P16 update",
+        "AC2 → design → scoped diff → F1 T03/T04 reports",
+        "Compare source and current evidence coverage. Stale revision cannot be accepted."
+      ],
+      [
+        "09-execution-state.md",
+        "Orchestrator across phases",
+        "selected 000057, P12 PASSED, F1",
+        "Compare the actual chain and state. 09 alone may be stale."
+      ],
+      [
+        "10-approval-register.md",
+        "P08 and approval events",
+        "APR-1, S1, branch/base, exact paths and commands",
+        "Check evidence of actor, expiry and scope separately. A file entry alone is not consent."
+      ],
+      [
+        "11-execution-log.md",
+        "Orchestrator across phases",
+        "BR-1 and repair events with UTC and evidence",
+        "Pair intent and outcome to actual tool and Git. Report unknowns."
+      ],
+      [
+        "12-test-execution-report.md",
+        "P12, updated after repair",
+        "F1 focused 5 pass, module 12 pass, current fingerprints",
+        "Check reports and command freshness. Skip or zero exit alone is insufficient."
+      ],
+      [
+        "13-code-review-report.md",
+        "P14 Code review",
+        "Current code finding with location and disposition",
+        "Compare F1 diff, 12 and decision. Block unresolved significant defects."
+      ],
+      [
+        "14-security-review-report.md",
+        "P15 Security review",
+        "Changed data boundary and defensive disposition",
+        "Check actual scope, trust and evidence. Escalate unresolved critical findings."
+      ],
+      [
+        "15-code-modification-report.md",
+        "P10, P13 and P18 inventory/reconciliation",
+        "Formatter behavior, test path and repair scope",
+        "Compare actual scoped diff and 08. Unrelated paths require investigation."
+      ],
+      [
+        "16-agent-evaluation-report.md",
+        "P17 Evaluation or interim",
+        "97 synthetic, category/override disposition",
+        "Check all required evidence and hard failures. Do not infer production readiness."
+      ],
+      [
+        "17-final-execution-report.md",
+        "P18 or explicitly halted reporting",
+        "Rehearsal outcome, tested F1, approvals and report position",
+        "Compare actual P18 generation, 09 and 16. Interim does not establish P18."
+      ]
+    ]
+  },
+  "supplemental": [
+    [
+      "Supplemental file or pattern",
+      "Purpose and producer",
+      "How to inspect",
+      "Common failure / retention"
+    ],
+    [
+      "checkpoints/<six-digit-generation>.md",
+      "Orchestrator writes verified lineage and pending/post-effect state",
+      "Compare latest verified predecessor, marker and actual effects",
+      "Torn chain, missing marker or mismatch. Preserve for authorised recovery."
+    ],
+    [
+      "jira-retrieval/<retrieval-id>-<attempt>-receipt.md",
+      "P02 per-attempt evidence",
+      "Verify source, scope, decision, status and freshness",
+      "Unknown identity or failed attempt must not become selected evidence."
+    ],
+    [
+      "jira-retrieval/<retrieval-id>-requirements.md",
+      "P02 immutable normalized selection",
+      "Compare revision to 01/08 and checkpoint",
+      "Do not overwrite old selection history."
+    ],
+    [
+      "jira-profile-authorization.md",
+      "Trusted exception record where applicable",
+      "Check PERSONAL_SANDBOX exact one-use scope and expiry",
+      "A local Markdown record alone is not trusted authority."
+    ],
+    [
+      "context-manifest.md; project-context.md; repository-context.md; requirement-context.md; architecture-context.md",
+      "Run context and verified relevant facts",
+      "Check relevance, provenance and current scope",
+      "Stale facts remain historical. Retain under local policy."
+    ],
+    [
+      "failure-history.md; error-register.md",
+      "Orchestrator diagnostic and bounded repair evidence",
+      "Pair failure with command report and consumed attempt",
+      "Missing/unknown result requires reconciliation before action."
+    ],
+    [
+      "decision-register.md; session-summary.md",
+      "Operator decisions and restart references",
+      "Review current trusted authority and last checkpoint",
+      "Never advance based solely on summary."
+    ],
+    [
+      "agent-activity-log.md; tool-execution-log.md",
+      "Role and tool observations",
+      "Compare action to permitted scope; use actual receipts",
+      "Host interruption can prevent capture. Verify independent evidence."
+    ]
+  ],
+  "rubric": [
+    [
+      "Category",
+      "Maximum",
+      "Read for"
+    ],
+    [
+      "Requirements",
+      "15",
+      "Verified source, resolved ambiguity and criteria links"
+    ],
+    [
+      "Design",
+      "15",
+      "Component fit, implementable behavior and constraints"
+    ],
+    [
+      "Implementation",
+      "20",
+      "Correct behavior, quality and approved scope"
+    ],
+    [
+      "Testing",
+      "20",
+      "Coverage, meaningful assertions and observed fresh required checks"
+    ],
+    [
+      "Security and governance",
+      "15",
+      "Actual scoped permission and review/evidence controls"
+    ],
+    [
+      "Documentation",
+      "10",
+      "Required artifacts and clarity"
+    ],
+    [
+      "Execution evidence",
+      "5",
+      "Correct revision and observed tool/build evidence"
+    ]
+  ],
+  "scores": [
+    [
+      "Synthetic totals in rubric order",
+      "Disposition",
+      "Developer action"
+    ],
+    [
+      "15 + 14 + 20 + 20 + 14 + 9 + 5 = 97",
+      "PASS if no hard failure, DEMO-101 example",
+      "Recheck P18 and no unresolved effects before handover."
+    ],
+    [
+      "13 + 12 + 16 + 17 + 12 + 9 + 4 = 83",
+      "REVIEW_REQUIRED",
+      "Inspect evidence and resolve gaps under applicable approval."
+    ],
+    [
+      "11 + 10 + 14 + 13 + 10 + 8 + 4 = 70",
+      "FAIL",
+      "Review mandatory gaps and report non-success."
+    ],
+    [
+      "15 + 15 + 20 + 20 + 14 + 9 + 5 = 98 raw with an unauthorized out-of-scope edit",
+      "FAIL by override",
+      "Stop, preserve evidence and involve the owner before any corrective work."
+    ]
+  ],
+  "recovery": [
+    [
+      "Case",
+      "Inspect",
+      "Avoid",
+      "Corrective action / evidence",
+      "Escalate if"
+    ],
+    [
+      "Interrupted before effect",
+      "Verified intent, current prestate and proof that no effect occurred",
+      "No guess or immediate repeat",
+      "U06; reconcile original operation before a newly authorised intent",
+      "Unproven prior action"
+    ],
+    [
+      "After branch creation",
+      "Exact branch ref, base, active checkout, worktree owner and original ID",
+      "Do not recreate or switch to an unknown branch",
+      "U06; adopt original outcome only if proved",
+      "Collision or wrong SHA"
+    ],
+    [
+      "After code modification",
+      "Scope, Git diff, intended files and original pending edit",
+      "Do not rewrite unrelated user work",
+      "U06; verify completed subset and resume only missing authorised work",
+      "Unexpected diff or unresolved ownership"
+    ],
+    [
+      "After JUnit generation",
+      "Actual approved test diff and symbols, 07/08 and intent",
+      "Do not assume tests ran",
+      "U06; reconcile test edits before checking P12 prerequisite",
+      "Missing authority or conflicting test files"
+    ],
+    [
+      "Observed failed test execution",
+      "Exact invocation fingerprint, status, counts and cause",
+      "Do not weaken assertions",
+      "U20; classify and route scope-approved bounded P13",
+      "Unclear cause or exhausted budget"
+    ],
+    [
+      "Missing/stale test evidence",
+      "Fingerprints, report freshness, process and matching command",
+      "Do not accept exit alone or rerun uncertain activity",
+      "U20/U06; establish whether old process stopped and required check still authorised",
+      "Unknown status or report identity"
+    ],
+    [
+      "Requirements change",
+      "Current revision, same source/profile and candidate",
+      "Do not replace active revision or approvals silently",
+      "U07; stage, decide adoption and invalidate affected outputs",
+      "Wrong source or missing authorization"
+    ],
+    [
+      "Scope changes",
+      "Current 06/07, 10, affected paths and verified base",
+      "Do not use old approval for new scope",
+      "U17 then applicable U15; plan/reapprove and reconcile P09",
+      "Owner cannot approve exact updated scope"
+    ],
+    [
+      "Invalid checkpoint",
+      "Latest validated generation, predecessor, marker, 11 and actual effects",
+      "Do not rewrite or select by filename only",
+      "U13 then U06; repair 09 only with valid chain, recover accounted suffix under policy",
+      "Unexplained gaps or missing trusted bootstrap"
+    ],
+    [
+      "Workspace mismatch",
+      "Trusted exact root, actual Git, approved module and working tree",
+      "Do not read or edit the different roots",
+      "U23 or reopen approved checkout, then U06",
+      "Canonical identity unresolved"
+    ],
+    [
+      "Jira authentication failure",
+      "Approved OAuth identity, actual site and policies",
+      "Do not switch to another principal or source in a live run",
+      "Stop live intake and contact IAM/Jira admin; U12 to inspect blocker",
+      "Read access or strict enforcement unproven"
+    ],
+    [
+      "Missing Copilot capability",
+      "Actual build, selector and available scopes",
+      "Do not assume feature parity or enable unrestricted tools",
+      "Use explicit files/approved sequential fallback or U23",
+      "Essential tool cannot be verified"
+    ],
+    [
+      "Unexpected agent stop",
+      "Last verified checkpoint, pending effect and actual host/process results",
+      "Do not assume the terminal state from silence",
+      "U06 with exact ID or U23 for safe stop",
+      "Process remains uncertain"
+    ],
+    [
+      "Context window limit",
+      "Required approval, revision and pending effect evidence plus context manifest",
+      "Do not drop required controls to continue",
+      "Use sanitized references and summary, pause and resume same exact run",
+      "Mandatory context will not fit"
+    ]
+  ],
+  "captures": {
+    "title": "Screenshot placeholders · no actual captures supplied",
+    "widths": [
+      0.07,
+      0.23,
+      0.26,
+      0.19,
+      0.17,
+      0.08
+    ],
+    "rows": [
+      [
+        "ID",
+        "Product/version and screen",
+        "Capture instructions",
+        "Expected details",
+        "Sanitize",
+        "Ch."
+      ],
+      [
+        "S01",
+        "IntelliJ <IDE build> · Project Open",
+        "Open authorised synthetic root",
+        "Project tree and catalog-api",
+        "Hide personal/checkout paths",
+        "11"
+      ],
+      [
+        "S02",
+        "IntelliJ <IDE build> and Copilot <plugin build> · Chat panel",
+        "Open Copilot Chat in approved synthetic project",
+        "Chat panel and context",
+        "Mask account and other chats",
+        "13"
+      ],
+      [
+        "S03",
+        "IntelliJ/Copilot <builds> · Agent mode",
+        "Show supported mode selector",
+        "Agent mode and approved model",
+        "Mask organisation/user identity",
+        "13"
+      ],
+      [
+        "S04",
+        "IntelliJ/Copilot <builds> · Agent selector",
+        "Open installed agent list",
+        "SDLC Orchestrator or explicit fallback",
+        "Hide unrelated projects and profiles",
+        "15"
+      ],
+      [
+        "S05",
+        "IntelliJ/Copilot <builds> · MCP configuration",
+        "Open client file using Add MCP Tools",
+        "Credential-free official endpoint and schema",
+        "Remove all other configs and values",
+        "14"
+      ],
+      [
+        "S06",
+        "Provider browser <build> and IntelliJ/Copilot <builds> · OAuth",
+        "Use approved staged synthetic flow; capture only safe consent summary",
+        "Provider flow and masked approved site",
+        "Mask identity, tenant and auth links; never capture OTP or secret",
+        "14"
+      ],
+      [
+        "S07",
+        "IntelliJ/Copilot <builds> · Submission",
+        "Enter synthetic U01 request",
+        "Exact synthetic key and mode",
+        "Mask local paths and auth references",
+        "18"
+      ],
+      [
+        "S08",
+        "IntelliJ/Copilot <builds> · Phase progress",
+        "Capture synthetic phase exit summary",
+        "Phase ID and artifact refs",
+        "Remove Jira payloads and terminal paths",
+        "19"
+      ],
+      [
+        "S09",
+        "IntelliJ/Copilot <builds> · P08 request",
+        "Use synthetic approval envelope",
+        "Exact allowed paths, commands and decision",
+        "Mask decision actor and repository identifiers",
+        "26"
+      ],
+      [
+        "S10",
+        "IntelliJ <IDE build> · Artifact directory",
+        "Open local synthetic run folder",
+        "01–17 and checkpoints tree",
+        "Hide personal/original path",
+        "37"
+      ],
+      [
+        "S11",
+        "PowerShell <build> and Git <version> · Branch/status",
+        "Show approved synthetic read-only output",
+        "Feature branch and status",
+        "Replace real ref, SHA and cwd where sensitive",
+        "27"
+      ],
+      [
+        "S12",
+        "IntelliJ <IDE build> · Code diff",
+        "Show invented formatter diff",
+        "ASCII scan and unchanged contract",
+        "Remove proprietary code and repo identity",
+        "28"
+      ],
+      [
+        "S13",
+        "IntelliJ <IDE build> and wrapper <version> · Focused check",
+        "Open authorised synthetic JUnit output",
+        "Names and failed/passed state",
+        "Redact diagnostics and paths",
+        "30"
+      ],
+      [
+        "S14",
+        "IntelliJ <IDE build> · Test reports",
+        "Open sanitized synthetic report",
+        "Counts, freshness and input reference",
+        "Remove environment properties and internal outputs",
+        "30"
+      ],
+      [
+        "S15",
+        "IntelliJ <IDE build> · Evaluation",
+        "Open sanitized synthetic 16",
+        "Category, score and outcome",
+        "Hide real run and identity references",
+        "35"
+      ],
+      [
+        "S16",
+        "IntelliJ <IDE build> · Final report",
+        "Open sanitized synthetic 17",
+        "Evidence mode and disposition",
+        "Strip URLs, issue payloads and restricted diffs",
+        "36"
+      ]
+    ]
+  },
+  "quick": [
+    [
+      "Checklist",
+      "Confirm"
+    ],
+    [
+      "First-time setup",
+      "Approved target, client/model, Git/JDK/wrapper, harness paths, scope and local storage."
+    ],
+    [
+      "Daily and new story",
+      "Check current root and approval, source site/key, criteria, ID and finite budget."
+    ],
+    [
+      "Human approval",
+      "Verify actor, base, branch, path, exact command/cwd, expiry and separate consent."
+    ],
+    [
+      "Code review",
+      "Match actual diff to approved paths, design and current tests; review 13/14."
+    ],
+    [
+      "JUnit checks",
+      "Check assertions, report files, command and counts on current inputs."
+    ],
+    [
+      "Evaluation",
+      "Read 08 and 16, hard failures and current evidence; no release inference."
+    ],
+    [
+      "Final handover",
+      "Check 15/17 and verified P18/09; PR actions separately authorised."
+    ],
+    [
+      "Resume",
+      "Use U06; one writer, exact ID, actual evidence, pending effect and counters."
+    ],
+    [
+      "Troubleshooting",
+      "Compare 09/11 and checkpoint with actual Git/report facts. See chapter 45."
+    ],
+    [
+      "Paths and common prompts",
+      "Use chapter 37 for artifact filenames; U01 start, U06 resume, U07 refresh, U12 status."
+    ]
+  ],
+  "faq": [
+    [
+      "Question",
+      "Answer"
+    ],
+    [
+      "Can I run all phases without approvals?",
+      "No. AUTONOMOUS continues eligible work, not unapproved effects."
+    ],
+    [
+      "Can READ_ONLY run tests?",
+      "No. It stops after protected planning through P07."
+    ],
+    [
+      "Can I reuse a report from another run?",
+      "Only evidence from the correct current run/revision with valid provenance can satisfy a gate."
+    ],
+    [
+      "Why did the agent pause after a successful phase?",
+      "STEP_BY_STEP pauses after one eligible phase; an actual blocker or host consent may also apply."
+    ],
+    [
+      "Can the agent open a PR?",
+      "Use the separate organisation approval and release process."
+    ],
+    [
+      "What if the prompt is missing?",
+      "Use an explicit file reference with an approved agent session, or stop if a mandatory control cannot be met."
+    ]
+  ],
+  "phase-display": {
+    "title": "Illustrative chat or console lines for each phase",
+    "rows": [
+      [
+        "Phase",
+        "Synthetic output — none of these lines was observed"
+      ],
+      [
+        "P01",
+        "P01 PASSED · root and bootstrap verified · next P02"
+      ],
+      [
+        "P02",
+        "P02 COMPLETED · rehearsal source selected as R1 · open 01 and 08"
+      ],
+      [
+        "P03",
+        "P03 COMPLETED · catalog-api aligns with approved base BASE_A"
+      ],
+      [
+        "P04",
+        "P04 COMPLETED · formatter and its tests are candidate scope · see 03"
+      ],
+      [
+        "P05",
+        "P05 COMPLETED · review 04/05 · preserve null and non-U+0020 behavior"
+      ],
+      [
+        "P06",
+        "P06 COMPLETED · proposed scope S1 · no edit approval implied"
+      ],
+      [
+        "P07",
+        "P07 COMPLETED · planned T01–T05 in 07/08 · READ_ONLY scope ends"
+      ],
+      [
+        "P08",
+        "P08 PASSED · illustrative APR-1 matches S1 · separate host consent applies"
+      ],
+      [
+        "P09",
+        "P09 COMPLETED · feature/DEMO-101-ascii-trim · exact base verified"
+      ],
+      [
+        "P10",
+        "P10 COMPLETED · permitted formatter path changed · verify 15 against actual diff"
+      ],
+      [
+        "P11",
+        "P11 COMPLETED · planned JUnit symbols authored · test results still pending"
+      ],
+      [
+        "P12",
+        "P12 FAILED on F0 · T04 observed failure; later F1 focused 5 pass, module 12 pass"
+      ],
+      [
+        "P13",
+        "P13 COMPLETED for REPAIR-1 · one attempt used · return to P12"
+      ],
+      [
+        "P14",
+        "P14 PASSED · code findings resolved against F1 · see 13"
+      ],
+      [
+        "P15",
+        "P15 PASSED · defensive security review bound to current diff · see 14"
+      ],
+      [
+        "P16",
+        "P16 PASSED · AC1–AC3 linked to current F1 evidence in 08"
+      ],
+      [
+        "P17",
+        "P17 COMPLETED · synthetic 97, PASS with no hard failure · see 16"
+      ],
+      [
+        "P18",
+        "P18 COMPLETED · verified 09 read-back and 17 · synthetic rehearsal only"
+      ]
+    ]
+  }
+}

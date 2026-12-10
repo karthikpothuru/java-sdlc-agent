@@ -1,0 +1,4 @@
+Read-only reference baseline self-check. No reconstruction or native run performed.
+Normalized canonical SHA-256 8ae74f34ffcbd2f4ef6e3083edd27552d9ea83dfe338ff85c7b6900edf96a8d9
+Checked 119/119 scoped paths; optional targets missing: 0
+STATIC STRUCTURE ONLY. Record simulation and approved native observations separately.

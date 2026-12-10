@@ -1,0 +1,141 @@
+{
+  "suite": {
+    "title": "Enterprise documentation suite map",
+    "flow": [
+      "01 Handbook and navigation",
+      "02–04 Architecture, comparison and phase specification",
+      "05–08 Deployment, developer guide, source and reconstruction",
+      "09 Operations, assurance, maintenance and support"
+    ],
+    "note": "Use volume and chapter anchors to navigate the portable Word release."
+  },
+  "architecture": {
+    "title": "High-level existing harness",
+    "flow": [
+      "Copilot host and independently configured controls",
+      "SDLC Orchestrator, policies, phase graph and bounded roles",
+      "Approved workspace, Git, Jira read and build/test tools",
+      "Protected checkpoint chain, artifacts and verified reporting"
+    ],
+    "note": "The reviewed source declares procedures; host, model and external controls determine actual behavior."
+  },
+  "workflow": {
+    "title": "Complete canonical P01–P18 lifecycle",
+    "canonical_workflow": true,
+    "note": "The 18 phase labels are read from the canonical workflow."
+  },
+  "deployment": {
+    "title": "Choose a deployment approach",
+    "flow": [
+      "Is approved exact distribution available? Use A when authorised",
+      "Can approved listings be reproduced? Use B and verify byte and text scope",
+      "Is independent behavioral implementation authorised? Use C",
+      "Validate overlay, client and actual permissions before deployment"
+    ],
+    "note": "No route bypasses source distribution or owner approval."
+  },
+  "reconstruction": {
+    "title": "Independent reconstruction flow",
+    "flow": [
+      "Approve target, distribution and assistant",
+      "Use D04 exact listings or RM00 and staged D05 prompts",
+      "Check 119 scoped paths, ownership, dependencies and compatible behavior",
+      "Record evidence and obtain separate target qualification"
+    ],
+    "note": "Verified reference extracts do not establish independent reconstruction in a new environment."
+  },
+  "onboarding": {
+    "title": "Developer onboarding journey",
+    "flow": [
+      "Verify exact story and managed tools",
+      "Prepare checkout, approved scope and local artifacts",
+      "Run eligible planning and check authorization",
+      "Review fresh tests, evaluation and P18 before handover"
+    ],
+    "note": "Volume 06 includes a fictional DEMO-101 tutorial and prepared developer prompts."
+  },
+  "evaluation-governance": {
+    "title": "Evaluation and governance overview",
+    "flow": [
+      "Check exact approved mode, profile, authority and tools",
+      "Gather current verified phase, test and approval evidence",
+      "Score and apply mandatory P17 hard-failure overrides",
+      "Reconcile P18 report and verified checkpoint"
+    ],
+    "note": "A passing score alone cannot supply missing gates."
+  },
+  "support": {
+    "title": "Proposed operational support model",
+    "flow": [
+      "Developer captures last trusted phase and outcome",
+      "Technical lead verifies scope and routes unclear evidence",
+      "Platform, Jira/IAM and Git owners verify actual controls",
+      "Security owns incident intake and restricted evidence handling"
+    ],
+    "note": "Support model is proposed; current canonical run evidence stays local."
+  },
+  "maintenance": {
+    "title": "Maintenance and enhancement lifecycle",
+    "flow": [
+      "Freeze approved baseline and trace exact source consumers",
+      "Plan compatibility, security and evidence effects",
+      "Verify static and simulated decisions plus authorised actual checks",
+      "Publish reviewed documentation and change evidence"
+    ],
+    "note": "Volume 09 lists 45 proposed enhancement cases. None was implemented."
+  },
+  "audiences": {
+    "title": "Audience reading paths",
+    "columns": [
+      [
+        "Architecture and leadership",
+        "01 oversight and readiness",
+        "02/03 architecture and alternatives",
+        "09 governance and maturity"
+      ],
+      [
+        "Delivery and developer",
+        "05 prerequisites and deployment",
+        "06 onboarding and recovery",
+        "04 exact phase gates"
+      ],
+      [
+        "Maintenance and reconstruction",
+        "07 canonical source and drift",
+        "08 prompts and verification",
+        "09 operations and proposals"
+      ]
+    ],
+    "note": "The audience matrix gives chapter-by-chapter navigation."
+  },
+  "assurance": {
+    "title": "Documentation validation flow",
+    "flow": [
+      "Verify canonical baseline and prior Word inventory",
+      "Re-extract source listings and verify raw and normalized checksums",
+      "Re-open prompts, review 9 volumes and release checksums",
+      "Separate pending visual and runtime checks"
+    ],
+    "note": "Release is conditional documentation, without production qualification."
+  },
+  "adoption": {
+    "title": "Proposed enterprise adoption roadmap",
+    "flow": [
+      "Review contextual approvals, source, skills and owner roles",
+      "Qualify managed client, exact controls and synthetic workflows",
+      "Verify incident and recovery handling on approved target",
+      "Consider independent enforcement and centralized assurance"
+    ],
+    "note": "Progress based on observed evidence rather than a readiness score."
+  },
+  "production": {
+    "title": "Production qualification roadmap",
+    "flow": [
+      "Authorize exact target, identity, client and commands",
+      "Verify actual technical controls and current test evidence",
+      "Exercise separately approved Jira-to-P18 and recovery cases",
+      "Review formal sign-off or preserve blockers"
+    ],
+    "note": "This roadmap is unexecuted. See volume 09 chapter 58."
+  }
+}

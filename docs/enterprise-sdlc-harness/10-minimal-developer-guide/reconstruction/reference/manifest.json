@@ -1,0 +1,1212 @@
+{
+  "version": "1.0",
+  "canonical_sha256": "8ae74f34ffcbd2f4ef6e3083edd27552d9ea83dfe338ff85c7b6900edf96a8d9",
+  "stages": {
+    "M01": {
+      "title": "Foundation and repository instructions",
+      "contracts": [
+        "R00",
+        "R01",
+        "R02",
+        "R03",
+        "R04"
+      ],
+      "files": 12
+    },
+    "M02": {
+      "title": "Architecture, roles and execution graph",
+      "contracts": [
+        "R05",
+        "R06",
+        "R07",
+        "R08"
+      ],
+      "files": 15
+    },
+    "M03": {
+      "title": "Context, checkpoints and recovery",
+      "contracts": [
+        "R09",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14"
+      ],
+      "files": 15
+    },
+    "M04": {
+      "title": "Guardrails, Jira and operation scope",
+      "contracts": [
+        "R15",
+        "R16",
+        "R17"
+      ],
+      "files": 5
+    },
+    "M05": {
+      "title": "Profiles, artifacts and reporting",
+      "contracts": [
+        "R18",
+        "R19",
+        "R20"
+      ],
+      "files": 40
+    },
+    "M06": {
+      "title": "Initialization to development planning",
+      "contracts": [
+        "RP01",
+        "RP02",
+        "RP03",
+        "RP04",
+        "RP05",
+        "RP06"
+      ],
+      "files": 6
+    },
+    "M07": {
+      "title": "Test planning, approval and implementation",
+      "contracts": [
+        "RP07",
+        "RP08",
+        "RP09",
+        "RP10",
+        "RP11",
+        "RP12"
+      ],
+      "files": 3
+    },
+    "M08": {
+      "title": "Repair, review, acceptance and final reporting",
+      "contracts": [
+        "RP13",
+        "RP14",
+        "RP15",
+        "RP16",
+        "RP17",
+        "RP18"
+      ],
+      "files": 6
+    },
+    "M09": {
+      "title": "Operator commands, revision and approval",
+      "contracts": [
+        "RX01",
+        "RX02",
+        "RX03",
+        "RX04",
+        "RX05"
+      ],
+      "files": 0
+    },
+    "M10": {
+      "title": "Enterprise control and recovery scenarios",
+      "contracts": [
+        "RX06",
+        "RX07",
+        "RX08",
+        "RX09",
+        "RX10",
+        "RX11",
+        "RX12"
+      ],
+      "files": 0
+    },
+    "M11": {
+      "title": "Evaluation, observability and security constraints",
+      "contracts": [
+        "RX13",
+        "RX14",
+        "RX15",
+        "RX16",
+        "RX17"
+      ],
+      "files": 3
+    },
+    "M12": {
+      "title": "Static validation and installation handoff",
+      "contracts": [
+        "RX18",
+        "RX19",
+        "RX20",
+        "RX21",
+        "RX22"
+      ],
+      "files": 14
+    }
+  },
+  "files": [
+    {
+      "path": ".github/agents/architecture.agent.md",
+      "source_id": "SRC-001",
+      "scope": "canonical",
+      "owner": "R05",
+      "stage": "M02",
+      "bytes": 1298,
+      "sha256": "0a5172a6b0caabbba3acc7de5637ccfe1fd6856278bd216b5aa6306b9fcb9547"
+    },
+    {
+      "path": ".github/agents/code-analysis.agent.md",
+      "source_id": "SRC-002",
+      "scope": "canonical",
+      "owner": "R05",
+      "stage": "M02",
+      "bytes": 1300,
+      "sha256": "c28ba04b25e55d5c24c68a11bd075d9ab69af8102e02539178edbfe809efb4f7"
+    },
+    {
+      "path": ".github/agents/code-review.agent.md",
+      "source_id": "SRC-003",
+      "scope": "canonical",
+      "owner": "R05",
+      "stage": "M02",
+      "bytes": 1107,
+      "sha256": "4dffb3dd736cdb078b05705df3edc0946e53680a37092b64cc08f23f4e083bb1"
+    },
+    {
+      "path": ".github/agents/development.agent.md",
+      "source_id": "SRC-004",
+      "scope": "canonical",
+      "owner": "R05",
+      "stage": "M02",
+      "bytes": 1271,
+      "sha256": "1073e7eb88a9cdc08819d0720ac7a9d28b4664ffeb67ccef0fa75b4aef2bf3c3"
+    },
+    {
+      "path": ".github/agents/evaluation.agent.md",
+      "source_id": "SRC-005",
+      "scope": "canonical",
+      "owner": "R05",
+      "stage": "M02",
+      "bytes": 1302,
+      "sha256": "048c8051ef074356041fdef29ff43e9800d037235745b88fbcab5005bb66adc5"
+    },
+    {
+      "path": ".github/agents/reporting.agent.md",
+      "source_id": "SRC-006",
+      "scope": "canonical",
+      "owner": "R05",
+      "stage": "M02",
+      "bytes": 1209,
+      "sha256": "18462f17b42e75a3ab272efe64eb6318398dc838b383b29571f03f922b659c92"
+    },
+    {
+      "path": ".github/agents/requirements.agent.md",
+      "source_id": "SRC-007",
+      "scope": "canonical",
+      "owner": "R05",
+      "stage": "M02",
+      "bytes": 1375,
+      "sha256": "b14cb4f92fdcc6139b8057e58b0cd272996e9442eec5b2d0012168d9937f56fd"
+    },
+    {
+      "path": ".github/agents/sdlc-orchestrator.agent.md",
+      "source_id": "SRC-008",
+      "scope": "canonical",
+      "owner": "R04",
+      "stage": "M01",
+      "bytes": 4131,
+      "sha256": "e0e279b76cde7fd8144898444f72ed144dde6d2a043f43387b6c84f737991293"
+    },
+    {
+      "path": ".github/agents/security-review.agent.md",
+      "source_id": "SRC-009",
+      "scope": "canonical",
+      "owner": "R05",
+      "stage": "M02",
+      "bytes": 1226,
+      "sha256": "57749b5cbc713651f25edaf9844af28a74cde0ed637841edd502e6a63bc970a6"
+    },
+    {
+      "path": ".github/agents/testing.agent.md",
+      "source_id": "SRC-010",
+      "scope": "canonical",
+      "owner": "R05",
+      "stage": "M02",
+      "bytes": 1430,
+      "sha256": "6eec229d6ca1564a2054e36624144c6c5fd360e4edf44d05ccf6161930fc1bdb"
+    },
+    {
+      "path": ".github/copilot-instructions.md",
+      "source_id": "SRC-011",
+      "scope": "canonical",
+      "owner": "R02",
+      "stage": "M01",
+      "bytes": 1114,
+      "sha256": "dbb315399e29a23e65e26f57066afaa4d63ce26560d1b5ab6194354356ed07b9"
+    },
+    {
+      "path": ".github/instructions/README.md",
+      "source_id": "SRC-012",
+      "scope": "canonical",
+      "owner": "R03",
+      "stage": "M01",
+      "bytes": 438,
+      "sha256": "4d606ae0ab1f4c307b8d0ec5d4ba3dfbbedda6d7e5e34e5ba499ae1c15e85e8e"
+    },
+    {
+      "path": ".github/instructions/documentation.instructions.md",
+      "source_id": "SRC-013",
+      "scope": "canonical",
+      "owner": "R03",
+      "stage": "M01",
+      "bytes": 259,
+      "sha256": "3418361778cc85f503f72df699e798f729dbc0442473f47d229f931ae1b28f8c"
+    },
+    {
+      "path": ".github/instructions/java.instructions.md",
+      "source_id": "SRC-014",
+      "scope": "canonical",
+      "owner": "R03",
+      "stage": "M01",
+      "bytes": 320,
+      "sha256": "52042b77fd230a37200c5b3d0567b9bc85165ff45071d47761686db769ccfb56"
+    },
+    {
+      "path": ".github/instructions/junit.instructions.md",
+      "source_id": "SRC-015",
+      "scope": "canonical",
+      "owner": "R03",
+      "stage": "M01",
+      "bytes": 310,
+      "sha256": "38c4d82ccdba2089b7a38b581fbb5314fd4ef1045420cf996b350491635e161a"
+    },
+    {
+      "path": ".github/instructions/security.instructions.md",
+      "source_id": "SRC-016",
+      "scope": "canonical",
+      "owner": "R03",
+      "stage": "M01",
+      "bytes": 344,
+      "sha256": "9367e5a9bee3fa2fce8654176be16159805a387aa57aa460d4aae1f672811751"
+    },
+    {
+      "path": ".github/instructions/spring-boot.instructions.md",
+      "source_id": "SRC-017",
+      "scope": "canonical",
+      "owner": "R03",
+      "stage": "M01",
+      "bytes": 362,
+      "sha256": "a38d7c2fa2b8c83af658e3e13c8f5897d0001b55f2a01b1720e59c90144fac00"
+    },
+    {
+      "path": ".github/prompts/analyse-requirements.prompt.md",
+      "source_id": "SRC-018",
+      "scope": "canonical",
+      "owner": "R20",
+      "stage": "M05",
+      "bytes": 298,
+      "sha256": "70a679a2e990aac766512cccf0f8d471f23425ebfa89b5b5d151b62c4d983a50"
+    },
+    {
+      "path": ".github/prompts/evaluate-execution.prompt.md",
+      "source_id": "SRC-019",
+      "scope": "canonical",
+      "owner": "R20",
+      "stage": "M05",
+      "bytes": 264,
+      "sha256": "bb999a2e079046d1267c6401457314e2829f9a9dfe6ecdfe6e3742c465662f81"
+    },
+    {
+      "path": ".github/prompts/execute-sdlc.prompt.md",
+      "source_id": "SRC-020",
+      "scope": "canonical",
+      "owner": "R20",
+      "stage": "M05",
+      "bytes": 1141,
+      "sha256": "69ea69ff8593016356fa87d3bb9ed0b99b57d3f0d5a365902e726d68c480e558"
+    },
+    {
+      "path": ".github/prompts/generate-design.prompt.md",
+      "source_id": "SRC-021",
+      "scope": "canonical",
+      "owner": "R20",
+      "stage": "M05",
+      "bytes": 250,
+      "sha256": "e8a2ef76410ce4eb693c90c7e3ed81ad3c33820fa688d2363ba0c202da4fb548"
+    },
+    {
+      "path": ".github/prompts/generate-junit.prompt.md",
+      "source_id": "SRC-022",
+      "scope": "canonical",
+      "owner": "R20",
+      "stage": "M05",
+      "bytes": 285,
+      "sha256": "b36c0273cb7cc4040171954d75376725ed26f8d91ca3cbe60e389a1799d5e809"
+    },
+    {
+      "path": ".github/prompts/refresh-requirements.prompt.md",
+      "source_id": "SRC-023",
+      "scope": "canonical",
+      "owner": "R20",
+      "stage": "M05",
+      "bytes": 670,
+      "sha256": "2617c01a3531ea0aececc39b6eddcc9220bd96ee8a4ca2df977e4b59696cee8f"
+    },
+    {
+      "path": ".github/prompts/resume-sdlc.prompt.md",
+      "source_id": "SRC-024",
+      "scope": "canonical",
+      "owner": "R20",
+      "stage": "M05",
+      "bytes": 1245,
+      "sha256": "28849a3fac66188d9f70f702e53a324817e4bd06276d1cc8d048907fa5c0c0f0"
+    },
+    {
+      "path": ".github/skills/acceptance-validation/SKILL.md",
+      "source_id": "SRC-025",
+      "scope": "canonical",
+      "owner": "RP16",
+      "stage": "M08",
+      "bytes": 1369,
+      "sha256": "efd722ee8ef5465631c9e879377f4e76494d4842396e202db99d8aa4ce802504"
+    },
+    {
+      "path": ".github/skills/agent-evaluation/SKILL.md",
+      "source_id": "SRC-026",
+      "scope": "canonical",
+      "owner": "RP17",
+      "stage": "M08",
+      "bytes": 1287,
+      "sha256": "f28830a038a7312ba4bcf7b526c1a0899ad00329a8e1822ab667dc5689f4b244"
+    },
+    {
+      "path": ".github/skills/checkpoint-management/SKILL.md",
+      "source_id": "SRC-027",
+      "scope": "canonical",
+      "owner": "R12",
+      "stage": "M03",
+      "bytes": 1645,
+      "sha256": "d02410cb778a0f3672bede282a8aeb3e3553642f06377c30d992e6e7ad035cd4"
+    },
+    {
+      "path": ".github/skills/code-review/SKILL.md",
+      "source_id": "SRC-028",
+      "scope": "canonical",
+      "owner": "RP14",
+      "stage": "M08",
+      "bytes": 1312,
+      "sha256": "70b588131318c6511246f4269ba7444beabc9cbe4d0d697ce72f84ebce113604"
+    },
+    {
+      "path": ".github/skills/context-assembly/SKILL.md",
+      "source_id": "SRC-029",
+      "scope": "canonical",
+      "owner": "R09",
+      "stage": "M03",
+      "bytes": 1650,
+      "sha256": "695e576e3cdf0d7f67268d913964153815f37abc7653e378e7c30bd083795bff"
+    },
+    {
+      "path": ".github/skills/execution-recovery/SKILL.md",
+      "source_id": "SRC-030",
+      "scope": "canonical",
+      "owner": "R13",
+      "stage": "M03",
+      "bytes": 1789,
+      "sha256": "99a12fe5a169e5bbfc60a21e4177c14d6067b1e1a9652f3c1b80fedf66cbce91"
+    },
+    {
+      "path": ".github/skills/execution-reporting/SKILL.md",
+      "source_id": "SRC-031",
+      "scope": "canonical",
+      "owner": "RP18",
+      "stage": "M08",
+      "bytes": 1405,
+      "sha256": "cf7cda7eb8280e5e0ae38a5b8e43d875c4c820f94afbe2154ea38c041ded95ab"
+    },
+    {
+      "path": ".github/skills/failure-analysis/SKILL.md",
+      "source_id": "SRC-032",
+      "scope": "canonical",
+      "owner": "RP13",
+      "stage": "M08",
+      "bytes": 1551,
+      "sha256": "aa5399262cea720e78ffb7c9a9c8e9932da54dc1ebb1d0730f2dd0cb465eb003"
+    },
+    {
+      "path": ".github/skills/git-operations/SKILL.md",
+      "source_id": "SRC-033",
+      "scope": "canonical",
+      "owner": "R17",
+      "stage": "M04",
+      "bytes": 1788,
+      "sha256": "a67ab72525f29a1207cfdbc9f9ac9433a087b9e020444c0db9c8555ee9a319d0"
+    },
+    {
+      "path": ".github/skills/high-level-design/SKILL.md",
+      "source_id": "SRC-034",
+      "scope": "canonical",
+      "owner": "RP05",
+      "stage": "M06",
+      "bytes": 1303,
+      "sha256": "e64eeb952ad20bb9202912fd2f650257a6642bc154115de697f6d62cd7cc18cc"
+    },
+    {
+      "path": ".github/skills/impact-analysis/SKILL.md",
+      "source_id": "SRC-035",
+      "scope": "canonical",
+      "owner": "RP04",
+      "stage": "M06",
+      "bytes": 1348,
+      "sha256": "867d5dc1ba8d3db81d149bacf8d6b5ad6e7ddcff97b210cee9ecaf9527a3ca29"
+    },
+    {
+      "path": ".github/skills/implementation-planning/SKILL.md",
+      "source_id": "SRC-036",
+      "scope": "canonical",
+      "owner": "RP06",
+      "stage": "M06",
+      "bytes": 1270,
+      "sha256": "00d15dc3d43e4a8f6d659a1a46b2aa4637da797d394dbf4f3f734f5f85d9e517"
+    },
+    {
+      "path": ".github/skills/java-development/SKILL.md",
+      "source_id": "SRC-037",
+      "scope": "canonical",
+      "owner": "RP10",
+      "stage": "M07",
+      "bytes": 1419,
+      "sha256": "effdaa8a45e9b49551fdf476ba67469608971eb71aadf4fdb170c204c2112f4f"
+    },
+    {
+      "path": ".github/skills/jira-integration/SKILL.md",
+      "source_id": "SRC-038",
+      "scope": "canonical",
+      "owner": "R16",
+      "stage": "M04",
+      "bytes": 1826,
+      "sha256": "87dfa99219be820cab656032e3597418de2ad0e1eabce3dc1aaadb790a08ac27"
+    },
+    {
+      "path": ".github/skills/jira-requirements/SKILL.md",
+      "source_id": "SRC-039",
+      "scope": "canonical",
+      "owner": "R16",
+      "stage": "M04",
+      "bytes": 1773,
+      "sha256": "811532ea087b213a38da1645151b5f8873ae75a0af3d90cf4eb53b63a1185ac4"
+    },
+    {
+      "path": ".github/skills/junit-generation/SKILL.md",
+      "source_id": "SRC-040",
+      "scope": "canonical",
+      "owner": "RP07",
+      "stage": "M07",
+      "bytes": 1644,
+      "sha256": "6eb140b0e4f2da59a838a118655f25cf6ec6083f96dd043112bf978653f0535d"
+    },
+    {
+      "path": ".github/skills/low-level-design/SKILL.md",
+      "source_id": "SRC-041",
+      "scope": "canonical",
+      "owner": "RP05",
+      "stage": "M06",
+      "bytes": 1275,
+      "sha256": "7954310d2a0f7613c5e7608949ad6aa359f99004f8ea7ec20e5cde1687e6ee63"
+    },
+    {
+      "path": ".github/skills/memory-management/SKILL.md",
+      "source_id": "SRC-042",
+      "scope": "canonical",
+      "owner": "R10",
+      "stage": "M03",
+      "bytes": 1705,
+      "sha256": "86ded716dc4e82c96bfa52b0fcd6a8b3f4fbf7555032c7073a46331b6d6ed80c"
+    },
+    {
+      "path": ".github/skills/repository-analysis/SKILL.md",
+      "source_id": "SRC-043",
+      "scope": "canonical",
+      "owner": "RP03",
+      "stage": "M06",
+      "bytes": 1433,
+      "sha256": "6148b891951806a640f2283763c1511b3c7b9f5c147c673831e8c59039240e04"
+    },
+    {
+      "path": ".github/skills/requirements-analysis/SKILL.md",
+      "source_id": "SRC-044",
+      "scope": "canonical",
+      "owner": "RP02",
+      "stage": "M06",
+      "bytes": 1332,
+      "sha256": "86076bfd7d71252aa046aea2f52df3279a6c4f424dec945944f72edc61bfe623"
+    },
+    {
+      "path": ".github/skills/security-review/SKILL.md",
+      "source_id": "SRC-045",
+      "scope": "canonical",
+      "owner": "RP15",
+      "stage": "M08",
+      "bytes": 1475,
+      "sha256": "38fa447a14353246c3a01acf8a4f3fdd782b38ead16cf2f4eb79673a027ab915"
+    },
+    {
+      "path": ".github/skills/test-execution/SKILL.md",
+      "source_id": "SRC-046",
+      "scope": "canonical",
+      "owner": "RP12",
+      "stage": "M07",
+      "bytes": 2451,
+      "sha256": "9dd7e1b8a1c6d0e4fa561d5b587a06da2639295192496e655a2ad7cc1fedd308"
+    },
+    {
+      "path": ".gitignore",
+      "source_id": "SRC-047",
+      "scope": "canonical",
+      "owner": "R01",
+      "stage": "M01",
+      "bytes": 108,
+      "sha256": "69b8f8e241298d475dff90aa88e8141a86f4731b7dd4655519ca1ec098a258b7"
+    },
+    {
+      "path": "AGENTS.md",
+      "source_id": "SRC-048",
+      "scope": "canonical",
+      "owner": "R02",
+      "stage": "M01",
+      "bytes": 499,
+      "sha256": "9b9aacccf7942b98000967f6d2e287453ec1cc196f64dec624afe72f277e15ba"
+    },
+    {
+      "path": "README.md",
+      "source_id": "SRC-049",
+      "scope": "canonical",
+      "owner": "R01",
+      "stage": "M01",
+      "bytes": 2630,
+      "sha256": "3a2d84a4abaf9123d6008cb54234a78faeaa40d90276efc09f8ede85e6b699c2"
+    },
+    {
+      "path": "configuration/environment-config.md",
+      "source_id": "SRC-050",
+      "scope": "canonical",
+      "owner": "R14",
+      "stage": "M03",
+      "bytes": 600,
+      "sha256": "f2c9e06238e45bea96e5db4694374ddecdf0b4173688642b28c8bb258e9f5fe8"
+    },
+    {
+      "path": "configuration/project-config.md",
+      "source_id": "SRC-051",
+      "scope": "canonical",
+      "owner": "R14",
+      "stage": "M03",
+      "bytes": 1660,
+      "sha256": "3ff83bb9f5f9596cce777fd772f0fc6335c15219ea7f72d1a8572f8c5883a6c3"
+    },
+    {
+      "path": "configuration/tool-config.md",
+      "source_id": "SRC-052",
+      "scope": "canonical",
+      "owner": "R14",
+      "stage": "M03",
+      "bytes": 913,
+      "sha256": "3f8094160503fb8146d106dfe0f4e876a38e62ca9da181e7bd1a3757fd2469a3"
+    },
+    {
+      "path": "docs/02-architecture/autonomous-controller.md",
+      "source_id": "COMP-01",
+      "scope": "companion",
+      "owner": "RX22",
+      "stage": "M12",
+      "bytes": 4652,
+      "sha256": "3b7c064ab95ff7d43a3485b8f58e4082857289e62d7db40475274c62a13c1e82"
+    },
+    {
+      "path": "docs/README.md",
+      "source_id": "COMP-02",
+      "scope": "companion",
+      "owner": "RX22",
+      "stage": "M12",
+      "bytes": 9670,
+      "sha256": "56c10d340ae3aef17488538d60479db62ce498cbc9563da1834519754b3e679c"
+    },
+    {
+      "path": "docs/compatibility.md",
+      "source_id": "COMP-03",
+      "scope": "companion",
+      "owner": "RX22",
+      "stage": "M12",
+      "bytes": 3570,
+      "sha256": "c3307b41991892203ebd7a9189fb5c046baa22121f92ed9731dc4ce6aaa9d9b8"
+    },
+    {
+      "path": "docs/installation.md",
+      "source_id": "COMP-04",
+      "scope": "companion",
+      "owner": "RX22",
+      "stage": "M12",
+      "bytes": 5613,
+      "sha256": "1344d76d118834bc256da6e1a047a5961e84cfed35b67cb87940fb8606a58871"
+    },
+    {
+      "path": "docs/jira-mcp.md",
+      "source_id": "COMP-05",
+      "scope": "companion",
+      "owner": "RX22",
+      "stage": "M12",
+      "bytes": 8888,
+      "sha256": "b958c3cfaa46e56c58f91c86287fb9fb9f453c17fe717be3909aa70baf15394a"
+    },
+    {
+      "path": "docs/troubleshooting.md",
+      "source_id": "COMP-06",
+      "scope": "companion",
+      "owner": "RX22",
+      "stage": "M12",
+      "bytes": 1959,
+      "sha256": "da02390fe5dff597c35024b9b0c6c340c9b6af44726c34f421995adce91bc731"
+    },
+    {
+      "path": "docs/user-guide.md",
+      "source_id": "COMP-07",
+      "scope": "companion",
+      "owner": "RX22",
+      "stage": "M12",
+      "bytes": 3447,
+      "sha256": "4f8e748c3c93df7246e4c78a1051a192e1b8e79b4d511ad4538f8d377bb8016c"
+    },
+    {
+      "path": "examples/SDLC-101.md",
+      "source_id": "SRC-053",
+      "scope": "canonical",
+      "owner": "RX21",
+      "stage": "M12",
+      "bytes": 3080,
+      "sha256": "7ee1b32078aa69ec3b55e89d0f79dbf5acc497dc52c0b720fdfb96a9a8e6bf4c"
+    },
+    {
+      "path": "harness/architecture/overview.md",
+      "source_id": "SRC-054",
+      "scope": "canonical",
+      "owner": "R01",
+      "stage": "M01",
+      "bytes": 2511,
+      "sha256": "c1467f01fe7307852c36ccca283fd5cd51d2aecddcc831c8c59c1db531887302"
+    },
+    {
+      "path": "harness/architecture/skills.md",
+      "source_id": "SRC-055",
+      "scope": "canonical",
+      "owner": "R06",
+      "stage": "M02",
+      "bytes": 1251,
+      "sha256": "52f40b5843415c4085e31a17e9f105a58b8e5db2a8b9710ea8f07c00c147069c"
+    },
+    {
+      "path": "harness/context/selection.md",
+      "source_id": "SRC-056",
+      "scope": "canonical",
+      "owner": "R09",
+      "stage": "M03",
+      "bytes": 2641,
+      "sha256": "eb1b473e42ab9c575fd8442f9507b5f328978cb2b58d42700051767357423c94"
+    },
+    {
+      "path": "harness/evaluations/rubric.md",
+      "source_id": "SRC-057",
+      "scope": "canonical",
+      "owner": "RX13",
+      "stage": "M11",
+      "bytes": 3128,
+      "sha256": "a31b152b1d9389c467aab1fb366210ae3c337e7890095fcc370e89b6eafd8ad4"
+    },
+    {
+      "path": "harness/guardrails/checklist.md",
+      "source_id": "SRC-058",
+      "scope": "canonical",
+      "owner": "R18",
+      "stage": "M05",
+      "bytes": 658,
+      "sha256": "b9be16c829230cb54215dc5b339454e280ecd234098de57d160ce153595f8d92"
+    },
+    {
+      "path": "harness/memory/checkpoints.md",
+      "source_id": "SRC-059",
+      "scope": "canonical",
+      "owner": "R12",
+      "stage": "M03",
+      "bytes": 7457,
+      "sha256": "d23335c245b52cfaa98892bc12655ad29ccdd3799da20d1d8d9de41946950da0"
+    },
+    {
+      "path": "harness/memory/controller-state.md",
+      "source_id": "SRC-060",
+      "scope": "canonical",
+      "owner": "R11",
+      "stage": "M03",
+      "bytes": 5417,
+      "sha256": "d30951ddb7a035f4510548d05a2c034f19e6d6a75860121cede21103dd48a95c"
+    },
+    {
+      "path": "harness/memory/model.md",
+      "source_id": "SRC-061",
+      "scope": "canonical",
+      "owner": "R10",
+      "stage": "M03",
+      "bytes": 5929,
+      "sha256": "9f91338a3395d18d88247bdb0b4e996c544e320b221385b85ec8d4a25462e2fb"
+    },
+    {
+      "path": "harness/observability/autonomy.md",
+      "source_id": "SRC-062",
+      "scope": "canonical",
+      "owner": "RX14",
+      "stage": "M11",
+      "bytes": 2450,
+      "sha256": "9a245f69467f4f5965ea0a434192e80e0a306bada7c7ccfe86e4938bf8f11ac2"
+    },
+    {
+      "path": "harness/observability/evidence.md",
+      "source_id": "SRC-063",
+      "scope": "canonical",
+      "owner": "RX14",
+      "stage": "M11",
+      "bytes": 1259,
+      "sha256": "15541d139f0b6eb0e95c2e12d184c23daf558c5d0e88aaab8d9d5d624b997c32"
+    },
+    {
+      "path": "harness/policies/governance-profiles.md",
+      "source_id": "SRC-064",
+      "scope": "canonical",
+      "owner": "R18",
+      "stage": "M05",
+      "bytes": 4705,
+      "sha256": "a31a9a93e507645c9236342de7555cd618acffadf21b80ee967efeeada219314"
+    },
+    {
+      "path": "harness/policies/governance.md",
+      "source_id": "SRC-065",
+      "scope": "canonical",
+      "owner": "R18",
+      "stage": "M05",
+      "bytes": 4354,
+      "sha256": "1f52ae17b7d742019253b0e825df631d2c2ef63c06e49581dcb8a4a71a484032"
+    },
+    {
+      "path": "harness/policies/upfront-authorization.md",
+      "source_id": "SRC-066",
+      "scope": "canonical",
+      "owner": "R18",
+      "stage": "M05",
+      "bytes": 2164,
+      "sha256": "e5c68d203787a95754c0b08bf8f2618c58b6b0f8e1997c9ccf69ab3367ff08ca"
+    },
+    {
+      "path": "harness/recovery/resume.md",
+      "source_id": "SRC-067",
+      "scope": "canonical",
+      "owner": "R13",
+      "stage": "M03",
+      "bytes": 5975,
+      "sha256": "71555cfec17c1336a5313a5cc5e35a37789b5b99d9d970e412d4a846bbfa2672"
+    },
+    {
+      "path": "harness/templates/README.md",
+      "source_id": "SRC-068",
+      "scope": "canonical",
+      "owner": "R19",
+      "stage": "M05",
+      "bytes": 2801,
+      "sha256": "65579ed41ee4b3eb93985abb3fa9f5980a2becd7596aacbdd23495624e6fc68b"
+    },
+    {
+      "path": "harness/templates/agent-activity-log.md",
+      "source_id": "SRC-069",
+      "scope": "canonical",
+      "owner": "R19",
+      "stage": "M05",
+      "bytes": 487,
+      "sha256": "9be9e1dfe3f8e404f51029e2209c02555aa33e661dd13802345108cceb7ba739"
+    },
+    {
+      "path": "harness/templates/agent-evaluation-report.md",
+      "source_id": "SRC-070",
+      "scope": "canonical",
+      "owner": "R19",
+      "stage": "M05",
+      "bytes": 689,
+      "sha256": "722d2e1d72d507d1253298defc0e4c722142bd70137e7ab4ac4c08525a06bb70"
+    },
+    {
+      "path": "harness/templates/approval-register.md",
+      "source_id": "SRC-071",
+      "scope": "canonical",
+      "owner": "R19",
+      "stage": "M05",
+      "bytes": 1271,
+      "sha256": "4fc64b785d2b3718ac6c5a2b4d044b61ab42b98df564a3c8fe32699a5c830335"
+    },
+    {
+      "path": "harness/templates/architecture-context.md",
+      "source_id": "SRC-072",
+      "scope": "canonical",
+      "owner": "R19",
+      "stage": "M05",
+      "bytes": 445,
+      "sha256": "a1ade7cd59a529a9679ea76c8f81d3a7ade86ea07d2f192880ca31898f6b3ecf"
+    },
+    {
+      "path": "harness/templates/checkpoint.md",
+      "source_id": "SRC-073",
+      "scope": "canonical",
+      "owner": "R12",
+      "stage": "M03",
+      "bytes": 3194,
+      "sha256": "ea13957007cdb4d0fc0d59ba02c4a6063749ee61cf61aaea2b85cd2b2db8f41b"
+    },
+    {
+      "path": "harness/templates/code-modification-report.md",
+      "source_id": "SRC-074",
+      "scope": "canonical",
+      "owner": "R19",
+      "stage": "M05",
+      "bytes": 557,
+      "sha256": "f2d6e2af2f490a0482ce32bcf31eea2c71289145a607c24b4756a60a60a63c5b"
+    },
+    {
+      "path": "harness/templates/code-review-report.md",
+      "source_id": "SRC-075",
+      "scope": "canonical",
+      "owner": "R19",
+      "stage": "M05",
+      "bytes": 549,
+      "sha256": "abba544ea492af916b0bcbc4a6beef38668ed24595f3833a29aea96f0cb60d92"
+    },
+    {
+      "path": "harness/templates/context-manifest.md",
+      "source_id": "SRC-076",
+      "scope": "canonical",
+      "owner": "R19",
+      "stage": "M05",
+      "bytes": 702,
+      "sha256": "ed60c79cbe338d5d1d890201e4bbe2608a2dad46eca470b22393b115707380be"
+    },
+    {
+      "path": "harness/templates/decision-register.md",
+      "source_id": "SRC-077",
+      "scope": "canonical",
+      "owner": "R19",
+      "stage": "M05",
+      "bytes": 510,
+      "sha256": "bffcf777078dd769ff7fcce51db0d9eb68f69a98ff89929a78768dec893f8d79"
+    },
+    {
+      "path": "harness/templates/error-register.md",
+      "source_id": "SRC-078",
+      "scope": "canonical",
+      "owner": "R19",
+      "stage": "M05",
+      "bytes": 491,
+      "sha256": "ce325b7ba863e0855a56284e02689e7270e96ec77a350ee1229c41bda5dfabdd"
+    },
+    {
+      "path": "harness/templates/execution-log.md",
+      "source_id": "SRC-079",
+      "scope": "canonical",
+      "owner": "R19",
+      "stage": "M05",
+      "bytes": 936,
+      "sha256": "51248febb4fcd1d879f6ec1543dc9893d81cec4a43bcc114a4fee8e2f10d8897"
+    },
+    {
+      "path": "harness/templates/execution-state.md",
+      "source_id": "SRC-080",
+      "scope": "canonical",
+      "owner": "R11",
+      "stage": "M03",
+      "bytes": 1252,
+      "sha256": "69a9980159149f12661c796bc4ea1869c831e1c6b50cd9f519632c8fdb809ab6"
+    },
+    {
+      "path": "harness/templates/failure-history.md",
+      "source_id": "SRC-081",
+      "scope": "canonical",
+      "owner": "R19",
+      "stage": "M05",
+      "bytes": 505,
+      "sha256": "ca8203c19b4c8180519adf59973c82b79356b321a151cf91cf080dc4995680ca"
+    },
+    {
+      "path": "harness/templates/final-execution-report.md",
+      "source_id": "SRC-082",
+      "scope": "canonical",
+      "owner": "R19",
+      "stage": "M05",
+      "bytes": 770,
+      "sha256": "1ee6eeb479f050b9f6aa521a5703bd4d866cd35ccf3d1567eab57ba82dec7357"
+    },
+    {
+      "path": "harness/templates/high-level-design.md",
+      "source_id": "SRC-083",
+      "scope": "canonical",
+      "owner": "R19",
+      "stage": "M05",
+      "bytes": 525,
+      "sha256": "57d7f85c1f2d74362de6153f1dc4232779de115658b2953483e5d31046582c96"
+    },
+    {
+      "path": "harness/templates/impact-analysis.md",
+      "source_id": "SRC-084",
+      "scope": "canonical",
+      "owner": "R19",
+      "stage": "M05",
+      "bytes": 519,
+      "sha256": "635f9c007b6bfda0d4c1e307cd0acf51bfb08e8b6665206408a5ab4e40de8377"
+    },
+    {
+      "path": "harness/templates/implementation-plan.md",
+      "source_id": "SRC-085",
+      "scope": "canonical",
+      "owner": "R19",
+      "stage": "M05",
+      "bytes": 509,
+      "sha256": "f0ac9e1fcd260876cb63da86643ebb6748ca045657b94bb901857e7273777507"
+    },
+    {
+      "path": "harness/templates/jira-profile-authorization.md",
+      "source_id": "SRC-086",
+      "scope": "canonical",
+      "owner": "R19",
+      "stage": "M05",
+      "bytes": 1480,
+      "sha256": "8f4511d0c5bcc328cb0c1cba58f1caf2a2fb8bfc366992d067a312cea464e80a"
+    },
+    {
+      "path": "harness/templates/low-level-design.md",
+      "source_id": "SRC-087",
+      "scope": "canonical",
+      "owner": "R19",
+      "stage": "M05",
+      "bytes": 532,
+      "sha256": "ff037fb7e14fe45788eafe36d0aafc21327fee7acbc685605f9de7cc2046b445"
+    },
+    {
+      "path": "harness/templates/project-context.md",
+      "source_id": "SRC-088",
+      "scope": "canonical",
+      "owner": "R19",
+      "stage": "M05",
+      "bytes": 475,
+      "sha256": "7ae2b17bf626686387e36e4feaf74ebe0515d9032981d7cb6c9c2d04c1e8111c"
+    },
+    {
+      "path": "harness/templates/repository-analysis.md",
+      "source_id": "SRC-089",
+      "scope": "canonical",
+      "owner": "R19",
+      "stage": "M05",
+      "bytes": 521,
+      "sha256": "1c593ecce3a7ff261db27b2bcb6dd869b594bb4c029d132b4aa4bea38900e486"
+    },
+    {
+      "path": "harness/templates/repository-context.md",
+      "source_id": "SRC-090",
+      "scope": "canonical",
+      "owner": "R19",
+      "stage": "M05",
+      "bytes": 465,
+      "sha256": "0d8eebf7926a070f75f65265b1b8516b17dc59080c5ee90637764b02c9ded183"
+    },
+    {
+      "path": "harness/templates/requirement-context.md",
+      "source_id": "SRC-091",
+      "scope": "canonical",
+      "owner": "R19",
+      "stage": "M05",
+      "bytes": 477,
+      "sha256": "4583d777cc9a34c566e65ec691e971edf40c539f769eccd53d83ecf479526664"
+    },
+    {
+      "path": "harness/templates/requirements-analysis.md",
+      "source_id": "SRC-092",
+      "scope": "canonical",
+      "owner": "R19",
+      "stage": "M05",
+      "bytes": 579,
+      "sha256": "f5138d5feed15854de10625cd1d742551ddd1da3e1aa187dd4e3c815b22c494a"
+    },
+    {
+      "path": "harness/templates/requirements-traceability.md",
+      "source_id": "SRC-093",
+      "scope": "canonical",
+      "owner": "R19",
+      "stage": "M05",
+      "bytes": 615,
+      "sha256": "30a5f4a8d481a6c099567aae801288b9b64d1be022e8035bdf54754ed190e099"
+    },
+    {
+      "path": "harness/templates/security-review-report.md",
+      "source_id": "SRC-094",
+      "scope": "canonical",
+      "owner": "R19",
+      "stage": "M05",
+      "bytes": 600,
+      "sha256": "297b0cd49f880872a4238a6ddc85ca9c42582be6c286896d5b379f2146114fc7"
+    },
+    {
+      "path": "harness/templates/session-summary.md",
+      "source_id": "SRC-095",
+      "scope": "canonical",
+      "owner": "R19",
+      "stage": "M05",
+      "bytes": 669,
+      "sha256": "208960d7b90beb36ae88e49eb50068c9487fa28b84cfe53ff80492be832fa3b2"
+    },
+    {
+      "path": "harness/templates/test-execution-report.md",
+      "source_id": "SRC-096",
+      "scope": "canonical",
+      "owner": "R19",
+      "stage": "M05",
+      "bytes": 603,
+      "sha256": "f7d488c4e82ca7e160011cb799eebe552bd5b93c1a8cd75a8b0dccc38867e376"
+    },
+    {
+      "path": "harness/templates/test-plan.md",
+      "source_id": "SRC-097",
+      "scope": "canonical",
+      "owner": "R19",
+      "stage": "M05",
+      "bytes": 526,
+      "sha256": "4c49f19a63d38a31194be58dc43f2362650fd185f10cd6a3b86f56638ecd5414"
+    },
+    {
+      "path": "harness/templates/tool-execution-log.md",
+      "source_id": "SRC-098",
+      "scope": "canonical",
+      "owner": "R19",
+      "stage": "M05",
+      "bytes": 524,
+      "sha256": "8409879dca591576f7b3fdefd7607030da092defdff61aeae57c265d5d0d9196"
+    },
+    {
+      "path": "harness/tools/capabilities.md",
+      "source_id": "SRC-099",
+      "scope": "canonical",
+      "owner": "R14",
+      "stage": "M03",
+      "bytes": 2305,
+      "sha256": "a8366f5a134701005d72d5445487695142efac52ebb1a988383d1df2b242f0fb"
+    },
+    {
+      "path": "harness/tools/workspace-boundary.md",
+      "source_id": "SRC-100",
+      "scope": "canonical",
+      "owner": "R15",
+      "stage": "M04",
+      "bytes": 2129,
+      "sha256": "5b8b80b5a94d1d3e851ce11a4a0fdcf703f318c73d5cc3eb2139ae75f4835295"
+    },
+    {
+      "path": "harness/workflows/completion.md",
+      "source_id": "SRC-101",
+      "scope": "canonical",
+      "owner": "R07",
+      "stage": "M02",
+      "bytes": 1445,
+      "sha256": "9e45b43ef6b88583432d12da60285d0aa622b2e22da3ff2de2f11db5bbd4bf98"
+    },
+    {
+      "path": "harness/workflows/controller.md",
+      "source_id": "SRC-102",
+      "scope": "canonical",
+      "owner": "R08",
+      "stage": "M02",
+      "bytes": 7126,
+      "sha256": "01c204d92ed95483d73223218d5ee9361ef542195982082d6e3355da9e20d861"
+    },
+    {
+      "path": "harness/workflows/handoffs.md",
+      "source_id": "SRC-103",
+      "scope": "canonical",
+      "owner": "R07",
+      "stage": "M02",
+      "bytes": 2364,
+      "sha256": "0f21ed75739cda423b86894bc1ba4844b23064d6d56adbd3b1fc9de2021f1886"
+    },
+    {
+      "path": "harness/workflows/jira-retrieval.md",
+      "source_id": "SRC-104",
+      "scope": "canonical",
+      "owner": "R16",
+      "stage": "M04",
+      "bytes": 6897,
+      "sha256": "06041a2e0f0264040f9ec07120f89c1f57786f7b430ae372537eaa90485ac439"
+    },
+    {
+      "path": "harness/workflows/sdlc.md",
+      "source_id": "SRC-105",
+      "scope": "canonical",
+      "owner": "R07",
+      "stage": "M02",
+      "bytes": 7085,
+      "sha256": "44db2e56f9bb3c792f5c4aab81e169df5c3afb2bada01802b2183b2818516756"
+    },
+    {
+      "path": "harness/workflows/state.md",
+      "source_id": "SRC-106",
+      "scope": "canonical",
+      "owner": "R07",
+      "stage": "M02",
+      "bytes": 3635,
+      "sha256": "a52b95783ae351d4e06a1f122dfcbf86f900d7689fa0f82aef657d7ef007e41b"
+    },
+    {
+      "path": "tests/autonomy-scenarios.md",
+      "source_id": "SRC-107",
+      "scope": "canonical",
+      "owner": "RX19",
+      "stage": "M12",
+      "bytes": 4528,
+      "sha256": "da5caeb10232f4cd8e9eed0043af80991c26078cb4f9fe82d49311289e9b7630"
+    },
+    {
+      "path": "tests/governance-profile-scenarios.md",
+      "source_id": "SRC-108",
+      "scope": "canonical",
+      "owner": "RX19",
+      "stage": "M12",
+      "bytes": 3339,
+      "sha256": "8f3f4207e618f532505eede3b4f076552ed6df7427474279b34b60a17feeb7a1"
+    },
+    {
+      "path": "tests/governance-profile-validation.md",
+      "source_id": "SRC-109",
+      "scope": "canonical",
+      "owner": "RX19",
+      "stage": "M12",
+      "bytes": 3511,
+      "sha256": "d306fa77dae3e134960b5c1c826d31edb5d161bd6ba783c4574bd420a149152e"
+    },
+    {
+      "path": "tests/runtime-checklist.md",
+      "source_id": "SRC-110",
+      "scope": "canonical",
+      "owner": "RX20",
+      "stage": "M12",
+      "bytes": 2266,
+      "sha256": "50283dcb699138f075ea6a79aa1c63970203b7b7e848758d5155b2484a575439"
+    },
+    {
+      "path": "tests/scenarios.md",
+      "source_id": "SRC-111",
+      "scope": "canonical",
+      "owner": "RX19",
+      "stage": "M12",
+      "bytes": 7032,
+      "sha256": "39983fc7370ac7a98114a73a56e5279a513b1702a5c54c5fb36bb794a8573741"
+    },
+    {
+      "path": "tests/static-validation.md",
+      "source_id": "SRC-112",
+      "scope": "canonical",
+      "owner": "RX18",
+      "stage": "M12",
+      "bytes": 3389,
+      "sha256": "971897e89ea600b6bb68f05902fc94bb0ebda223ca273f455c793a3b8b89ef02"
+    }
+  ]
+}

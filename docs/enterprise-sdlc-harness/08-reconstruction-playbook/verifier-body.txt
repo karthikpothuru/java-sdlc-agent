@@ -1,0 +1,132 @@
+
+import argparse
+import hashlib
+from pathlib import Path, PurePosixPath
+import posixpath
+import re
+from urllib.parse import unquote
+
+
+def filecase(root, relative):
+    path = root
+    for step in PurePosixPath(relative).parts:
+        if step in {"..", ".", "/"} or not path.is_dir() or step not in {p.name for p in path.iterdir()}:
+            return None
+        path /= step
+    return path if path.resolve().is_relative_to(root) and path.is_file() else None
+
+
+def open_markdown(text):
+    fence = None
+    shown = []
+    for line in text.splitlines():
+        marker = re.match(r"^\s*([\x60]{3,}|~{3,})(.*)$", line)
+        if marker:
+            op, tail = marker.groups()
+            if fence is None:
+                fence = op
+            elif op.startswith(fence) and not tail.strip():
+                fence = None
+        elif fence is None:
+            shown.append(line)
+    return "\n".join(shown), fence
+
+
+def verify(root, approach):
+    errors, optional, files = [], [], {}
+    for file in EXPECTED:
+        p = filecase(root, file)
+        if p is None:
+            errors.append(f"Missing, mis-cased or out-of-root file: {file}")
+            continue
+        raw = p.read_bytes()
+        try:
+            text = raw.decode("utf-8-sig").replace("\r\n", "\n").replace("\r", "\n")
+        except UnicodeDecodeError:
+            errors.append(f"Expected UTF-8: {file}")
+            continue
+        files[file] = text
+        if approach in {"A","B"} and hashlib.sha256(raw).hexdigest() != RAW_HASHES[file]:
+            errors.append(f"Raw checksum differs: {file}")
+        if not file.endswith(".md"):
+            continue
+        visible, fence = open_markdown(text)
+        if fence:
+            errors.append(f"Open fenced block: {file}")
+        if file.endswith((".agent.md","/SKILL.md",".instructions.md")):
+            m = re.match(r"^---\n(.*?)\n---\n",text,re.S)
+            key = "applyTo" if file.endswith(".instructions.md") else "name"
+            field = re.search(rf"^{key}:\s*(\S[^\n]*)$",m[1],re.M) if m else None
+            if not field or (key=="name" and not re.search(r"^description:\s*\S",m[1],re.M)):
+                errors.append(f"Required native metadata absent: {file}")
+            if field and file.endswith("/SKILL.md") and field[1].strip("'\" ")!=Path(file).parent.name:
+                errors.append(f"Skill name does not match folder: {file}")
+            if field and file.endswith(".agent.md") and field[1].strip("'\" ")!=AGENT_NAMES[file]:
+                errors.append(f"Agent name differs: {file}")
+        headings = set(re.findall(r"^## (.*)$",visible,re.M))
+        if file.endswith("/SKILL.md") and not SKILL_HEADINGS <= headings:
+            errors.append(f"Missing skill contract headings: {file}")
+        if file.endswith(".agent.md") and "orchestrator" not in file and not ROLE_HEADINGS <= headings:
+            errors.append(f"Missing specialist handoff headings: {file}")
+        for value in re.findall(r"\]\(([^)\s]+)\)",visible):
+            route = unquote(value.split("#")[0])
+            if not route or re.match(r"^[A-Za-z][A-Za-z0-9+.-]*:",route):
+                continue
+            target = posixpath.normpath(posixpath.join(posixpath.dirname(file),route))
+            if filecase(root,target) is None:
+                if (file,target) in OPTIONAL_ARCHIVE_REFERENCES or (file=="docs/README.md" and target in OPTIONAL_INDEX_REFERENCES):
+                    optional.append((file,target))
+                else:
+                    errors.append(f"Missing required link: {file} → {target}")
+    if all(f in files for f in CANONICAL):
+        data=b"\0".join(f.encode()+b"\0"+(files[f].rstrip("\n")+"\n").encode() for f in CANONICAL)
+        observed=hashlib.sha256(data).hexdigest()
+        print(f"Normalized canonical SHA-256 {observed}")
+        if approach in {"A","B"} and observed!=APPROVED_FINGERPRINT:
+            errors.append("Canonical normalized fingerprint mismatch")
+    sdlc=files.get("harness/workflows/sdlc.md","")
+    seen=re.findall(r"^\|\s*(P\d\d)\s+",sdlc,re.M)
+    if seen != [f"P{i:02d}" for i in range(1,19)]:
+        errors.append("Expected P01–P18 exactly once in phase order")
+    state=files.get("harness/workflows/state.md","")
+    diagram=re.findall(r"^\s+([A-Z_]+) --> ([A-Z_]+)$",state,re.M)
+    table={(x,v.strip()) for x,ys in re.findall(r"^\|\s*([A-Z_]+)\s*\|\s*([A-Z_, ]+)\s*\|",state,re.M)
+          for v in ys.split(",")}
+    if len(diagram)!=16 or set(diagram)!=STATE_EDGES or table!=STATE_EDGES:
+        errors.append("Canonical phase-state transition edges do not match")
+    catalog=files.get("harness/templates/README.md","")
+    if re.findall(r"^\|\s+\x60(\d{2}-[^\x60\s]+)\x60\s+\|",catalog,re.M)!=ARTIFACTS:
+        errors.append("01–17 artifact filenames do not match")
+    rubric=files.get("harness/evaluations/rubric.md","")
+    maxima=[int(x) for x in re.findall(r"^\|\s*[^|\n]+\|\s*(\d+)\s*\|",rubric,re.M) if x!="100"]
+    if maxima!=[15,15,20,20,15,10,5]:
+        errors.append("Rubric maxima do not match")
+    rubric_checks = {
+        "PASS floor": r"\bPASS\b[^\n.;]{0,40}\b90\b",
+        "REVIEW_REQUIRED floor": r"\bREVIEW_REQUIRED\b[^\n.;]{0,40}\b75\b",
+        "FAIL boundary": r"\bFAIL\b[^\n.;]{0,40}\b75\b",
+        "unauthorised operations": r"unauthori[sz]ed (operations|effects|actions)",
+        "fabricated evidence": r"fabricat\w+ evidence",
+    }
+    for name, pattern in rubric_checks.items():
+        if not re.search(pattern,rubric,re.I):
+            errors.append(f"Missing rubric threshold or hard failure: {name}")
+    print(f"Checked {len(files)}/{len(EXPECTED)} scoped paths; optional targets missing: {len(optional)}")
+    for f,t in sorted(set(optional)):
+        print(f"OPTIONAL {f} → {t}")
+    for error in errors:
+        print(f"ERROR {error}")
+    print("STATIC STRUCTURE ONLY. Record simulation and approved native observations separately.")
+    return not errors
+
+
+if __name__=="__main__":
+    cli=argparse.ArgumentParser(description="Verify an authorised SDLC reconstruction without writes or network.")
+    cli.add_argument("--root",required=True,type=Path)
+    cli.add_argument("--approach",required=True,choices=["A","B","C"])
+    options=cli.parse_args()
+    root=options.root.resolve(strict=True)
+    if not root.is_dir():
+        cli.error("Root must be the exact approved target directory.")
+    raise SystemExit(0 if verify(root,options.approach) else 1)
+

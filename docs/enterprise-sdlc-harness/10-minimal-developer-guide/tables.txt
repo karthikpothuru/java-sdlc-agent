@@ -1,0 +1,103 @@
+## models / Forms of AI-assisted work
+Approach | Owns the workflow | Typical example
+LLM application | Application code controls a bounded request and output. | Summarize a supplied issue description.
+Individual agent | A model selects permitted tools for one goal. | Inspect a diff and write a review.
+Multi-agent system | Separate roles coordinate under the selected host and protocol. | Requirements analysis and test design as scoped handoffs.
+Declarative harness | Versioned contracts define phase, authority, evidence and recovery. | Carry an approved Java change through traceable phases.
+## components / Component contracts
+Component | Reads and depends on | Produces or decides
+Copilot host | Approved workspace, model, entitlement, permissions | Context window, tool runtime, approval prompts and observed results
+SDLC Orchestrator | Approved run inputs, controller, phase rules and persisted evidence | Scoped role handoffs, phase decisions, ledger and checkpoints
+Controller and workflow | Mode, limits, prerequisite exits, budget and scope | Eligible phase or explicit stop, next required decision
+Specialist roles and skills | Scoped handoff with relevant approved context | Artifact-ready content, approved change or evidence reference
+Git, Java and JUnit | Verified repository, base, approved paths, wrapper and commands | Actual branch, diff, build results and test reports
+Jira MCP | Verified official server, authenticated read scope, exact issue | Versioned retrieval receipts and selected requirement revision
+Context and memory | Trusted facts, relevant sanitised evidence and previous generations | Phase context manifest, state and reconciled checkpoints
+Governance and human approval | Policy, actual consent, operator authority and tool evidence | Allow, wait or block the exact proposed operation
+Evaluation and observability | Current run evidence, rubric, checkpoints and logs | Disposition, score, traceability and final report
+## tree / Repository map
+Path | What it holds
+AGENTS.md and README.md | Repository guidance and package entry documentation.
+.gitignore | Package defaults for local evidence and configuration exclusions. Check merged target behavior.
+.github/agents/ | Orchestrator and nine specialist profiles.
+.github/skills/ and .github/instructions/ | Named skill procedures and path-specific guidance.
+.github/prompts/ | Seven runtime prompts, including start, resume and refresh.
+harness/architecture/ and harness/workflows/ | Component map, handoffs, phase graph, controller, Jira and completion.
+harness/policies/, harness/tools/ and harness/guardrails/ | Governance, tool and workspace scope, guardrails and approval rules.
+harness/context/, harness/memory/ and harness/recovery/ | Context selection, persisted state, checkpoints and recovery.
+harness/evaluations/ and harness/observability/ | Scoring and verified operational evidence rules.
+harness/templates/ | Numbered outputs 01–17 and supplemental records.
+configuration/ | Base project, environment and tool inputs. Local values require trusted decisions.
+examples/, tests/ and curated docs/ | Worked example, fixture procedures and deployment references.
+## discovery / Native discovery and explicit loading
+Input | Expected path | Loading
+Repository and scoped instructions | .github/copilot-instructions.md and .github/instructions/ | Host-dependent native support. Verify applicable workspace and scope.
+Agent profile | .github/agents/sdlc-orchestrator.agent.md | Select native agent if discovered, otherwise explicitly read this profile.
+Skill | .github/skills/<name>/SKILL.md | Host may discover. Orchestrator explicitly reads relevant procedure as fallback.
+Prompt | .github/prompts/execute-sdlc.prompt.md | Select or reference explicitly.
+Workflow and other contracts | harness/ and configuration/ | Orchestrator follows approved links and reads applicable files.
+## modes / Execution modes
+Mode | What proceeds | Where it stops
+AUTONOMOUS | Continue through eligible phases in the invocation. | Approval, consent, evidence, deadline, dispatch, failure or verified completion.
+STEP_BY_STEP | Follow the same scoped workflow with a checkpoint at the phase boundary. Default for legacy invocations with no mode. | At a step boundary or other applicable stop.
+READ_ONLY | Perform authorized reads and protected analysis outputs through P07. | READ_ONLY_SCOPE_COMPLETE. Start a fresh delivery run with authority.
+## runstates / Run status guide
+Run status | Typical trigger or evidence
+INITIALIZED / RUNNING / RECOVERING | Bootstrapped, executing an eligible phase, or reconciling evidence before returning to RUNNING.
+WAITING_FOR_APPROVAL | A business decision or required runtime consent is outstanding.
+PAUSED | Step boundary, read-only scope complete, host interrupted or budget reached.
+BLOCKED | Business, repository, worktree, state, Jira, authorization or tool prerequisite failed.
+FAILED | Observed terminal failure or completion rejected.
+CANCELLED | Operator cancelled. Record only what is verified.
+COMPLETED | P18 completion verified and success predicates satisfied.
+## memory / What to load and persist
+Record | Purpose | Evidence rule
+Context manifest and working memory | Record accepted context and bounded current facts. | Resolve paths within the root, trim input and retain provenance.
+Checkpoint generation | Bind phase rows, run state, schema, lineage and operation record. | Validate complete generation and read back before relying on it.
+09 execution state | Human-readable state projection. | Rebuild from checkpoint and actual evidence when needed.
+10 approval register | Sanitized scope and decision references. | Verify actor and approval directly before each relevant effect.
+11 execution log | Correlate intent, observed effect, outcome, commands and timing. | Keep chronology, no fabricated results or secrets.
+Failure history and review artifacts | Preserve prior attempts, unresolved effects and disposition. | Never reset counts or conceal failures on resume.
+## tools / Tool surfaces and authority
+Surface | Permitted use | What to verify
+Native file tools | Scoped read/search and authorized edits. | Pinned root, resolved path, caller permissions and approved writes.
+PowerShell and Git | Approved commands and exact cwd only. | Observe real output, status, base SHA, branch and allowed scope.
+Maven wrapper and JUnit | Trusted app wrapper and approved test/build commands. | Real JVM, exact revision, fresh suites and count.
+Jira MCP | Exact approved read operations. | Official server, authenticated principal, issuer/site match and enforced profile.
+Local artifacts | Logs, approvals, evidence and checkpoints. | Authorized ignored storage, readback, redaction and bounded retention.
+## governance / Governance decision guide
+Control | Apply before | Evidence
+Root and source pinning | First workspace access or external dispatch. | Trusted root, exact configuration and expected repository and Jira source.
+Jira profile | Bootstrap and again on resume or relevant refresh. | Pinned profile, scope, principal and effective permissions.
+P08 and runtime consent | Git and app effects, test or shell actions where applicable. | Binding to current plan, operation, scope, branch/base and actor.
+Dependencies or database | Adding libraries or changing schema. | Separate approved artifacts or migration, scope and compatibility/rollback impact.
+Data control and final reporting | Persisting artifacts, escalation or handoff. | Approved storage, retention, redaction, reporting and external sharing boundary.
+## install / Installation checks
+Check | Action | Evidence to keep
+Git and workspace | Compare installed overlay to review, exact root and trusted base. | Git root, status, expected base and intentional changes.
+Copilot | Verify approved build, Agent mode, entitlement and discovery. | Client and plugin versions, active model and discovered capabilities.
+Jira access | Review official connection and approved read scope before any issue access. | Target-side identity and read enforcement with approvals.
+JDK and Maven | Read project version and wrapper files, inspect settings and commands. | Installed JDK and approved wrapper path, module and command list.
+Application database | Get project-owner-approved test settings when required. | Scope, approved secret reference, TLS and migration authority when applicable.
+Evidence store | Use authorized local ignored path, retention and owner. | Ignore check and authorized access, no real secrets.
+## validation / Trace results to evidence
+Evidence | Validate
+01–08 planning | Confirm requirements revision, repository alignment, criteria, design and test mapping.
+09, 10, 11 and checkpoints | Verify generation lineage, actual root/base, repair and dispatch counts, authority and observed intent/outcome.
+Git and 15 | Compare approved branch and base with actual HEAD, status and diff. Link changes to criteria and allowed paths.
+12 and current test reports | Confirm actual command, matching revision and fresh test outcomes. Preserve observed failures.
+13, 14 and 08 acceptance | Review code/security findings and current evidence for each mandatory criterion.
+16 evaluation | Apply rubric and hard failures to observed evidence, include evidence mode.
+17 and final checkpoint | Check phase exits, disposition, blockers and readback. Report halted phases accurately.
+## changes / Change-impact matrix
+Change | First contracts to inspect | Acceptance
+New phase | harness/workflows/sdlc.md, state.md, handoffs.md, completion.md and harness/templates/checkpoint.md | Phase IDs, dependencies, compatibility and terminal tests agree.
+New specialist agent | .github/agents/, harness/workflows/handoffs.md and harness/architecture/skills.md | Verify scoped inputs, roles and bounded read-only delegation or sequential fallback.
+New skill | .github/skills/, harness/architecture/skills.md and relevant profile | Match metadata, phase applicability and discovery fallback.
+New MCP tool | configuration/tool-config.md, harness/tools/capabilities.md and harness/workflows/jira-retrieval.md for Jira | Confirm official connection, minimal tool, observed permissions and approved usage.
+Guardrail change | harness/guardrails/checklist.md, harness/tools/workspace-boundary.md and harness/policies/governance.md | Check stop behavior, scope and enforced host controls.
+Recovery limits | harness/workflows/controller.md, harness/recovery/resume.md and harness/memory/controller-state.md | Verify consumed budgets survive interruption and resume.
+Checkpoint schema | harness/memory/checkpoints.md, controller-state.md and harness/templates/checkpoint.md | Keep older readable generations and qualify versioned compatibility.
+Evaluation rule | harness/evaluations/rubric.md, harness/templates/agent-evaluation-report.md and harness/workflows/completion.md | Review total, rubric overrides and final disposition.
+Observability | harness/observability/evidence.md, autonomy.md and harness/templates/execution-log.md | Verify correlation, evidence mode, counters, retention and redaction.
+Approval policy | harness/policies/upfront-authorization.md, governance.md, governance-profiles.md and harness/templates/approval-register.md | Test precedence, expiry, exact scope, invalidation and denial.

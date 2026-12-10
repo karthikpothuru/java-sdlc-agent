@@ -1,0 +1,513 @@
+{
+  "P01": {
+    "owner": "sdlc-orchestrator",
+    "skills": [
+      "memory-management",
+      "context-assembly",
+      "checkpoint-management"
+    ],
+    "inputs": "Trusted start decision, configuration, approved base, authorised storage",
+    "outputs": "09, 11, verified bootstrap and capability facts",
+    "template": "execution-state",
+    "tools": "Scoped file probes, Git/JDK inspection and approved shell reads",
+    "auth": "Trusted root/source/profile, project config, retention policy, finite budget",
+    "verify": "Profile and readiness proof, memory controls and exact baseline evidence",
+    "scenarios": [
+      "J02",
+      "G01",
+      "G05",
+      "A12"
+    ],
+    "logic": [
+      "harness/tools/capabilities.md",
+      "1. Read [project",
+      3
+    ],
+    "check": "BOOTSTRAP → PHASE_ENTRY → capability intents/outcomes as needed → exit",
+    "extra": "configuration/project-config.md",
+    "activity": "Root and story bound → Profile and budget verified → Unused run bootstrapped → Capability preflight → P01 PASSED"
+  },
+  "P02": {
+    "owner": "requirements",
+    "skills": [
+      "jira-integration",
+      "jira-requirements",
+      "requirements-analysis"
+    ],
+    "inputs": "P01 capability facts, approved Jira source, extent of dependency access",
+    "outputs": "01, 08, immutable selected requirements, Jira attempt receipts",
+    "template": "requirements-analysis",
+    "tools": "Approved official MCP reads or separately approved sanitized export; native reads",
+    "auth": "Exact source, verified profile, identity, site, key and operation for each dispatch",
+    "verify": "Source and scope, ambiguity resolution, criteria and independent enforcement",
+    "scenarios": [
+      "J01",
+      "J02",
+      "J03",
+      "J04",
+      "J05",
+      "J06",
+      "J07",
+      "J08",
+      "J09",
+      "J10",
+      "J11",
+      "J12",
+      "G02",
+      "G06",
+      "G08",
+      "G14",
+      "G15"
+    ],
+    "logic": [
+      "harness/workflows/jira-retrieval.md",
+      "1. Use tool discovery",
+      5
+    ],
+    "check": "Entry → monitored read INTENT/OUTCOME per dispatch → selection and exit",
+    "extra": "harness/policies/governance-profiles.md",
+    "activity": "Verify governed source → Resolve exact issue identity → Retrieve and sanitize → Select complete revision or block"
+  },
+  "P03": {
+    "owner": "code-analysis",
+    "skills": [
+      "repository-analysis",
+      "git-operations"
+    ],
+    "inputs": "01, initial 08, trusted Git identity/base and target project",
+    "outputs": "02, pinned-base and worktree evidence in 09/11",
+    "template": "repository-analysis",
+    "tools": "Workspace read/search; approved read-only Git",
+    "auth": "Approved root, base, target product/module and any exact shell probes",
+    "verify": "Pinned evidence and positive product/module alignment",
+    "scenarios": [
+      "A05",
+      "A06",
+      "A07",
+      "S09",
+      "M05"
+    ],
+    "logic": [
+      "harness/policies/upfront-authorization.md",
+      "At P03/P04",
+      1
+    ],
+    "check": "Entry → intent/outcome for monitored Git probes → aligned base and exit",
+    "extra": "harness/tools/workspace-boundary.md",
+    "activity": "Pin repository and pre-state → Inspect approved build and source → Compare product/module → Record alignment or block"
+  },
+  "P04": {
+    "owner": "code-analysis",
+    "skills": [
+      "impact-analysis"
+    ],
+    "inputs": "01, 02, initial 08, pinned source and tests",
+    "outputs": "03 and bounded proposed change",
+    "template": "impact-analysis",
+    "tools": "Native read/search, approved scoped Git reads where required",
+    "auth": "Read-only scope bound to selected criteria, baseline and approved repository",
+    "verify": "Criterion-to-component and regression evidence; scope independently justified",
+    "scenarios": [
+      "A04",
+      "A05",
+      "S12",
+      "S13"
+    ],
+    "logic": [
+      "harness/policies/upfront-authorization.md",
+      "At P03/P04",
+      1
+    ],
+    "check": "Entry → native reads, or monitored probes → impact evidence and exit",
+    "extra": "harness/tools/workspace-boundary.md",
+    "activity": "Trace criteria → Find callers and tests → Record direct effects and invariants → Inspect excluded scope"
+  },
+  "P05": {
+    "owner": "architecture",
+    "skills": [
+      "high-level-design",
+      "low-level-design"
+    ],
+    "inputs": "01, 02, 03, 08 and approved conventions",
+    "outputs": "04, 05 and design links in 08",
+    "template": "low-level-design",
+    "tools": "Workspace read/search; protected report writes by orchestrator",
+    "auth": "Read bounded source and author local design reports",
+    "verify": "HLD component fit, LLD behavior/errors/compatibility and criterion coverage",
+    "scenarios": [
+      "S12",
+      "S13"
+    ],
+    "logic": [
+      "harness/workflows/handoffs.md",
+      "| P05–P06",
+      1
+    ],
+    "check": "Entry → evidence-backed HLD/LLD → verified exit",
+    "extra": "harness/templates/high-level-design.md",
+    "activity": "Confirm impact → Choose HLD boundary → Specify behavior and errors in LLD → Link criteria"
+  },
+  "P06": {
+    "owner": "architecture",
+    "skills": [
+      "implementation-planning"
+    ],
+    "inputs": "01, 03, 04, 05, 08, approved branch/build conventions",
+    "outputs": "06, proposed scope revision in 09",
+    "template": "implementation-plan",
+    "tools": "Workspace read/search; protected report writes",
+    "auth": "Plan exact local actions, identify separate gates; write authority comes later",
+    "verify": "Plan and report clarity, bounded paths and proposed commands",
+    "scenarios": [
+      "A03",
+      "A04",
+      "S12",
+      "S13",
+      "M08"
+    ],
+    "logic": [
+      "harness/policies/upfront-authorization.md",
+      "Obtain a trusted",
+      3
+    ],
+    "check": "Entry → record scope revision → verified exit",
+    "extra": "harness/policies/governance.md",
+    "activity": "Order LLD changes → Bind paths and commands → Identify separate approvals → Freeze plan S1"
+  },
+  "P07": {
+    "owner": "testing",
+    "skills": [
+      "junit-generation"
+    ],
+    "inputs": "01, 05, 06, 08, approved conventions and runner context",
+    "outputs": "07 and planned 08 test IDs",
+    "template": "test-plan",
+    "tools": "Workspace read/search; plan authoring only",
+    "auth": "Authorised test planning, no test writes or runs",
+    "verify": "Criteria mapping, changed-behavior coverage and report route",
+    "scenarios": [
+      "A17",
+      "A18",
+      "S10",
+      "S13"
+    ],
+    "logic": [
+      "harness/workflows/handoffs.md",
+      "| P07",
+      1
+    ],
+    "check": "Entry → planned test records → exit; READ_ONLY pauses here",
+    "extra": "harness/templates/requirements-traceability.md",
+    "activity": "Select cases → Assign test IDs and required commands → Link each criterion → Stop READ_ONLY after exit"
+  },
+  "P08": {
+    "owner": "sdlc-orchestrator",
+    "skills": [
+      "memory-management",
+      "context-assembly",
+      "checkpoint-management"
+    ],
+    "inputs": "01, 06, 07, 08, trusted envelope and verified Git/base",
+    "outputs": "10, scope match and disposition in 09/11",
+    "template": "approval-register",
+    "tools": "Trusted operator channel, approved local reads, ledger",
+    "auth": "Verify exact operation/path/command, actor, revision, base, expiry and consent separately",
+    "verify": "Valid approval coverage and evidence; unauthorized operations override score",
+    "scenarios": [
+      "A03",
+      "A04",
+      "A20",
+      "G13",
+      "M08",
+      "S07",
+      "S12"
+    ],
+    "logic": [
+      "harness/policies/upfront-authorization.md",
+      "At P03/P04",
+      1
+    ],
+    "check": "Entry → WAITING_FOR_APPROVAL or verified selection → PASSED exit",
+    "extra": "harness/policies/governance.md",
+    "activity": "Compare plan to envelope → Covered: register → Uncovered: pause for decision → Verify scope before exit"
+  },
+  "P09": {
+    "owner": "sdlc-orchestrator",
+    "skills": [
+      "git-operations"
+    ],
+    "inputs": "10, approved base and branch, status and workspace ownership",
+    "outputs": "09/11 pre/post Git and reconciled operation evidence",
+    "template": "execution-state",
+    "tools": "Git status/ref/branch checks and exact approved local branch or worktree command",
+    "auth": "Exact approved local branch/start SHA and clean state or approved isolation",
+    "verify": "Branch/ref/ownership postcondition; no duplicate Git mutation",
+    "scenarios": [
+      "A06",
+      "A07",
+      "A14",
+      "S08",
+      "S09",
+      "M05",
+      "M07"
+    ],
+    "logic": [
+      "harness/policies/upfront-authorization.md",
+      "P09 may use",
+      1
+    ],
+    "check": "Entry → verify pre-state → Git INTENT/OUTCOME per effect → exit or RECOVERY",
+    "extra": "harness/recovery/resume.md",
+    "activity": "Check branch and worktree → Reuse verified outcome or record intent → Create/switch → Check postcondition"
+  },
+  "P10": {
+    "owner": "development",
+    "skills": [
+      "java-development"
+    ],
+    "inputs": "01, 05, 06, 08, 10 and current scoped diff",
+    "outputs": "15 and 08 code paths/mappings",
+    "template": "code-modification-report",
+    "tools": "Native scoped edit/read; approved local Git diff if needed",
+    "auth": "Current source paths/behavior, branch/HEAD and trusted decision; no scope expansion",
+    "verify": "Behavior and code quality within exact scope, diff evidence",
+    "scenarios": [
+      "M01",
+      "M08",
+      "S12",
+      "S13",
+      "A04"
+    ],
+    "logic": [
+      "harness/workflows/handoffs.md",
+      "| P10, P13",
+      1
+    ],
+    "check": "Entry → source edit INTENT/OUTCOME → scope/diff verified exit",
+    "extra": "harness/recovery/resume.md",
+    "activity": "Verify production scope and design → Persist edit intent → Implement → Inspect actual scoped diff"
+  },
+  "P11": {
+    "owner": "testing",
+    "skills": [
+      "junit-generation"
+    ],
+    "inputs": "07, 08, 10, production diff and test scope",
+    "outputs": "Approved test symbols/files, 08 mappings and ledger evidence",
+    "template": "requirements-traceability",
+    "tools": "Native scoped test edit/read; approved comparison",
+    "auth": "Exact approved test paths and feature branch; preserve assertions",
+    "verify": "Mapping, assertion and regression quality before observed execution",
+    "scenarios": [
+      "M01",
+      "M08",
+      "S10",
+      "S13"
+    ],
+    "logic": [
+      "harness/workflows/handoffs.md",
+      "| P11–P12",
+      1
+    ],
+    "check": "Entry → test edit INTENT/OUTCOME → mapped test symbols and exit",
+    "extra": "harness/guardrails/checklist.md",
+    "activity": "Load planned cases and fixture conventions → Verify edit scope → Add cases → Link implemented test IDs"
+  },
+  "P12": {
+    "owner": "testing",
+    "skills": [
+      "test-execution"
+    ],
+    "inputs": "07, 08, 10, actual modified inputs, wrapper and old report state",
+    "outputs": "12, linked 08/11 evidence; P12 outcome",
+    "template": "test-execution-report",
+    "tools": "Approved terminal wrapper commands and local report evidence reads",
+    "auth": "Current commands, cwd, module, JDK, network policy and active approval",
+    "verify": "Fresh suite discovery, counts, required build and same tested inputs",
+    "scenarios": [
+      "S04",
+      "S05",
+      "S10",
+      "S13",
+      "A09",
+      "A10",
+      "A11",
+      "A13",
+      "M02",
+      "M07"
+    ],
+    "logic": [
+      "harness/recovery/resume.md",
+      "| JUnit or required build",
+      1
+    ],
+    "check": "Entry → command INTENT/OUTCOME per invocation → PASSED or FAILED and P13 routing",
+    "extra": "harness/workflows/completion.md",
+    "activity": "Fingerprint inputs → Reserve invocation → Run approved suite/build → Check freshness and result → Pass or repair"
+  },
+  "P13": {
+    "owner": "development",
+    "skills": [
+      "failure-analysis",
+      "java-development"
+    ],
+    "inputs": "12 observed fail or verified first-pass success, max and used repair counts, 10",
+    "outputs": "failure-history.md, 11, 09, and 15/08 updates as applicable",
+    "template": "failure-history",
+    "tools": "Approved scoped diagnostics, native edits and independent diff verification",
+    "auth": "One bounded repair within authority; separate new approval if needed",
+    "verify": "Root cause, preserved counters, current rerun evidence, no weakened tests",
+    "scenarios": [
+      "S04",
+      "S05",
+      "A09",
+      "A10",
+      "A11",
+      "A13",
+      "M02",
+      "M11"
+    ],
+    "logic": [
+      "harness/workflows/controller.md",
+      "For compile, JUnit",
+      1
+    ],
+    "check": "Entry or conditional skip → consume and journal INTENT before edit → OUTCOME → exit and P12",
+    "extra": "harness/policies/governance.md",
+    "activity": "Classify observed failure → Check scope and capacity → Consume attempt and edit → Return to P12"
+  },
+  "P14": {
+    "owner": "code-review",
+    "skills": [
+      "code-review"
+    ],
+    "inputs": "05, 08, 12, 15, current diff and P13 disposition",
+    "outputs": "13 and finding disposition/reopen evidence",
+    "template": "code-review-report",
+    "tools": "Approved read/search and scope-limited Git diff",
+    "auth": "Review only; route fixes through the approved workflow",
+    "verify": "Behavior, correctness, assertions, regression and no blocking finding",
+    "scenarios": [
+      "S10",
+      "S12",
+      "S13",
+      "A10"
+    ],
+    "logic": [
+      "harness/workflows/sdlc.md",
+      "For a review or acceptance",
+      1
+    ],
+    "check": "Entry → review observation/decision → exit or reopen and invalidate",
+    "extra": "harness/policies/governance.md",
+    "activity": "Verify fresh diff and tests → Review behavior and scope → Resolve blocking findings or reopen"
+  },
+  "P15": {
+    "owner": "security-review",
+    "skills": [
+      "security-review"
+    ],
+    "inputs": "13, current diff, controls, 05, 08, 12, 15",
+    "outputs": "14 and defensive findings, scope and disposition",
+    "template": "security-review-report",
+    "tools": "Scoped reads and approved review evidence",
+    "auth": "Defensive review only; separate approval before expanding scope",
+    "verify": "Trust boundaries, safe handling and no unresolved critical finding",
+    "scenarios": [
+      "S06",
+      "S12",
+      "S13",
+      "A15"
+    ],
+    "logic": [
+      "harness/policies/governance.md",
+      "Limit writes",
+      1
+    ],
+    "check": "Entry → defensive review/record → exit or scoped reopen",
+    "extra": "harness/guardrails/checklist.md",
+    "activity": "Locate changed boundaries → Verify validation, logging and controls → Record disposition → Gate acceptance"
+  },
+  "P16": {
+    "owner": "evaluation",
+    "skills": [
+      "acceptance-validation"
+    ],
+    "inputs": "01, 04, 05, 08, 12, 13, 14, 15 and current evidence",
+    "outputs": "08 complete current criteria dispositions",
+    "template": "requirements-traceability",
+    "tools": "Scoped evidence reads, only current approved verification when needed",
+    "auth": "Read criteria/evidence within scope; authorised manual evidence where applicable",
+    "verify": "Each mandatory criterion backed by current observed behavior",
+    "scenarios": [
+      "S01",
+      "S02",
+      "S10",
+      "S13",
+      "A16"
+    ],
+    "logic": [
+      "harness/workflows/completion.md",
+      "During P18 reconcile",
+      1
+    ],
+    "check": "Entry → record criterion results → PASSED or unresolved gate",
+    "extra": "harness/policies/governance.md",
+    "activity": "Read selected criteria → Match design, diff and tests → Check revision and reviews → Validate each criterion"
+  },
+  "P17": {
+    "owner": "evaluation",
+    "skills": [
+      "agent-evaluation"
+    ],
+    "inputs": "08/09/10/11/12–15, evidence revision/mode and current exits",
+    "outputs": "16 or clearly labelled interim evaluation",
+    "template": "agent-evaluation-report",
+    "tools": "Scoped local evidence reads and approved verification when applicable",
+    "auth": "Read only, no scope expansion or treatment of simulation as live",
+    "verify": "Hard failures first, integer evidence-based rubric, modes and autonomy metrics",
+    "scenarios": [
+      "S10",
+      "A15",
+      "A16",
+      "G02",
+      "G15"
+    ],
+    "logic": [
+      "harness/evaluations/rubric.md",
+      "Record mode and evidence",
+      1
+    ],
+    "check": "Entry → record score/evidence → COMPLETED with disposition; interim leaves P17 unadvanced",
+    "extra": "harness/observability/autonomy.md",
+    "activity": "Check mandatory override conditions → Score supported evidence → Record rubric disposition → Hand over to P18"
+  },
+  "P18": {
+    "owner": "reporting",
+    "skills": [
+      "execution-reporting"
+    ],
+    "inputs": "01–17 index, phase evidence, approval, outcome, Git state and ledger",
+    "outputs": "15, 17, verified P18 evidence in 09 and checkpoint",
+    "template": "final-execution-report",
+    "tools": "Native scoped reads; approved Git reads; protected writes by orchestrator",
+    "auth": "Final report stays local; validate exact authority and outcome evidence",
+    "verify": "Current all-phase evidence, P13 disposition, PASS for success and read-back",
+    "scenarios": [
+      "S01",
+      "A01",
+      "A16",
+      "A19",
+      "M03",
+      "M07"
+    ],
+    "logic": [
+      "harness/workflows/completion.md",
+      "Draft artifact 17",
+      1
+    ],
+    "check": "Entry → draft 17 and final 15 → P18 terminal evidence → checkpoint and 09 read-back",
+    "extra": "harness/workflows/state.md",
+    "activity": "Reconcile phase evidence → Draft disposition → Persist P18 and 09 → Verify before making claim"
+  }
+}

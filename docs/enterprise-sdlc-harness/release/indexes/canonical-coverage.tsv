@@ -1,0 +1,120 @@
+path	D04 exact listing	D05 creation owner	D02 substantive source	D03 source or mapped phases	D06A indexed reference	D06B indexed reference	D07 operation or enhancement reference
+.github/agents/architecture.agent.md	SRC-001	R05	D02 ch. 47 source mapping	D03 ch. 16, D03 ch. 17	Refer to D04	Refer to D04	D07 ch. 42 phase source
+.github/agents/code-analysis.agent.md	SRC-002	R05	D02 ch. 47 source mapping	D03 ch. 14, D03 ch. 15	Refer to D04	Refer to D04	D07 ch. 42 phase source
+.github/agents/code-review.agent.md	SRC-003	R05	D02 ch. 47 source mapping	D03 ch. 25	Refer to D04	Refer to D04	D07 operating/design reference and ch. 73
+.github/agents/development.agent.md	SRC-004	R05	D02 ch. 47 source mapping	D03 ch. 21, D03 ch. 24	Refer to D04	Refer to D04	D07 ch. 42 phase source
+.github/agents/evaluation.agent.md	SRC-005	R05	D02 ch. 47 source mapping	D03 ch. 27, D03 ch. 28	Refer to D04	Refer to D04	D07 operating/design reference and ch. 73
+.github/agents/reporting.agent.md	SRC-006	R05	D02 ch. 47 source mapping	D03 ch. 29	Refer to D04	Refer to D04	D07 ch. 42 phase source
+.github/agents/requirements.agent.md	SRC-007	R05	D02 ch. 47 source mapping	D03 ch. 13	Refer to D04	Refer to D04	D07 ch. 42 phase source
+.github/agents/sdlc-orchestrator.agent.md	SRC-008	R04	D02 ch. 47 source mapping	D03 ch. 12, D03 ch. 19, D03 ch. 20	Refer to D04	D06B ch. 50	D07 operating/design reference and ch. 73
+.github/agents/security-review.agent.md	SRC-009	R05	D02 ch. 47 source mapping	D03 ch. 26	Refer to D04	Refer to D04	D07 ch. 42 phase source
+.github/agents/testing.agent.md	SRC-010	R05	D02 ch. 47 source mapping	D03 ch. 18, D03 ch. 22, D03 ch. 23	Refer to D04	Refer to D04	D07 operating/design reference and ch. 73
+.github/copilot-instructions.md	SRC-011	R02	D02 ch. 47 source mapping	Refer to D04	Refer to D04	Refer to D04	D07 operating/design reference and ch. 73
+.github/instructions/README.md	SRC-012	R03	Refer to D04	Refer to D04	Refer to D04	Refer to D04	D07 operating/design reference and ch. 73
+.github/instructions/documentation.instructions.md	SRC-013	R03	D02 ch. 47 source mapping	Refer to D04	Refer to D04	Refer to D04	Refer to D04
+.github/instructions/java.instructions.md	SRC-014	R03	D02 ch. 47 source mapping	Refer to D04	Refer to D04	Refer to D04	D07 operating/design reference and ch. 73
+.github/instructions/junit.instructions.md	SRC-015	R03	D02 ch. 47 source mapping	Refer to D04	Refer to D04	Refer to D04	D07 operating/design reference and ch. 73
+.github/instructions/security.instructions.md	SRC-016	R03	D02 ch. 47 source mapping	Refer to D04	Refer to D04	Refer to D04	Refer to D04
+.github/instructions/spring-boot.instructions.md	SRC-017	R03	D02 ch. 47 source mapping	Refer to D04	Refer to D04	Refer to D04	D07 operating/design reference and ch. 73
+.github/prompts/analyse-requirements.prompt.md	SRC-018	R20	D02 ch. 47 source mapping	Refer to D04	Refer to D04	D06B ch. 50	Refer to D04
+.github/prompts/evaluate-execution.prompt.md	SRC-019	R20	D02 ch. 47 source mapping	Refer to D04	Refer to D04	D06B ch. 50	Refer to D04
+.github/prompts/execute-sdlc.prompt.md	SRC-020	R20	D02 ch. 47 source mapping	Refer to D04	Refer to D04	D06B ch. 50	D07 operating/design reference and ch. 73
+.github/prompts/generate-design.prompt.md	SRC-021	R20	D02 ch. 47 source mapping	Refer to D04	Refer to D04	D06B ch. 50	Refer to D04
+.github/prompts/generate-junit.prompt.md	SRC-022	R20	D02 ch. 47 source mapping	Refer to D04	Refer to D04	D06B ch. 50	Refer to D04
+.github/prompts/refresh-requirements.prompt.md	SRC-023	R20	D02 ch. 47 source mapping	Refer to D04	Refer to D04	D06B ch. 50	D07 operating/design reference and ch. 73
+.github/prompts/resume-sdlc.prompt.md	SRC-024	R20	D02 ch. 47 source mapping	Refer to D04	Refer to D04	D06B ch. 50	D07 operating/design reference and ch. 73
+.github/skills/acceptance-validation/SKILL.md	SRC-025	RP16	D02 ch. 47 source mapping	D03 ch. 27	Refer to D04	Refer to D04	D07 ch. 42 phase source
+.github/skills/agent-evaluation/SKILL.md	SRC-026	RP17	D02 ch. 47 source mapping	D03 ch. 28	Refer to D04	Refer to D04	D07 operating/design reference and ch. 73
+.github/skills/checkpoint-management/SKILL.md	SRC-027	R12	D02 ch. 47 source mapping	D03 ch. 12, D03 ch. 19	Refer to D04	Refer to D04	D07 ch. 42 phase source
+.github/skills/code-review/SKILL.md	SRC-028	RP14	D02 ch. 47 source mapping	D03 ch. 25	Refer to D04	Refer to D04	D07 operating/design reference and ch. 73
+.github/skills/context-assembly/SKILL.md	SRC-029	R09	D02 ch. 47 source mapping	D03 ch. 12, D03 ch. 19	Refer to D04	Refer to D04	D07 operating/design reference and ch. 73
+.github/skills/execution-recovery/SKILL.md	SRC-030	R13	D02 ch. 47 source mapping	Refer to D04	Refer to D04	Refer to D04	D07 operating/design reference and ch. 73
+.github/skills/execution-reporting/SKILL.md	SRC-031	RP18	D02 ch. 47 source mapping	D03 ch. 29	Refer to D04	Refer to D04	D07 ch. 42 phase source
+.github/skills/failure-analysis/SKILL.md	SRC-032	RP13	D02 ch. 47 source mapping	D03 ch. 24	Refer to D04	Refer to D04	D07 operating/design reference and ch. 73
+.github/skills/git-operations/SKILL.md	SRC-033	R17	D02 ch. 47 source mapping	D03 ch. 14, D03 ch. 20	Refer to D04	Refer to D04	D07 operating/design reference and ch. 73
+.github/skills/high-level-design/SKILL.md	SRC-034	RP05	D02 ch. 47 source mapping	D03 ch. 16	Refer to D04	Refer to D04	D07 operating/design reference and ch. 73
+.github/skills/impact-analysis/SKILL.md	SRC-035	RP04	D02 ch. 47 source mapping	D03 ch. 15	Refer to D04	Refer to D04	D07 ch. 42 phase source
+.github/skills/implementation-planning/SKILL.md	SRC-036	RP06	D02 ch. 47 source mapping	D03 ch. 17	Refer to D04	Refer to D04	D07 ch. 42 phase source
+.github/skills/java-development/SKILL.md	SRC-037	RP10	D02 ch. 47 source mapping	D03 ch. 21, D03 ch. 24	Refer to D04	Refer to D04	D07 operating/design reference and ch. 73
+.github/skills/jira-integration/SKILL.md	SRC-038	R16	D02 ch. 47 source mapping	D03 ch. 13	Refer to D04	Refer to D04	D07 ch. 42 phase source
+.github/skills/jira-requirements/SKILL.md	SRC-039	R16	D02 ch. 47 source mapping	D03 ch. 13	Refer to D04	Refer to D04	D07 ch. 42 phase source
+.github/skills/junit-generation/SKILL.md	SRC-040	RP07	D02 ch. 47 source mapping	D03 ch. 18, D03 ch. 22	Refer to D04	Refer to D04	D07 operating/design reference and ch. 73
+.github/skills/low-level-design/SKILL.md	SRC-041	RP05	D02 ch. 47 source mapping	D03 ch. 16	Refer to D04	Refer to D04	D07 operating/design reference and ch. 73
+.github/skills/memory-management/SKILL.md	SRC-042	R10	D02 ch. 47 source mapping	D03 ch. 12, D03 ch. 19	Refer to D04	Refer to D04	D07 operating/design reference and ch. 73
+.github/skills/repository-analysis/SKILL.md	SRC-043	RP03	D02 ch. 47 source mapping	D03 ch. 14	Refer to D04	Refer to D04	D07 ch. 42 phase source
+.github/skills/requirements-analysis/SKILL.md	SRC-044	RP02	D02 ch. 47 source mapping	D03 ch. 13	Refer to D04	Refer to D04	D07 ch. 42 phase source
+.github/skills/security-review/SKILL.md	SRC-045	RP15	D02 ch. 47 source mapping	D03 ch. 26	Refer to D04	Refer to D04	D07 operating/design reference and ch. 73
+.github/skills/test-execution/SKILL.md	SRC-046	RP12	D02 ch. 47 source mapping	D03 ch. 23	Refer to D04	Refer to D04	D07 operating/design reference and ch. 73
+.gitignore	SRC-047	R01	D02 ch. 47 source mapping	Refer to D04	D06A ch. 49	Refer to D04	Refer to D04
+AGENTS.md	SRC-048	R02	D02 ch. 47 source mapping	Refer to D04	D06A ch. 49	Refer to D04	Refer to D04
+README.md	SRC-049	R01	D02 ch. 47 source mapping	Refer to D04	Refer to D04	Refer to D04	Refer to D04
+configuration/environment-config.md	SRC-050	R14	D02 ch. 47 source mapping	Refer to D04	D06A ch. 49	Refer to D04	D07 operating/design reference and ch. 73
+configuration/project-config.md	SRC-051	R14	D02 ch. 47 source mapping	D03 ch. 12	D06A ch. 49	Refer to D04	D07 operating/design reference and ch. 73
+configuration/tool-config.md	SRC-052	R14	D02 ch. 47 source mapping	Refer to D04	D06A ch. 49	Refer to D04	D07 operating/design reference and ch. 73
+examples/SDLC-101.md	SRC-053	RX21	Refer to D04	Refer to D04	Refer to D04	Refer to D04	Refer to D04
+harness/architecture/overview.md	SRC-054	R01	D02 ch. 47 source mapping	Refer to D04	Refer to D04	Refer to D04	Refer to D04
+harness/architecture/skills.md	SRC-055	R06	D02 ch. 47 source mapping	Refer to D04	Refer to D04	Refer to D04	D07 operating/design reference and ch. 73
+harness/context/selection.md	SRC-056	R09	D02 ch. 47 source mapping	D03 ch. 41 source/evidence reference	Refer to D04	Refer to D04	D07 operating/design reference and ch. 73
+harness/evaluations/rubric.md	SRC-057	RX13	D02 ch. 47 source mapping	D03 ch. 28	Refer to D04	D06B ch. 50	D07 operating/design reference and ch. 73
+harness/guardrails/checklist.md	SRC-058	R18	D02 ch. 47 source mapping	D03 ch. 22, D03 ch. 26	Refer to D04	Refer to D04	D07 operating/design reference and ch. 73
+harness/memory/checkpoints.md	SRC-059	R12	D02 ch. 47 source mapping	D03 ch. 41 source/evidence reference	D06A ch. 49	D06B ch. 50	D07 operating/design reference and ch. 73
+harness/memory/controller-state.md	SRC-060	R11	D02 ch. 47 source mapping	Refer to D04	Refer to D04	D06B ch. 50	D07 operating/design reference and ch. 73
+harness/memory/model.md	SRC-061	R10	D02 ch. 47 source mapping	Refer to D04	D06A ch. 49	Refer to D04	D07 operating/design reference and ch. 73
+harness/observability/autonomy.md	SRC-062	RX14	D02 ch. 47 source mapping	D03 ch. 28	Refer to D04	Refer to D04	D07 operating/design reference and ch. 73
+harness/observability/evidence.md	SRC-063	RX14	D02 ch. 47 source mapping	Refer to D04	Refer to D04	Refer to D04	D07 operating/design reference and ch. 73
+harness/policies/governance-profiles.md	SRC-064	R18	D02 ch. 47 source mapping	D03 ch. 13	D06A ch. 49	D06B ch. 50	D07 operating/design reference and ch. 73
+harness/policies/governance.md	SRC-065	R18	D02 ch. 47 source mapping	D03 ch. 17, D03 ch. 19, D03 ch. 24, D03 ch. 25, D03 ch. 26, D03 ch. 27	D06A ch. 49	Refer to D04	D07 operating/design reference and ch. 73
+harness/policies/upfront-authorization.md	SRC-066	R18	D02 ch. 47 source mapping	D03 ch. 14, D03 ch. 15, D03 ch. 17, D03 ch. 19, D03 ch. 20	D06A ch. 49	D06B ch. 50	D07 operating/design reference and ch. 73
+harness/recovery/resume.md	SRC-067	R13	D02 ch. 47 source mapping	D03 ch. 20, D03 ch. 21, D03 ch. 23	Refer to D04	D06B ch. 50	D07 operating/design reference and ch. 73
+harness/templates/README.md	SRC-068	R19	D02 ch. 47 source mapping	D03 ch. 41 source/evidence reference	Refer to D04	D06B ch. 50	D07 operating/design reference and ch. 73
+harness/templates/agent-activity-log.md	SRC-069	R19	Refer to D04	Refer to D04	Refer to D04	Refer to D04	Refer to D04
+harness/templates/agent-evaluation-report.md	SRC-070	R19	Refer to D04	D03 ch. 28	Refer to D04	Refer to D04	D07 operating/design reference and ch. 73
+harness/templates/approval-register.md	SRC-071	R19	D02 ch. 47 source mapping	D03 ch. 19	Refer to D04	Refer to D04	D07 operating/design reference and ch. 73
+harness/templates/architecture-context.md	SRC-072	R19	Refer to D04	Refer to D04	Refer to D04	Refer to D04	Refer to D04
+harness/templates/checkpoint.md	SRC-073	R12	D02 ch. 47 source mapping	Refer to D04	Refer to D04	Refer to D04	D07 operating/design reference and ch. 73
+harness/templates/code-modification-report.md	SRC-074	R19	Refer to D04	D03 ch. 21	Refer to D04	Refer to D04	D07 operating/design reference and ch. 73
+harness/templates/code-review-report.md	SRC-075	R19	Refer to D04	D03 ch. 25	Refer to D04	Refer to D04	D07 operating/design reference and ch. 73
+harness/templates/context-manifest.md	SRC-076	R19	D02 ch. 47 source mapping	Refer to D04	Refer to D04	Refer to D04	D07 operating/design reference and ch. 73
+harness/templates/decision-register.md	SRC-077	R19	Refer to D04	Refer to D04	Refer to D04	Refer to D04	Refer to D04
+harness/templates/error-register.md	SRC-078	R19	Refer to D04	Refer to D04	Refer to D04	Refer to D04	Refer to D04
+harness/templates/execution-log.md	SRC-079	R19	Refer to D04	Refer to D04	Refer to D04	Refer to D04	D07 operating/design reference and ch. 73
+harness/templates/execution-state.md	SRC-080	R11	D02 ch. 47 source mapping	D03 ch. 12, D03 ch. 20	Refer to D04	Refer to D04	D07 operating/design reference and ch. 73
+harness/templates/failure-history.md	SRC-081	R19	Refer to D04	D03 ch. 24	Refer to D04	Refer to D04	D07 ch. 42 phase source
+harness/templates/final-execution-report.md	SRC-082	R19	Refer to D04	D03 ch. 29	Refer to D04	Refer to D04	D07 operating/design reference and ch. 73
+harness/templates/high-level-design.md	SRC-083	R19	Refer to D04	D03 ch. 16	Refer to D04	Refer to D04	D07 ch. 42 phase source
+harness/templates/impact-analysis.md	SRC-084	R19	Refer to D04	D03 ch. 15	Refer to D04	Refer to D04	D07 ch. 42 phase source
+harness/templates/implementation-plan.md	SRC-085	R19	Refer to D04	D03 ch. 17	Refer to D04	Refer to D04	D07 ch. 42 phase source
+harness/templates/jira-profile-authorization.md	SRC-086	R19	D02 ch. 47 source mapping	Refer to D04	Refer to D04	Refer to D04	D07 operating/design reference and ch. 73
+harness/templates/low-level-design.md	SRC-087	R19	Refer to D04	D03 ch. 16	Refer to D04	Refer to D04	D07 ch. 42 phase source
+harness/templates/project-context.md	SRC-088	R19	Refer to D04	Refer to D04	Refer to D04	Refer to D04	D07 operating/design reference and ch. 73
+harness/templates/repository-analysis.md	SRC-089	R19	Refer to D04	D03 ch. 14	Refer to D04	Refer to D04	D07 ch. 42 phase source
+harness/templates/repository-context.md	SRC-090	R19	Refer to D04	Refer to D04	Refer to D04	Refer to D04	Refer to D04
+harness/templates/requirement-context.md	SRC-091	R19	Refer to D04	Refer to D04	Refer to D04	Refer to D04	Refer to D04
+harness/templates/requirements-analysis.md	SRC-092	R19	Refer to D04	D03 ch. 13	Refer to D04	Refer to D04	D07 ch. 42 phase source
+harness/templates/requirements-traceability.md	SRC-093	R19	Refer to D04	D03 ch. 18, D03 ch. 22, D03 ch. 27	Refer to D04	Refer to D04	D07 operating/design reference and ch. 73
+harness/templates/security-review-report.md	SRC-094	R19	Refer to D04	D03 ch. 26	Refer to D04	Refer to D04	D07 operating/design reference and ch. 73
+harness/templates/session-summary.md	SRC-095	R19	D02 ch. 47 source mapping	Refer to D04	Refer to D04	Refer to D04	Refer to D04
+harness/templates/test-execution-report.md	SRC-096	R19	Refer to D04	D03 ch. 23	Refer to D04	Refer to D04	D07 operating/design reference and ch. 73
+harness/templates/test-plan.md	SRC-097	R19	Refer to D04	D03 ch. 18	Refer to D04	Refer to D04	D07 operating/design reference and ch. 73
+harness/templates/tool-execution-log.md	SRC-098	R19	Refer to D04	Refer to D04	Refer to D04	Refer to D04	Refer to D04
+harness/tools/capabilities.md	SRC-099	R14	D02 ch. 47 source mapping	D03 ch. 12	D06A ch. 49	Refer to D04	D07 operating/design reference and ch. 73
+harness/tools/workspace-boundary.md	SRC-100	R15	D02 ch. 47 source mapping	D03 ch. 14, D03 ch. 15	D06A ch. 49	Refer to D04	D07 operating/design reference and ch. 73
+harness/workflows/completion.md	SRC-101	R07	D02 ch. 47 source mapping	D03 ch. 23, D03 ch. 27, D03 ch. 29	D06A ch. 49	D06B ch. 50	D07 operating/design reference and ch. 73
+harness/workflows/controller.md	SRC-102	R08	D02 ch. 47 source mapping	D03 ch. 24	D06A ch. 49	D06B ch. 50	D07 operating/design reference and ch. 73
+harness/workflows/handoffs.md	SRC-103	R07	D02 ch. 47 source mapping	D03 ch. 16, D03 ch. 18, D03 ch. 21, D03 ch. 22	Refer to D04	D06B ch. 50	D07 operating/design reference and ch. 73
+harness/workflows/jira-retrieval.md	SRC-104	R16	D02 ch. 47 source mapping	D03 ch. 13	D06A ch. 49	D06B ch. 50	D07 operating/design reference and ch. 73
+harness/workflows/sdlc.md	SRC-105	R07	D02 ch. 47 source mapping	D03 ch. 25	Refer to D04	D06B ch. 50	D07 operating/design reference and ch. 73
+harness/workflows/state.md	SRC-106	R07	D02 ch. 47 source mapping	D03 ch. 29	Refer to D04	Refer to D04	D07 operating/design reference and ch. 73
+tests/autonomy-scenarios.md	SRC-107	RX19	D02 ch. 47 source mapping	D03 ch. 41 source/evidence reference	Refer to D04	Refer to D04	Refer to D04
+tests/governance-profile-scenarios.md	SRC-108	RX19	D02 ch. 47 source mapping	D03 ch. 41 source/evidence reference	Refer to D04	Refer to D04	Refer to D04
+tests/governance-profile-validation.md	SRC-109	RX19	D02 ch. 47 source mapping	Refer to D04	Refer to D04	Refer to D04	Refer to D04
+tests/runtime-checklist.md	SRC-110	RX20	D02 ch. 47 source mapping	D03 ch. 41 source/evidence reference	D06A ch. 49	D06B ch. 50	D07 operating/design reference and ch. 73
+tests/scenarios.md	SRC-111	RX19	D02 ch. 47 source mapping	D03 ch. 41 source/evidence reference	Refer to D04	Refer to D04	Refer to D04
+tests/static-validation.md	SRC-112	RX18	D02 ch. 47 source mapping	D03 ch. 41 source/evidence reference	D06A ch. 49	Refer to D04	D07 operating/design reference and ch. 73
+docs/02-architecture/autonomous-controller.md	COMP-01	RX22	Refer to D04	Refer to D04	Refer to D04	Refer to D04	Refer to D04
+docs/README.md	COMP-02	RX22	Refer to D04	Refer to D04	Refer to D04	Refer to D04	Refer to D04
+docs/compatibility.md	COMP-03	RX22	D02 ch. 47 source mapping	Refer to D04	D06A ch. 49	Refer to D04	D07 operating/design reference and ch. 73
+docs/installation.md	COMP-04	RX22	D02 ch. 47 source mapping	Refer to D04	D06A ch. 49	Refer to D04	Refer to D04
+docs/jira-mcp.md	COMP-05	RX22	D02 ch. 47 source mapping	Refer to D04	D06A ch. 49	D06B ch. 50	Refer to D04
+docs/troubleshooting.md	COMP-06	RX22	Refer to D04	Refer to D04	Refer to D04	Refer to D04	Refer to D04
+docs/user-guide.md	COMP-07	RX22	Refer to D04	Refer to D04	Refer to D04	Refer to D04	Refer to D04

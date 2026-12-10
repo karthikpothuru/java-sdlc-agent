@@ -1,0 +1,5 @@
+# Execute Sdlc
+
+Before accessing any file, pin the canonical operator-authorized sandbox root using trusted root evidence. Pass absolute in-root paths or an explicit pinned root to workspace tools. Stop on unresolved containment. Apply the [workspace boundary](../../harness/tools/workspace-boundary.md) after binding the root.
+
+Collect the Jira key, exact sandbox repository/base, Jira site/source, mode, authorization and finite budget. Resolve the [governance profile](../../harness/policies/governance-profiles.md) before bootstrap. Omission selects ENTERPRISE_STRICT. PERSONAL_SANDBOX requires a one-use, expiring [operator decision](../../harness/templates/jira-profile-authorization.md) with exact Jira scope and explicit risk acceptance. Start the [SDLC Orchestrator](../agents/sdlc-orchestrator.agent.md) at P01 with a fresh [ledger](../../harness/memory/checkpoints.md). Follow the [controller](../../harness/workflows/controller.md). In AUTONOMOUS continue eligible phases in the same invocation. At P08 apply [upfront authorization](../../harness/policies/upfront-authorization.md) and pause only when a documented stop applies.

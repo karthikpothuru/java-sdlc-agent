@@ -1,0 +1,282 @@
+{
+  "system": {
+    "title": "System context and trust boundaries",
+    "columns": [
+      [
+        "Operator and approval owner",
+        "Exact repository, story and action scope",
+        "Decisions, reviews and evidence retention"
+      ],
+      [
+        "Enterprise-approved Copilot host",
+        "Agent mode and permitted model",
+        "Native workspace and terminal permission"
+      ],
+      [
+        "External source and target",
+        "Official Jira MCP with approved reads",
+        "Git, Java, JUnit and protected storage"
+      ]
+    ],
+    "note": "Authorization crosses boundaries only through verified operator decisions and actual permissions."
+  },
+  "components": {
+    "title": "Logical components and responsibility",
+    "columns": [
+      [
+        "Orchestrator and controller",
+        "Read workflow, scope and run state",
+        "Verify entry, effects and exit",
+        "Evaluate next phase or stop"
+      ],
+      [
+        "Role profiles and skills",
+        "Read minimal scoped context",
+        "Return work and observed evidence",
+        "Use verified host tools"
+      ],
+      [
+        "Evidence and assurance",
+        "Persist one writer's generations",
+        "Correlate approvals and outcomes",
+        "Apply guardrails and evaluation"
+      ]
+    ],
+    "note": "The orchestrator owns shared state and the final disposition."
+  },
+  "phases": {
+    "title": "P01–P18 canonical workflow",
+    "note": "Use current verified exits and the documented conditional edges."
+  },
+  "sequence": {
+    "title": "Operator-to-phase sequence",
+    "lanes": [
+      "Operator",
+      "Copilot and orchestrator",
+      "Contracts and state",
+      "Role and tools"
+    ],
+    "steps": [
+      [
+        0,
+        1,
+        "Select agent and give exact scope"
+      ],
+      [
+        1,
+        2,
+        "Read workflow, policy and tool contracts"
+      ],
+      [
+        2,
+        1,
+        "Verify state and eligible phase"
+      ],
+      [
+        1,
+        0,
+        "Request any uncovered approval"
+      ],
+      [
+        1,
+        3,
+        "Dispatch scoped handoff when authorized"
+      ],
+      [
+        3,
+        1,
+        "Return observed result and evidence"
+      ],
+      [
+        1,
+        2,
+        "Persist verified outcome and next decision"
+      ]
+    ],
+    "note": "The controller repeats eligible phases in this invocation until a stop or completion."
+  },
+  "runstates": {
+    "title": "Controller run-state transitions",
+    "nodes": [
+      {
+        "id": "init",
+        "x": 0,
+        "y": 0,
+        "kind": "control",
+        "label": "INITIALIZED"
+      },
+      {
+        "id": "run",
+        "x": 1,
+        "y": 0,
+        "kind": "control",
+        "label": "RUNNING"
+      },
+      {
+        "id": "close",
+        "x": 2,
+        "y": 0,
+        "kind": "data",
+        "label": "COMPLETED / FAILED\nCANCELLED"
+      },
+      {
+        "id": "rec",
+        "x": 1,
+        "y": 1,
+        "kind": "control",
+        "label": "RECOVERING"
+      },
+      {
+        "id": "stop",
+        "x": 2,
+        "y": 1,
+        "kind": "human",
+        "label": "WAITING_FOR_APPROVAL\nPAUSED / BLOCKED"
+      }
+    ],
+    "edges": [
+      [
+        "init",
+        "run",
+        "Valid entry"
+      ],
+      [
+        "run",
+        "close",
+        "Terminal outcome"
+      ],
+      [
+        "run",
+        "rec",
+        ""
+      ],
+      [
+        "rec",
+        "run",
+        ""
+      ],
+      [
+        "run",
+        "stop",
+        "Stop applies"
+      ],
+      [
+        "stop",
+        "rec",
+        "Resolved"
+      ]
+    ],
+    "note": "Running may enter recovery for reconciliation or repair. Return to running after verification. READ_ONLY completion requires a fresh delivery run."
+  },
+  "recovery": {
+    "title": "Recovery decision and resume loop",
+    "nodes": [
+      {
+        "id": "start",
+        "x": 1,
+        "y": 0,
+        "kind": "control",
+        "label": "Bind writer, run and root\nVerify checkpoint and evidence"
+      },
+      {
+        "id": "adopt",
+        "x": 0,
+        "y": 1,
+        "kind": "data",
+        "label": "Proven matching effect\nAdopt original outcome"
+      },
+      {
+        "id": "retry",
+        "x": 1,
+        "y": 1,
+        "kind": "human",
+        "label": "Proven absent effect\nNew intent only when authorized"
+      },
+      {
+        "id": "stop",
+        "x": 2,
+        "y": 1,
+        "kind": "human",
+        "label": "Unknown or mismatched\nPreserve evidence and stop"
+      },
+      {
+        "id": "resume",
+        "x": 1,
+        "y": 2,
+        "kind": "control",
+        "label": "Verify recovery checkpoint\nResume eligible incomplete phase"
+      }
+    ],
+    "edges": [
+      [
+        "start",
+        "adopt",
+        "Present"
+      ],
+      [
+        "start",
+        "retry",
+        "Absent"
+      ],
+      [
+        "start",
+        "stop",
+        "Unknown"
+      ],
+      [
+        "adopt",
+        "resume",
+        ""
+      ],
+      [
+        "retry",
+        "resume",
+        "Reconciled"
+      ]
+    ],
+    "note": "Retain intent identity and consumed repair count. A stopped run requires trusted resolution before resume."
+  },
+  "tools": {
+    "title": "Orchestrator handoff and tools",
+    "columns": [
+      [
+        "Scoped request",
+        "Phase, context and allowed actions",
+        "Orchestrator writes state"
+      ],
+      [
+        "Specialist or sequential role",
+        "Role contract and applicable skills",
+        "Return artifact-ready result"
+      ],
+      [
+        "Observed tool evidence",
+        "Local files, Git/Java and JUnit",
+        "Read-only approved Jira MCP"
+      ]
+    ],
+    "note": "Native delegation is limited to qualified read-only analysis. Other roles run sequentially."
+  },
+  "governance": {
+    "title": "Business approval and host consent",
+    "flow": [
+      "Pin trusted root, identity, Jira profile and finite budget",
+      "Resolve exact scope revision, paths, commands and base",
+      "P08 checks the plan against scoped business approval",
+      "Verify effective tool permissions and persist intent before dispatch",
+      "Observe the result and persist the outcome before another effect"
+    ],
+    "note": "An authorization record and actual permission are both required where applicable."
+  },
+  "reconstruct": {
+    "title": "Offline reconstruction and target qualification",
+    "flow": [
+      "Open the bundle and verify 119 approved inputs",
+      "Materialize M01–M12 into a disposable staging root",
+      "Verify exact paths, bytes, contracts and outcome report",
+      "Review repository-local overlay with target owner",
+      "Qualify the selected Copilot client separately"
+    ],
+    "note": "Exact staged files establish source parity. Target behavior requires its own observed evidence."
+  }
+}

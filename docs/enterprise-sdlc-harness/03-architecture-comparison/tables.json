@@ -1,0 +1,404 @@
+{
+  "dimensions": [
+    [
+      "Dimension",
+      "A · Independent",
+      "B · Basic orchestration",
+      "C · Declarative harness and evidence",
+      "Enterprise implications"
+    ],
+    [
+      "Architectural complexity",
+      "Few coordinating components; work shifts to operator.",
+      "Router and role contracts add a shared component.",
+      "Controller, phase graph, context and ledger. controller.md",
+      "Review maintenance capacity and failure modes."
+    ],
+    [
+      "Agent autonomy",
+      "Direct developer calls limit task latitude.",
+      "Coordinator can delegate eligible work.",
+      "Three explicit modes and stop conditions. controller.md",
+      "Authority stays independent of autonomy."
+    ],
+    [
+      "Orchestration",
+      "Human sequence can adapt quickly.",
+      "Router can repeat a defined sequence.",
+      "Phase transitions and verified dependency exits. sdlc.md, state.md",
+      "Check whether tasks merit shared coordination."
+    ],
+    [
+      "Workflow ownership",
+      "Developer owns final task-to-task decisions.",
+      "Shared routing typically belongs to an orchestrator.",
+      "Orchestrator owns gates and ledger. orchestrator profile",
+      "Name an accountable run owner."
+    ],
+    [
+      "Task decomposition",
+      "Specialists can be selected individually.",
+      "Dispatcher splits work by roles.",
+      "Nine specialists and bounded phase roles. handoffs.md",
+      "Verify role outputs are actionable."
+    ],
+    [
+      "Agent coordination",
+      "Manual handoffs are easy to adapt but inconsistent.",
+      "Structured envelopes reduce repeat briefing.",
+      "Handoffs require scope, case and checkpoint refs. handoffs.md",
+      "Train cross-role review and escalation."
+    ],
+    [
+      "Skill reuse",
+      "Copying role guidance is fast but may diverge.",
+      "Shared modules can reduce duplication.",
+      "22 skills with conventions and lifecycle loading. architecture/skills.md",
+      "Track version and client discovery."
+    ],
+    [
+      "Context engineering",
+      "User selects snippets; quality varies.",
+      "Router can preselect task inputs.",
+      "Prioritized scoped context manifest. context/selection.md",
+      "Review provenance and freshness."
+    ],
+    [
+      "Context isolation",
+      "Separate chats can isolate tasks; people transfer data.",
+      "Shared context can leak across tasks without controls.",
+      "Run/phase context rules and root containment. model.md",
+      "Require technical tool isolation for sensitive data."
+    ],
+    [
+      "Working memory",
+      "Notes and active chat may suffice.",
+      "Shared task status can support context.",
+      "Checkpoint snapshot and 09. checkpoints.md",
+      "Validate current state before effects."
+    ],
+    [
+      "Episodic memory",
+      "Manual event records rely on consistent authorship.",
+      "Router can log task and tool events.",
+      "Append-oriented decisions, intents/outcomes. evidence.md",
+      "Document capture gaps after interruption."
+    ],
+    [
+      "Semantic memory",
+      "Developer delivers reviewed project knowledge.",
+      "Roles can reuse an approved fact store if added.",
+      "Reviewed project and repo references. model.md",
+      "Resolve fact owner and currency."
+    ],
+    [
+      "Procedural memory",
+      "Task instructions can drift by role.",
+      "Shared templates can stabilize behavior.",
+      "Versioned workflows and skills interpreted by host. model.md",
+      "Approve coordinated changes."
+    ],
+    [
+      "Persistent state",
+      "Possible through external systems; manual joining.",
+      "Task record can persist if configured.",
+      "Schema 2 and 09 projection. controller-state.md",
+      "File state needs protection and verified lineage."
+    ],
+    [
+      "Checkpoints",
+      "Manual snapshots are low setup but uneven.",
+      "Checkpointing is optional and requires implementation.",
+      "Create-only generations and verified read-back. checkpoints.md",
+      "No transactional guarantee."
+    ],
+    [
+      "Recovery",
+      "Human investigates and decides replay.",
+      "Retry based on configured task records.",
+      "Independent postcondition, original ID adoption. resume.md",
+      "Qualify stale and partial evidence variants."
+    ],
+    [
+      "Requirements refresh",
+      "Developer chooses when to revisit designs.",
+      "Router may invalidate task outputs if specified.",
+      "Candidate, adoption, retained revisions and expiry. jira-retrieval.md",
+      "Tie reapproval to material changes."
+    ],
+    [
+      "Human approval",
+      "Explicit meetings or change tickets can fit a small team.",
+      "Pause stage centralizes owner decision.",
+      "Actual plan and envelope at P08. upfront-authorization.md",
+      "Separate consent and authority."
+    ],
+    [
+      "Tool access",
+      "Per-role scopes give flexibility and setup overhead.",
+      "Common broker may centralize privileges.",
+      "Actual discovery and bounded use. capabilities.md",
+      "Verify each installed tool."
+    ],
+    [
+      "Authorization",
+      "External policy provides even where tasks are independent.",
+      "Central checks possible with independent enforcement.",
+      "Exact actor, scope, base, command and profile. governance.md",
+      "Never infer from artifacts."
+    ],
+    [
+      "Workspace isolation",
+      "Separate workspaces possible; people reconcile them.",
+      "Orchestrator may provision isolation if implemented.",
+      "Pinned root and explicit worktree exception. workspace-boundary.md",
+      "Test OS/host containment."
+    ],
+    [
+      "Security",
+      "Narrow agent grants can be effective.",
+      "Central router can add policy chokepoints.",
+      "Declarative scope checks and actual host constraints. governance.md",
+      "Review tool, IAM and data controls."
+    ],
+    [
+      "Guardrails",
+      "Per-task checklists can be concise and inconsistent.",
+      "Router can standardize gates.",
+      "Intent, freshness and evidence procedures. checklist.md",
+      "Test denied cases."
+    ],
+    [
+      "Requirements traceability",
+      "Manual links flexible but costly to maintain.",
+      "IDs may be carried in handoff envelopes.",
+      "Linked artifact 08 and evidence revision. templates/requirements-traceability.md",
+      "Review current acceptance path."
+    ],
+    [
+      "Evaluation",
+      "Expert qualitative review works on small outputs.",
+      "Evaluator can be layered over orchestration.",
+      "100-point rubric and overrides. rubric.md",
+      "Score does not imply release readiness."
+    ],
+    [
+      "Observability",
+      "Tool logs exist but joining may be manual.",
+      "Task events can be centralized.",
+      "Local execution/autonomy record contracts. evidence.md",
+      "Assess visibility and retention."
+    ],
+    [
+      "Auditability",
+      "Owner combines records and actual tool receipts.",
+      "Shared state can simplify correlation.",
+      "11 and verified lineage enable reconstruction. checkpoints.md",
+      "File ledger not tamper-authenticated."
+    ],
+    [
+      "Failure handling",
+      "Developer determines retry or escalation.",
+      "Router can retry by policy if present.",
+      "Bounded P12/P13 and checked rewinds. sdlc.md",
+      "Prefer independent postconditions."
+    ],
+    [
+      "Maintainability",
+      "Individual prompts simple, overlapping edits cost.",
+      "Central workflow reduces duplicates but can concentrate coupling.",
+      "Coordinated agent, state, policy and artifact versions.",
+      "Run the static and simulated corpus."
+    ],
+    [
+      "Extensibility",
+      "Easy to add an isolated task.",
+      "New roles require router interfaces.",
+      "New phases change graph, schema and completion. state.md",
+      "Scope maintenance impact."
+    ],
+    [
+      "Portability",
+      "Plain prompts are portable subject to tools.",
+      "Router and protocol choices affect portability.",
+      "Markdown portable; host feature parity unverified. docs/compatibility.md",
+      "Qualify exact client."
+    ],
+    [
+      "Deployment complexity",
+      "Few shared dependencies; approvals still needed.",
+      "Router and shared stores can require provisioning.",
+      "Package layout, configuration and protected local storage. docs/installation.md",
+      "Approve source and tool distribution."
+    ],
+    [
+      "Developer experience",
+      "Direct requests are flexible but manual.",
+      "Less routing; new abstractions to learn.",
+      "Common artifact vocabulary and explicit modes.",
+      "Train operators in inspection and resume."
+    ],
+    [
+      "Model dependency",
+      "Individual outputs depend on selected models.",
+      "Role delegation depends on router/model design.",
+      "Model interprets declared rules. orchestrator profile",
+      "Use independent checks for consequential effects."
+    ],
+    [
+      "Context window consumption",
+      "Repeated briefings may use context repeatedly.",
+      "Shared routing may reduce repeated inputs.",
+      "Prioritized context and pause. context/selection.md",
+      "No window or utilization measurements."
+    ],
+    [
+      "Token consumption",
+      "Depends on chosen brief and rework.",
+      "More routing can add calls or reduce duplication.",
+      "Evidence and handoff content add work; scoped context may reduce excess.",
+      "Measure comparable tasks before claims."
+    ],
+    [
+      "Execution latency",
+      "Manual handoffs can add waiting.",
+      "Concurrent tasks may reduce critical path where safe.",
+      "Sequential workflow and evidence checks; actual external durations vary.",
+      "No measured speedup."
+    ],
+    [
+      "Operational costs",
+      "Training and person-hours dominate some uses.",
+      "Routing infra and monitoring add costs.",
+      "Maintaining contracts and collecting validation evidence add costs.",
+      "Budget from actual workload and risks."
+    ],
+    [
+      "Enterprise adoption readiness",
+      "Use for low-risk work under established owners.",
+      "Qualify operating policies and routing.",
+      "Readiness conditional on actual host, controls and qualified execution.",
+      "Current authenticated end-to-end run pending."
+    ]
+  ],
+  "story": [
+    [
+      "Milestone",
+      "A · Developer coordinates",
+      "B · Router hands off",
+      "C · Canonical declared flow"
+    ],
+    [
+      "Jira intake and analysis",
+      "Select source and pass criteria to Requirements.",
+      "Create intake task and hand off revision ID.",
+      "P01 verifies target; P02 selects revision R1; P03/P04 align and map scope."
+    ],
+    [
+      "Design, plan and tests",
+      "Brief Design and Testing; collate outputs manually.",
+      "Route component, implementation and test design.",
+      "P05 writes 04/05, P06 writes 06 and P07 writes 07 and planned 08 IDs."
+    ],
+    [
+      "Approval and Git",
+      "Operator approves exact scope and creates approved branch.",
+      "Router waits for decision then starts branch task.",
+      "P08 verifies envelope in 10. P09 verifies branch before and after."
+    ],
+    [
+      "Java and JUnit",
+      "Developer passes approved change to Development and Testing.",
+      "Development and Testing return diffs.",
+      "P10 and P11 capture scoped effects. Map AC1–AC3 to 08 and 15."
+    ],
+    [
+      "Failed test and repair",
+      "Inspect T04 and decide one permissible correction.",
+      "Route failure and use configured retry policy.",
+      "P12 F0 fails T04. P13 consumes one authorised repair. F1 is reverified at P12."
+    ],
+    [
+      "Review to reporting",
+      "Collect separate review and verification outputs and reconcile.",
+      "Router collects review and final decision.",
+      "P14/P15 write 13/14. P16 verifies 08. P17 produces 16. P18 reconciles 17 and 09."
+    ],
+    [
+      "Interruption",
+      "Inspect actual Git or reports before another action.",
+      "Use task/receipt state as available.",
+      "Adopt verified prior effect under original ID; pause on uncertainty."
+    ],
+    [
+      "Requirements change",
+      "Rebrief roles and renew changed approval.",
+      "Invalidate dependent tasks if router supports it.",
+      "Stage refresh, adopt separately, invalidate affected evidence and reapprove changes."
+    ]
+  ],
+  "decision": [
+    [
+      "Setting",
+      "Choice to assess",
+      "Evidence needed"
+    ],
+    [
+      "Small low-risk team",
+      "Independent specialists with an accountable human coordinator.",
+      "Manual handoffs, bounded tools and test review."
+    ],
+    [
+      "Repeated work across several teams",
+      "Basic orchestration or declarative harness, depending on cross-phase evidence burden.",
+      "Versioned handoff and state, testable gates, client capability."
+    ],
+    [
+      "Legacy Java or microservices",
+      "Model C is a candidate for bounded changes if exact modules and workflows qualify.",
+      "Approved build commands, dependency and scope isolation."
+    ],
+    [
+      "Regulated or high-risk production",
+      "Use independently enforced controls and consider a durable programmatic harness.",
+      "Control owner acceptance, durable evidence, policy enforcement and tested recovery."
+    ]
+  ],
+  "roadmap": [
+    [
+      "Proposal",
+      "Limitation addressed",
+      "Qualification"
+    ],
+    [
+      "Deterministic controller and schema",
+      "Markdown interpretation and invalid-field ambiguity.",
+      "Transition, backward-read and adversarial state fixtures."
+    ],
+    [
+      "Durable DB, transactions and concurrency",
+      "Non-atomic files and single writer.",
+      "Isolation, durability, rollback and retention tests."
+    ],
+    [
+      "Policy engine and tool gateway",
+      "Host independent enforcement gaps.",
+      "Deny unapproved effects and verify identity bindings."
+    ],
+    [
+      "Centralised configuration, registry and CI",
+      "Manual consistency and deployment complexity.",
+      "Version binding, safe rollout, environment trust."
+    ],
+    [
+      "Telemetry and automated evaluation",
+      "Manual capture and report freshness.",
+      "Provenance, tenant isolation, score overrides and access."
+    ],
+    [
+      "Model portability and curated retrieval",
+      "Client or model differences and context constraints.",
+      "Behavioral parity, trusted scope, data retention and isolation."
+    ]
+  ]
+}

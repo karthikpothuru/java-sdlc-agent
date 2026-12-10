@@ -1,0 +1,6 @@
+/artifacts/*
+!/artifacts/README.md
+/configuration/*.local.md
+/.github/mcp.json
+/.mcp.json
+/.vscode/mcp.json

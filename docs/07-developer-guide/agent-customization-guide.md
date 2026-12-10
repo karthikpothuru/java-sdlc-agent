@@ -1,0 +1,5 @@
+# Agent customization guide
+
+Edit the narrow role that owns the behavior. Preserve the existing `name` and `description` frontmatter convention and the input/output, skills, tool, restriction and completion contracts. If adding a role, define which phase invokes it and update [handoffs](../../harness/workflows/handoffs.md), the affected [phase](../../harness/workflows/sdlc.md), scoped skill and artifact contracts. Keep approval, state writes and progression with [the orchestrator](../../.github/agents/sdlc-orchestrator.agent.md).
+
+Example before a role accepts a complete diff, after it receives only approved modules plus the tested revision and returns a bounded finding list. Update the caller, smoke-test sequential fallback and verify tool deny behavior. Native tool aliases are client-specific and omitted from these profiles. Add them only after actual installed-client review. See [roles](../03-agent-engineering/multi-agent-design.md), [static checks](../../tests/static-validation.md) and [rollback](../08-maintenance/change-management-guide.md).

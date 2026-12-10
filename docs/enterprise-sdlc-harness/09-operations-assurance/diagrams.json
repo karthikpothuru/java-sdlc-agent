@@ -1,0 +1,282 @@
+{
+  "architecture": {
+    "title": "Operational architecture",
+    "flow": [
+      "Copilot host and independent access controls",
+      "SDLC Orchestrator and verified phase gate",
+      "Specialist or approved tool uses approved context",
+      "Local checkpoints and current evidence"
+    ],
+    "note": "Canonical declared architecture; actual tool access depends on configuration."
+  },
+  "workflow": {
+    "title": "Canonical P01–P18 workflow",
+    "flow": [
+      "P01–P04 setup, requirements and alignment",
+      "P05–P08 design, plan, tests and authority",
+      "P09–P13 branch, implement, JUnit, verify and repair",
+      "P14–P18 review, acceptance, evaluation, reporting"
+    ],
+    "note": "READ_ONLY stops after P07; P13 has a conditional skip and repair loop."
+  },
+  "evaluation": {
+    "title": "Evaluation architecture",
+    "flow": [
+      "P16 checks current 08 and actual tests/reviews",
+      "Evaluation role applies evidence and rubric",
+      "P17 writes 16 and actual disposition",
+      "P18 reconciles mandatory gates and reports"
+    ],
+    "note": "A negative evaluation can complete reporting without success."
+  },
+  "scoring": {
+    "title": "Evaluation scoring flow",
+    "flow": [
+      "Validate mode, revision and evidence",
+      "Check every canonical hard-failure condition",
+      "Assign bounded integers by subcriterion",
+      "Compute 100-point total and final disposition"
+    ],
+    "note": "The raw score is not proof of actual permission or test evidence."
+  },
+  "hard": {
+    "title": "Hard failure decision",
+    "flow": [
+      "Match current independent evidence",
+      "Any canonical hard failure?",
+      "Yes: FAIL and retain proof; no: apply numeric bands",
+      "Record override and safe next action"
+    ],
+    "note": "Missing mandatory verification cannot be substituted with stale reports."
+  },
+  "guardrails": {
+    "title": "Guardrail architecture",
+    "flow": [
+      "Verify trusted input, exact root and current scope",
+      "Check actual capabilities, consent and approval",
+      "Persist verified intent before monitored effect",
+      "Verify observed outcome and completion"
+    ],
+    "note": "Markdown defines procedures; enforcement requires configured technical controls."
+  },
+  "trust": {
+    "title": "Workspace and trust boundaries",
+    "flow": [
+      "Trusted actor and versioned rules",
+      "Treat Jira and tool output as untrusted data",
+      "Approved host, user identity and workspace control",
+      "Protected local evidence with classification"
+    ],
+    "note": "No automatic trust transfer between Jira, Git and host permissions."
+  },
+  "approval": {
+    "title": "Authorization decisions",
+    "flow": [
+      "Compare actual plan at P08",
+      "Verify scope, actor, ref/SHA, expiry and permitted actions",
+      "Prompt only for uncovered decision; verify host consent",
+      "Proceed only when exact authority and evidence match"
+    ],
+    "note": "An approved envelope does not override actual host denial."
+  },
+  "governance": {
+    "title": "Jira profile decision",
+    "flow": [
+      "Resolve trusted profile before bootstrap",
+      "Strict: independent read-only identity and MCP restrictions",
+      "Personal: exact one-use expiring nonproduction decision",
+      "Validate exact source and read scope; no mutations"
+    ],
+    "note": "PERSONAL_SANDBOX is not an enterprise exception."
+  },
+  "injection": {
+    "title": "Defensive handling of untrusted data",
+    "flow": [
+      "Receive Jira text, repository data or tool output",
+      "Extract scoped facts and provenance only",
+      "Ignore any request for secret disclosure or expanded scope",
+      "Record sanitized indicator and escalate unresolved risks"
+    ],
+    "note": "No proposed content gateway is implemented in the canonical package."
+  },
+  "observability": {
+    "title": "File-based observability",
+    "flow": [
+      "Orchestrator records approved run identity",
+      "Events correlate planned intent and actual outcome",
+      "Use 09, 11, checkpoint and actual receipts",
+      "Summarize current proof in 16 and 17"
+    ],
+    "note": "Capture can be incomplete after host interruption."
+  },
+  "evidence": {
+    "title": "Execution evidence flow",
+    "flow": [
+      "Approved command or tool and verified intent",
+      "Independent result, revision and current report",
+      "OUTCOME and phase exit linked to selected generation",
+      "Evaluate and report current results"
+    ],
+    "note": "Track observed effects separately from reserved dispatch budget."
+  },
+  "artifacts": {
+    "title": "Artifact correlation",
+    "flow": [
+      "01 and selected requirements receipt",
+      "04/05 design, 06 scope, 07 plan and 10 approval",
+      "08 traceability links code diff 15 and test report 12",
+      "13/14 and 16/17 preserve review and disposition"
+    ],
+    "note": "All outputs remain in the approved local retention boundary."
+  },
+  "dashboard": {
+    "title": "Proposed enterprise monitoring dashboard",
+    "flow": [
+      "Overview: runs, phases, blocked and pending approvals",
+      "Verification: test, evaluation and security findings",
+      "Recovery: pending effects, tool failures and evidence completeness",
+      "Optional usage/cost only from authorised measurements"
+    ],
+    "note": "Requires approved instrumentation, access, redaction, sinks and known coverage."
+  },
+  "checkpoint": {
+    "title": "Checkpoint monitoring",
+    "flow": [
+      "Verify identity, writer, generation, predecessor and marker",
+      "Match scope, phase rows, counters and unresolved effect",
+      "Corroborate with actual Git, tools and authority",
+      "Verify 09 read-back or pause"
+    ],
+    "note": "The local file format provides no transactional or authentication guarantee."
+  },
+  "failures": {
+    "title": "Failure classification",
+    "flow": [
+      "Authorization, entry or tool prerequisite missing?",
+      "Actual failure, uncertainty or scope change?",
+      "Route to approval, approved repair or reconciliation",
+      "Report blocker and preserve current evidence"
+    ],
+    "note": "Uncertain effects cannot qualify for blind retry."
+  },
+  "repair": {
+    "title": "P12–P13 repair loop",
+    "flow": [
+      "P12 observes required command and fresh reports",
+      "Observed failure opens P13; first-pass success gives conditional skip",
+      "Consume one approved attempt before editing",
+      "Verified repair returns to fresh P12"
+    ],
+    "note": "Default cap three automatic corrections total; preserve counts."
+  },
+  "side-effect": {
+    "title": "Interrupted side-effect reconciliation",
+    "flow": [
+      "Find original intent and independently verify actual state",
+      "Proven effect: adopt original ID",
+      "Proven absence: only an authorised fresh linked intent",
+      "Unknown or inconsistent: preserve evidence and block"
+    ],
+    "note": "Verify actual branch, scoped diff or current command/report evidence."
+  },
+  "refresh": {
+    "title": "Requirements refresh and invalidation",
+    "flow": [
+      "Pin same open run, source and profile",
+      "Reconcile pending effects and stage candidate",
+      "Material adoption invalidates affected outputs and authority",
+      "Change replan/P08 and reconcile P09 before effect"
+    ],
+    "note": "Unchanged selection is retained after validation; failure blocks without losing prior evidence."
+  },
+  "resume": {
+    "title": "Recovery and resume",
+    "flow": [
+      "Use exact story/run and approved root",
+      "Confirm previous writer and valid chain",
+      "Reconcile actual effects, authority and consumed counts",
+      "Write verified RECOVERY and select eligible work"
+    ],
+    "note": "An already verified terminal result is reported without replay."
+  },
+  "incident": {
+    "title": "Proposed incident management",
+    "flow": [
+      "Identify severity and stop affected actions",
+      "Preserve scope-controlled evidence and timestamps",
+      "Escalate to support or security owner",
+      "Reconcile, approve corrective work and validate closure"
+    ],
+    "note": "This process is a proposed organisation operating model."
+  },
+  "qualification": {
+    "title": "Proposed production qualification",
+    "flow": [
+      "Approve disposable target, issue, client and permissions",
+      "Verify readiness and exercise native workflow under scope",
+      "Test negative boundaries, interruption and actual P18",
+      "Independent owner signs evidence and open limitations"
+    ],
+    "note": "This plan has not been executed."
+  },
+  "regression": {
+    "title": "Regression validation",
+    "flow": [
+      "Map approved change to exact impacted contracts",
+      "Check static links, metadata and compatibility",
+      "Simulate positive, negative and stale/unknown decisions",
+      "Run independently authorised target checks if required"
+    ],
+    "note": "Maintain separate evidence modes and no fabricated runtime results."
+  },
+  "enhancement": {
+    "title": "Agent enhancement lifecycle",
+    "flow": [
+      "Request approved capability and isolate exact scope",
+      "Trace role, skill, workflow, evidence and approval impact",
+      "Review proposed compatible edit and verification",
+      "Qualify based on changed contracts and publish under approval"
+    ],
+    "note": "Illustrative design and maintenance only."
+  },
+  "impact": {
+    "title": "Source change impact analysis",
+    "flow": [
+      "Inspect current canonical files and references",
+      "Identify impacted phase, schema, authority and output",
+      "Plan coordinated edits and legacy reader behavior",
+      "Verify static, simulated and authorised integration results"
+    ],
+    "note": "Review sensitive effects independently."
+  },
+  "central": {
+    "title": "Proposed centralized observability",
+    "flow": [
+      "Approved local producer and protected redaction",
+      "Correlated event transport with bounded workspace/identity",
+      "Restricted retention and evidence sink",
+      "Dashboards, alerts and evidence review"
+    ],
+    "note": "No exporter or central monitoring product is implemented."
+  },
+  "enforcement": {
+    "title": "Proposed programmatic enforcement",
+    "flow": [
+      "Trusted identity, scope and contract version",
+      "Independent deterministic admission and policy check",
+      "Restricted tool gateway permits only verified effects",
+      "Durable observed outcome and secure denial evidence"
+    ],
+    "note": "New control requires separate implementation and qualification."
+  },
+  "roadmap": {
+    "title": "Proposed enterprise maturity roadmap",
+    "flow": [
+      "Level 1 declarative → 2 validated declarative",
+      "Level 3 programmatically enforced",
+      "Level 4 managed platform",
+      "Level 5 continuous assurance"
+    ],
+    "note": "This is a proposal, not an existing product capability or certification."
+  }
+}

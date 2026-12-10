@@ -1,0 +1,13 @@
+Stage	First	Last	Title	Expected behavior and acceptance	Representative source
+M01	R00	R04	Foundation and repository instructions	Verify root guidance, scoped instructions and nonsecret configuration. Preserve exact metadata and avoid application files.	AGENTS.md
+M02	R05	R08	Architecture, roles and execution graph	Connect architecture, role/tool setup, entry workflows and controller. Review the separation of phase status and run state.	harness/workflows/controller.md
+M03	R09	R14	Context, checkpoints and recovery	Confirm minimal context, sole writer, stable generations, intent before effects, reconciliation and non-replay.	harness/memory/checkpoints.md
+M04	R15	R17	Guardrails, Jira and operation scope	Confirm trusted root and exact approval binding, authenticated reads and scope enforcement by external controls.	harness/policies/governance.md
+M05	R18	R20	Profiles, artifacts and reporting	Confirm pinned Jira governance, 01–17 artifact names and evidence-based terminal reporting.	harness/templates/README.md
+M06	RP01	RP06	Initialization to development planning	Trace P01 bootstrap, P02 verified revision, P03 actual repo match, P04 scope, P05 design and P06 approved-plan candidates.	harness/workflows/sdlc.md
+M07	RP07	RP12	Test planning, approval and implementation	Trace P07 cases to approved P08, P09 branch verification, P10 and P11 authorized edits and P12 current-revision test signals.	harness/workflows/sdlc.md
+M08	RP13	RP18	Repair, review, acceptance and final reporting	Verify P13 conditional repair or skip, P14–P16 blocking decisions, P17 hard failures and P18 terminal evidence.	harness/workflows/sdlc.md
+M09	RX01	RX05	Operator commands, revision and approval	Verify explicit start, resume and refresh, revision invalidation and exact authorization.	.github/prompts/execute-sdlc.prompt.md
+M10	RX06	RX12	Enterprise control and recovery scenarios	Trace profile binding, checkpoint validation, partial outcomes, scope change and bounded retry with offline case data.	harness/recovery/resume.md
+M11	RX13	RX17	Evaluation, observability and security constraints	Verify rubric total, mandatory override, current evidence provenance and bounded handling of sensitive data.	harness/evaluations/rubric.md
+M12	RX18	RX22	Static validation and installation handoff	Reconcile exact package manifest, complete component links, fixture coverage and separate target qualification.	tests/static-validation.md

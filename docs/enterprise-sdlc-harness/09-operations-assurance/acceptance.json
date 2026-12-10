@@ -1,0 +1,20 @@
+{
+  "stage": "D07",
+  "acceptance": "PASS (visual validation pending)",
+  "sha256": "1cd444a4d62c9546cc548b8ac957ca7598707e772d9ab620c420ecd85750a722",
+  "chapters": 73,
+  "figures": 28,
+  "tables": 30,
+  "source_excerpts": 19,
+  "troubleshooting_phases": 18,
+  "failure_scenarios": 32,
+  "corrective_prompts": 50,
+  "maintenance_scenarios": 45,
+  "enhancement_prompts": 45,
+  "enhancement_walkthroughs": 7,
+  "baseline_sha256": "8ae74f34ffcbd2f4ef6e3083edd27552d9ea83dfe338ff85c7b6900edf96a8d9",
+  "D08_excerpt_label_correction": {
+    "corrected_labels": 19,
+    "previous_sha256": "e9fce160b5b40800b516fee27c098afb7a3cff9aca702f288147d28a024f3b28"
+  }
+}

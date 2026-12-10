@@ -1,0 +1,140 @@
+{
+  "architecture": {
+    "title": "Reconstruction paths and evidence",
+    "nodes": [
+      {
+        "id": "p",
+        "label": "Approved package",
+        "x": 0,
+        "y": 0,
+        "kind": "data"
+      },
+      {
+        "id": "s",
+        "label": "D04 approved listings",
+        "x": 1,
+        "y": 0,
+        "kind": "data"
+      },
+      {
+        "id": "r",
+        "label": "Approved independent prompts",
+        "x": 2,
+        "y": 0,
+        "kind": "control"
+      },
+      {
+        "id": "w",
+        "label": "Isolated approved target",
+        "x": 1,
+        "y": 1,
+        "kind": "human"
+      },
+      {
+        "id": "v",
+        "label": "Structural and behavioral checks",
+        "x": 1,
+        "y": 2,
+        "kind": "tool"
+      }
+    ],
+    "edges": [
+      [
+        "p",
+        "w",
+        "Install A"
+      ],
+      [
+        "s",
+        "w",
+        "Restore B"
+      ],
+      [
+        "r",
+        "w",
+        "Author C"
+      ],
+      [
+        "w",
+        "v",
+        "Verify"
+      ]
+    ],
+    "note": "A and B can establish exact fidelity. C establishes behavioural equivalence only after applicable checks."
+  },
+  "sequence": {
+    "title": "Reconstruction stage dependencies",
+    "nodes": [
+      {
+        "id": "o",
+        "label": "R00\nAuthorised discovery",
+        "x": 0,
+        "y": 0,
+        "kind": "human"
+      },
+      {
+        "id": "f",
+        "label": "R01\u2013R20\nFoundation contracts",
+        "x": 1,
+        "y": 0,
+        "kind": "control"
+      },
+      {
+        "id": "p",
+        "label": "RP01\u2013RP18\nPhase responsibilities",
+        "x": 2,
+        "y": 0,
+        "kind": "control"
+      },
+      {
+        "id": "x",
+        "label": "RX01\u2013RX22\nCross-cutting controls",
+        "x": 2,
+        "y": 1,
+        "kind": "control"
+      },
+      {
+        "id": "v",
+        "label": "Static and simulated\nvalidation evidence",
+        "x": 1,
+        "y": 1,
+        "kind": "tool"
+      },
+      {
+        "id": "a",
+        "label": "Internal handover\nand pending live tests",
+        "x": 0,
+        "y": 1,
+        "kind": "data"
+      }
+    ],
+    "edges": [
+      [
+        "o",
+        "f",
+        "Pin scope"
+      ],
+      [
+        "f",
+        "p",
+        "Verify"
+      ],
+      [
+        "p",
+        "x",
+        "Verify"
+      ],
+      [
+        "x",
+        "v",
+        "Reconcile"
+      ],
+      [
+        "v",
+        "a",
+        "Gate"
+      ]
+    ],
+    "note": "RM00 coordinates small batches and independent verification. Any unresolved mandatory issue stops the affected step."
+  }
+}

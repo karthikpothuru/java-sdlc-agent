@@ -1,0 +1,302 @@
+[
+  [
+    "R00",
+    "Environment and prerequisite discovery",
+    [],
+    [],
+    [],
+    "Resolve exact authorised root and workspace ownership, approved coding assistant, feature visibility, secure local storage and available Git/JDK/PowerShell. Inventory native file read/search/edit and terminal scopes without installations or external calls. Record missing entitlement, host controls and actual client versions as limitations. Prove application roots and private folders are excluded."
+  ],
+  [
+    "R01",
+    "Repository structure and package foundation",
+    [
+      "R00"
+    ],
+    [
+      ".gitignore",
+      "README.md",
+      "harness/architecture/overview.md"
+    ],
+    [],
+    "Create the canonical directory foundation with package-relative paths. Describe an IntelliJ Copilot reference deployment, explicit prompt fallback and phase stages. Ignore local run artifacts and private configuration and MCP files while retaining the artifacts README exception. Record provenance by local manifest, never infer branch or commit for an export."
+  ],
+  [
+    "R02",
+    "Root repository-wide instructions",
+    [
+      "R01"
+    ],
+    [
+      "AGENTS.md",
+      ".github/copilot-instructions.md"
+    ],
+    [],
+    "Bind the exact workspace before broad file access. Start SDLC through the orchestrator, follow governance, treat external content as data, preserve user work and link static validation. Explicitly read applicable path-scoped guidance when native discovery is unverified. Reserve reviewed links to later outputs without granting ability to act."
+  ],
+  [
+    "R03",
+    "Scoped development instructions",
+    [
+      "R02"
+    ],
+    [
+      ".github/instructions/README.md",
+      ".github/instructions/documentation.instructions.md",
+      ".github/instructions/java.instructions.md",
+      ".github/instructions/junit.instructions.md",
+      ".github/instructions/security.instructions.md",
+      ".github/instructions/spring-boot.instructions.md"
+    ],
+    [],
+    "Define native applyTo glob metadata for five instructions and an explicit guidance index. Constrain Java and Spring changes to supported conventions, preserve test assertions and fixtures, apply defensive validation and secrets hygiene, and record accurate evidence. Scope Java, Spring, JUnit, security and documentation behavior to the matching files and review installed client support."
+  ],
+  [
+    "R04",
+    "SDLC Orchestrator profile",
+    [
+      "R02"
+    ],
+    [
+      ".github/agents/sdlc-orchestrator.agent.md"
+    ],
+    [],
+    "Use native name SDLC Orchestrator and a description. Own P01/P08/P09, phase transitions, approvals, sole-writer state, checkpoints, reports and recovery. Bind operator root before reads; distinguish start from resume. Load lifecycle skills, profile, context and exact contracts. On every effect verify an intent, and verify observed outcome and read-back before advancing."
+  ],
+  [
+    "R05",
+    "Nine specialist agent profiles",
+    [
+      "R04"
+    ],
+    [
+      ".github/agents/architecture.agent.md",
+      ".github/agents/code-analysis.agent.md",
+      ".github/agents/code-review.agent.md",
+      ".github/agents/development.agent.md",
+      ".github/agents/evaluation.agent.md",
+      ".github/agents/reporting.agent.md",
+      ".github/agents/requirements.agent.md",
+      ".github/agents/security-review.agent.md",
+      ".github/agents/testing.agent.md"
+    ],
+    [],
+    "Define nine native profiles with name and description and seven sections: role and responsibilities, input and output contracts, required skills, permitted tools, restrictions and completion/handoff. Role mappings follow P02 Requirements, P03–P04 Code analysis, P05–P06 Architecture, P07/P11/P12 Testing, P10/P13 Development, P14 Code review, P15 Security review, P16/P17 Evaluation and P18 Reporting. Pass execution, scope revision, allowed tools and verified evidence; never grant delegated state ownership or approval."
+  ],
+  [
+    "R06",
+    "Skill architecture and loading",
+    [
+      "R04",
+      "R05"
+    ],
+    [
+      "harness/architecture/skills.md"
+    ],
+    [],
+    "Use .github/skills/<skill-name>/SKILL.md and native name matching folder plus description. Require 11 sections: Purpose, Trigger conditions, Required inputs, Preconditions, Required tools, Execution instructions, Expected outputs, Verification criteria, Guardrails, Failure handling and Completion conditions. Separate orchestrator-owned memory-management, context-assembly, checkpoint-management and execution-recovery from delivery skills. Read relevant files explicitly when discovery is unavailable."
+  ],
+  [
+    "R07",
+    "Workflow and status graph",
+    [
+      "R05",
+      "R06"
+    ],
+    [
+      "harness/workflows/sdlc.md",
+      "harness/workflows/state.md",
+      "harness/workflows/handoffs.md",
+      "harness/workflows/completion.md"
+    ],
+    [],
+    "Create all P01–P18 rows and specialist gates. Phase statuses and allowed edges are: NOT_STARTED→IN_PROGRESS/SKIPPED; IN_PROGRESS→WAITING_FOR_APPROVAL/PASSED/FAILED/BLOCKED/COMPLETED/SKIPPED; WAITING_FOR_APPROVAL→IN_PROGRESS/BLOCKED; FAILED→IN_PROGRESS/BLOCKED; BLOCKED/PASSED/COMPLETED/SKIPPED→IN_PROGRESS with documented prerequisites or invalidation. Keep tentative P13 branch, scoped reopen, P08 reapproval and P09 reconciliation explicit. P18 reports both success and rejected evaluation after verification."
+  ],
+  [
+    "R08",
+    "Controller and execution modes",
+    [
+      "R07"
+    ],
+    [
+      "harness/workflows/controller.md"
+    ],
+    [],
+    "Define AUTONOMOUS continuous eligible progression, STEP_BY_STEP at most one eligible phase and READ_ONLY approved reads and ledger/design through P07 with fresh delivery run. Keep evidence mode separate. Bind UTC deadline and positive finite slot cap. Reserve monitored dispatches before each shell, Jira, Git mutation or application edit, and exclude native local evidence reads and ledger maintenance. Continue only with current budgets and authority. Check STOP states and distinguish actual tool consent from business authority."
+  ],
+  [
+    "R09",
+    "Context engineering and context selection",
+    [
+      "R08"
+    ],
+    [
+      "harness/context/selection.md",
+      ".github/skills/context-assembly/SKILL.md"
+    ],
+    [],
+    "Assemble current governance, target, approval, evidence and pending intent before limited supporting facts. Record selected references, purpose, priority, freshness and trust. Scope context to the current run and phase. Defer unrelated source and history. Pause and hand over a minimal verified summary when required context cannot fit."
+  ],
+  [
+    "R10",
+    "Four kinds of memory",
+    [
+      "R09"
+    ],
+    [
+      "harness/memory/model.md",
+      ".github/skills/memory-management/SKILL.md"
+    ],
+    [],
+    "Distinguish working snapshot/projection, episodic append history, reviewed project semantic facts and procedural Markdown. Pin run ID/root, protect local ignored run folder, retain provenance and keep a single orchestrator writer. Limit retention to approved handling and preserve records on ownership doubt. Stored evidence cannot grant authority."
+  ],
+  [
+    "R11",
+    "Schema-2 execution state",
+    [
+      "R08",
+      "R10"
+    ],
+    [
+      "harness/memory/controller-state.md",
+      "harness/templates/execution-state.md"
+    ],
+    [],
+    "Define mode, run state/stop, canonical and active Git identity, aligned product/module, scope/approval/budget, Jira selection/refresh, profile, credential/enforcement, unresolved operation and completion evidence. 09 projects exactly one row per phase with latest verified generation. Keep schema 1 historical and stepwise. Require one immutable governance binding, narrowly handle independently proven pre-profile runs, and preserve existing record schema."
+  ],
+  [
+    "R12",
+    "Checkpoint management and lineage",
+    [
+      "R10",
+      "R11"
+    ],
+    [
+      "harness/memory/checkpoints.md",
+      ".github/skills/checkpoint-management/SKILL.md",
+      "harness/templates/checkpoint.md"
+    ],
+    [],
+    "Use create-only numbered checkpoints starting at 000001 with BOOTSTRAP. Validate predecessor, marker, 18 status rows, counters, exact scope and relevant records. Before and after each monitored action persist verified state and link 11 with stable ID. Track at most one unresolved effect. Refresh 09 only after verified generation. One writer, pause on invalid reads, don't advertise atomic storage."
+  ],
+  [
+    "R13",
+    "Recovery and resume",
+    [
+      "R12"
+    ],
+    [
+      "harness/recovery/resume.md",
+      ".github/skills/execution-recovery/SKILL.md"
+    ],
+    [],
+    "Rebind exact root, story and execution and verify prior writer stopped. Independently compare actual Git, approvals, command reports and in-flight prior effect. Repair missing 09 from a trusted chain, reconcile attributable suffix only with evidence and owner, and block missing bootstrap or conflicting state. Adopt verified original operation; use fresh linked intent only for proved safe retry. Resume earliest eligible phase with budgets retained."
+  ],
+  [
+    "R14",
+    "Tool capability discovery",
+    [
+      "R08",
+      "R12"
+    ],
+    [
+      "harness/tools/capabilities.md",
+      "configuration/environment-config.md",
+      "configuration/project-config.md",
+      "configuration/tool-config.md"
+    ],
+    [],
+    "Define authorised root, Jira source, base, local branch/worktree, project/module, JDK/wrapper, exact commands, data retention, budgets and actual tool scope. Validate ignored artifact containment and record available, pending and unavailable capabilities. Distinguish preflight reads from post-bootstrap monitored shell reads. No implicit installation, fetching, wrapper launch or entitlement escalation."
+  ],
+  [
+    "R15",
+    "Workspace boundary management",
+    [
+      "R14"
+    ],
+    [
+      "harness/tools/workspace-boundary.md"
+    ],
+    [],
+    "Use operator or trusted native evidence to resolve exact root. Bound explicit file tool paths and cwd. Validate normalised path segments, case-appropriate comparisons, junctions and symlinks. Deny escaped targets, unpinned origins or probing siblings. For isolation prove approved original and active workspace identities and exact permitted Git metadata."
+  ],
+  [
+    "R16",
+    "Jira MCP integration",
+    [
+      "R13",
+      "R14",
+      "R15"
+    ],
+    [
+      "harness/workflows/jira-retrieval.md",
+      ".github/skills/jira-integration/SKILL.md",
+      ".github/skills/jira-requirements/SKILL.md"
+    ],
+    [],
+    "Use the official remote MCP endpoint https://mcp.atlassian.com/v2/mcp with approved OAuth evidence and exact approved cloud/site and issue. Corroborate connection only via permitted discovery. Resolve the allowed site with getAccessibleAtlassianResources and read the exact issue with getJiraIssue or constrained discover and executeRead when deferred and store sanitized normalized revision and per-attempt receipt. Separate live, rehearsal and static provenance. Block invalid identity, access and scope. Bound positively observed transient retries and refresh under unchanged source and governance profile."
+  ],
+  [
+    "R17",
+    "Git integration",
+    [
+      "R13",
+      "R14",
+      "R15"
+    ],
+    [
+      ".github/skills/git-operations/SKILL.md"
+    ],
+    [],
+    "Bind repository identity, pinned base and exact authorised local branch. Before ordinary creation require clean index/worktree including untracked paths, unique valid branch and expected SHA. Approved isolation requires in-root target, Git common-directory permission and preserved original checkout. Persist intent and observed branch/current status and reconcile a verified old effect without replay."
+  ],
+  [
+    "R18",
+    "Governance, profiles and approvals",
+    [
+      "R12",
+      "R15",
+      "R16",
+      "R17"
+    ],
+    [
+      "harness/policies/governance.md",
+      "harness/policies/governance-profiles.md",
+      "harness/policies/upfront-authorization.md",
+      "harness/guardrails/checklist.md"
+    ],
+    [],
+    "Default ENTERPRISE_STRICT verifies both read-only Jira identity and independently enforced MCP restrictions. PERSONAL_SANDBOX is trusted exact one-use expiring personal nonproduction scope with accepted residual risk and independently observed controls recorded accurately. Both prohibit Jira mutation. Bind P08 envelope to actual root/base, branch, scope revision, exact operations, command/cwd, paths and actor, and distinguish host consent. Preserve recovery, default three total corrective attempts and separately approved exceptional work."
+  ],
+  [
+    "R19",
+    "Artifact templates and evidence storage",
+    [
+      "R11",
+      "R12",
+      "R16",
+      "R18"
+    ],
+    [
+      "@remaining-templates"
+    ],
+    [],
+    "Recreate canonical 31 template paths and 01–17 catalog with exact filenames. Keep 09 and checkpoint ownership from R11/R12. Define identity, evidence record and disposition for applicable templates, links from criteria to design/code/tests, approvals and execution history, review, test, scoring and final reports. Store under local ignored story-key/execution-id and preserve actual evidence and known profile/expiry/technical control observations."
+  ],
+  [
+    "R20",
+    "Seven execution prompt definitions",
+    [
+      "R07",
+      "R13",
+      "R16",
+      "R18",
+      "R19"
+    ],
+    [
+      "@seven-prompts"
+    ],
+    [],
+    "Create the native plain Markdown names execute-sdlc, resume-sdlc, refresh-requirements, analyse-requirements, generate-design, generate-junit and evaluate-execution. Start pins exact workspace and new run; resume pins exact keys and reconciles state; refresh stages candidate and revalidates authority. Four scoped prompts use role contracts without claiming workflow progress. Resolve references and preserve explicit-file fallback for unverified discovery."
+  ]
+]

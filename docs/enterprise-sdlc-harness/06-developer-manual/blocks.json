@@ -1,0 +1,34 @@
+{
+  "versions": {
+    "label": "Read-only PowerShell examples.",
+    "text": "$PSVersionTable.PSVersion\ngit --version\njava -version"
+  },
+  "clone": {
+    "label": "Only after authorisation. Replace both placeholders and use an unused approved destination.",
+    "text": "$repo = '<approved repository URL>'\n$path = '<approved new checkout path>'\nif (Test-Path -LiteralPath $path) { throw 'Choose an approved unused destination.' }\ngit clone -- $repo $path\nif ($LASTEXITCODE -ne 0) { throw 'Clone failed; ask the approved repository owner.' }"
+  },
+  "git": {
+    "label": "Read-only Git checks from the intended root; replace the base ref placeholder.",
+    "text": "git rev-parse --show-toplevel\ngit rev-parse --verify '<approved fully qualified base ref>'\ngit status --porcelain=v1 --untracked-files=all"
+  },
+  "mcp": {
+    "label": "IntelliJ remote example, no credentials. Merge into the opened client file only if approved. For other schemas see D06A.",
+    "text": "{\n  \"servers\": {\n    \"atlassian-jira\": {\n      \"url\": \"https://mcp.atlassian.com/v2/mcp\"\n    }\n  }\n}"
+  },
+  "junit": {
+    "label": "Illustrative JUnit assertions for synthetic DEMO-101, adapted to your actual JUnit version and fixtures.",
+    "text": "@Test\nvoid preservesTabsAndInteriorSpaces() {\n    var formatter = new GreetingFormatter();\n    assertEquals(\"\\tAda  Lovelace\\t\", formatter.formatName(\"\\tAda  Lovelace\\t\"));\n    assertEquals(\"Ada\", formatter.formatName(\"  Ada  \"));\n    assertNull(formatter.formatName(null));\n}"
+  },
+  "tests": {
+    "label": "Illustrative commands for the approved catalog-api checkout. Verify wrapper, JDK, cwd, dependency policy and exact approval before use.",
+    "text": ".\\mvnw.cmd -o -pl catalog-api '-Dtest=GreetingFormatterTest' test\n.\\mvnw.cmd -o -pl catalog-api verify"
+  },
+  "artifact-tree": {
+    "label": "Synthetic local run layout. The table lists every numbered filename.",
+    "text": "artifacts/\n  DEMO-101/\n    DEMO-101-r1/\n      01-requirements-analysis.md … 17-final-execution-report.md\n      context-manifest.md\n      failure-history.md\n      checkpoints/\n        000001.md\n        000057.md\n      jira-retrieval/\n        <retrieval-id>-requirements.md\n        <retrieval-id>-<attempt>-receipt.md"
+  },
+  "checkpoint-example": {
+    "label": "Abbreviated simulated teaching record only, not a recoverable checkpoint.",
+    "text": "Story DEMO-101 · execution DEMO-101-r1\nSchema 2 · selected generation 000057 · predecessor 000056\nPhase P12 PASSED · selected R1 · scope S1 · input F1\nCorrection attempts used 1 · no unresolved operation\n09 references checkpoints/000057.md; next eligible phase P14 after P13 reconciliation"
+  }
+}

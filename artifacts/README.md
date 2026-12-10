@@ -1,0 +1,3 @@
+# Execution artifacts
+
+Create a protected local folder at `artifacts/<validated-story-key>/<UTC-timestamp>-<unique-suffix>/` for each attempt, and report its path to the operator. The last path segment is the execution ID. Reuse the exact folder for a verified resume. See the [memory model](../harness/memory/model.md) and [checkpoint layout](../harness/memory/checkpoints.md). Inspect local ignore rules before writing, and use an authorized storage location within the pinned root if the project has stricter retention or data residency requirements. Follow the [artifact catalog](../harness/templates/README.md) and [evidence policy](../harness/observability/evidence.md).

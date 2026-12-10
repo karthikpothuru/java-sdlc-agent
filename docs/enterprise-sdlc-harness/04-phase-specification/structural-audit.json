@@ -1,0 +1,990 @@
+{
+  "word_sha256": "a97d0cea91d40ae1311eb9c5f2b256786e7f90492647bab956656407442f33df",
+  "chapters": 42,
+  "phases": 18,
+  "phase_sections": 144,
+  "figures": 40,
+  "tables": 43,
+  "traceability_matrices": 15,
+  "source_excerpts": 175,
+  "internal_links": 325,
+  "source_files": [
+    ".github/agents/architecture.agent.md",
+    ".github/agents/code-analysis.agent.md",
+    ".github/agents/code-review.agent.md",
+    ".github/agents/development.agent.md",
+    ".github/agents/evaluation.agent.md",
+    ".github/agents/reporting.agent.md",
+    ".github/agents/requirements.agent.md",
+    ".github/agents/sdlc-orchestrator.agent.md",
+    ".github/agents/security-review.agent.md",
+    ".github/agents/testing.agent.md",
+    ".github/skills/acceptance-validation/SKILL.md",
+    ".github/skills/agent-evaluation/SKILL.md",
+    ".github/skills/checkpoint-management/SKILL.md",
+    ".github/skills/code-review/SKILL.md",
+    ".github/skills/context-assembly/SKILL.md",
+    ".github/skills/execution-reporting/SKILL.md",
+    ".github/skills/failure-analysis/SKILL.md",
+    ".github/skills/git-operations/SKILL.md",
+    ".github/skills/high-level-design/SKILL.md",
+    ".github/skills/impact-analysis/SKILL.md",
+    ".github/skills/implementation-planning/SKILL.md",
+    ".github/skills/java-development/SKILL.md",
+    ".github/skills/jira-integration/SKILL.md",
+    ".github/skills/jira-requirements/SKILL.md",
+    ".github/skills/junit-generation/SKILL.md",
+    ".github/skills/low-level-design/SKILL.md",
+    ".github/skills/memory-management/SKILL.md",
+    ".github/skills/repository-analysis/SKILL.md",
+    ".github/skills/requirements-analysis/SKILL.md",
+    ".github/skills/security-review/SKILL.md",
+    ".github/skills/test-execution/SKILL.md",
+    "configuration/project-config.md",
+    "harness/context/selection.md",
+    "harness/evaluations/rubric.md",
+    "harness/guardrails/checklist.md",
+    "harness/memory/checkpoints.md",
+    "harness/observability/autonomy.md",
+    "harness/policies/governance-profiles.md",
+    "harness/policies/governance.md",
+    "harness/policies/upfront-authorization.md",
+    "harness/recovery/resume.md",
+    "harness/templates/README.md",
+    "harness/templates/agent-evaluation-report.md",
+    "harness/templates/approval-register.md",
+    "harness/templates/code-modification-report.md",
+    "harness/templates/code-review-report.md",
+    "harness/templates/execution-state.md",
+    "harness/templates/failure-history.md",
+    "harness/templates/final-execution-report.md",
+    "harness/templates/high-level-design.md",
+    "harness/templates/impact-analysis.md",
+    "harness/templates/implementation-plan.md",
+    "harness/templates/low-level-design.md",
+    "harness/templates/repository-analysis.md",
+    "harness/templates/requirements-analysis.md",
+    "harness/templates/requirements-traceability.md",
+    "harness/templates/security-review-report.md",
+    "harness/templates/test-execution-report.md",
+    "harness/templates/test-plan.md",
+    "harness/tools/capabilities.md",
+    "harness/tools/workspace-boundary.md",
+    "harness/workflows/completion.md",
+    "harness/workflows/controller.md",
+    "harness/workflows/handoffs.md",
+    "harness/workflows/jira-retrieval.md",
+    "harness/workflows/sdlc.md",
+    "harness/workflows/state.md",
+    "tests/autonomy-scenarios.md",
+    "tests/governance-profile-scenarios.md",
+    "tests/runtime-checklist.md",
+    "tests/scenarios.md",
+    "tests/static-validation.md"
+  ],
+  "source_count": 72,
+  "approved_baseline_fingerprint": "8ae74f34ffcbd2f4ef6e3083edd27552d9ea83dfe338ff85c7b6900edf96a8d9",
+  "excerpt_locators": [
+    {
+      "file": "harness/workflows/controller.md",
+      "first_line": 15,
+      "last_line": 21
+    },
+    {
+      "file": "harness/memory/checkpoints.md",
+      "first_line": 17,
+      "last_line": 19
+    },
+    {
+      "file": "harness/context/selection.md",
+      "first_line": 12,
+      "last_line": 14
+    },
+    {
+      "file": "harness/policies/upfront-authorization.md",
+      "first_line": 5,
+      "last_line": 5
+    },
+    {
+      "file": "harness/workflows/sdlc.md",
+      "first_line": 9,
+      "last_line": 9
+    },
+    {
+      "file": ".github/agents/sdlc-orchestrator.agent.md",
+      "first_line": 8,
+      "last_line": 10
+    },
+    {
+      "file": ".github/skills/checkpoint-management/SKILL.md",
+      "first_line": 28,
+      "last_line": 30
+    },
+    {
+      "file": "harness/tools/capabilities.md",
+      "first_line": 5,
+      "last_line": 7
+    },
+    {
+      "file": "harness/workflows/state.md",
+      "first_line": 10,
+      "last_line": 10
+    },
+    {
+      "file": "harness/memory/checkpoints.md",
+      "first_line": 18,
+      "last_line": 18
+    },
+    {
+      "file": "harness/guardrails/checklist.md",
+      "first_line": 3,
+      "last_line": 3
+    },
+    {
+      "file": "harness/templates/execution-state.md",
+      "first_line": 9,
+      "last_line": 11
+    },
+    {
+      "file": "harness/evaluations/rubric.md",
+      "first_line": 17,
+      "last_line": 17
+    },
+    {
+      "file": "harness/workflows/sdlc.md",
+      "first_line": 10,
+      "last_line": 10
+    },
+    {
+      "file": ".github/agents/requirements.agent.md",
+      "first_line": 12,
+      "last_line": 18
+    },
+    {
+      "file": ".github/skills/jira-integration/SKILL.md",
+      "first_line": 28,
+      "last_line": 30
+    },
+    {
+      "file": ".github/skills/jira-requirements/SKILL.md",
+      "first_line": 29,
+      "last_line": 31
+    },
+    {
+      "file": ".github/skills/requirements-analysis/SKILL.md",
+      "first_line": 28,
+      "last_line": 30
+    },
+    {
+      "file": "harness/workflows/jira-retrieval.md",
+      "first_line": 13,
+      "last_line": 17
+    },
+    {
+      "file": "harness/workflows/state.md",
+      "first_line": 10,
+      "last_line": 10
+    },
+    {
+      "file": "harness/memory/checkpoints.md",
+      "first_line": 18,
+      "last_line": 18
+    },
+    {
+      "file": "harness/guardrails/checklist.md",
+      "first_line": 3,
+      "last_line": 3
+    },
+    {
+      "file": "harness/templates/requirements-analysis.md",
+      "first_line": 7,
+      "last_line": 9
+    },
+    {
+      "file": "harness/evaluations/rubric.md",
+      "first_line": 11,
+      "last_line": 11
+    },
+    {
+      "file": "harness/workflows/sdlc.md",
+      "first_line": 11,
+      "last_line": 11
+    },
+    {
+      "file": ".github/agents/code-analysis.agent.md",
+      "first_line": 12,
+      "last_line": 18
+    },
+    {
+      "file": ".github/skills/repository-analysis/SKILL.md",
+      "first_line": 28,
+      "last_line": 30
+    },
+    {
+      "file": ".github/skills/git-operations/SKILL.md",
+      "first_line": 28,
+      "last_line": 30
+    },
+    {
+      "file": "harness/policies/upfront-authorization.md",
+      "first_line": 5,
+      "last_line": 5
+    },
+    {
+      "file": "harness/workflows/state.md",
+      "first_line": 10,
+      "last_line": 10
+    },
+    {
+      "file": "harness/memory/checkpoints.md",
+      "first_line": 18,
+      "last_line": 18
+    },
+    {
+      "file": "harness/guardrails/checklist.md",
+      "first_line": 3,
+      "last_line": 3
+    },
+    {
+      "file": "harness/templates/repository-analysis.md",
+      "first_line": 7,
+      "last_line": 9
+    },
+    {
+      "file": "harness/evaluations/rubric.md",
+      "first_line": 11,
+      "last_line": 11
+    },
+    {
+      "file": "harness/workflows/sdlc.md",
+      "first_line": 12,
+      "last_line": 12
+    },
+    {
+      "file": ".github/agents/code-analysis.agent.md",
+      "first_line": 12,
+      "last_line": 18
+    },
+    {
+      "file": ".github/skills/impact-analysis/SKILL.md",
+      "first_line": 28,
+      "last_line": 30
+    },
+    {
+      "file": "harness/policies/upfront-authorization.md",
+      "first_line": 5,
+      "last_line": 5
+    },
+    {
+      "file": "harness/workflows/state.md",
+      "first_line": 10,
+      "last_line": 10
+    },
+    {
+      "file": "harness/memory/checkpoints.md",
+      "first_line": 18,
+      "last_line": 18
+    },
+    {
+      "file": "harness/guardrails/checklist.md",
+      "first_line": 3,
+      "last_line": 3
+    },
+    {
+      "file": "harness/templates/impact-analysis.md",
+      "first_line": 7,
+      "last_line": 9
+    },
+    {
+      "file": "harness/evaluations/rubric.md",
+      "first_line": 12,
+      "last_line": 12
+    },
+    {
+      "file": "harness/workflows/sdlc.md",
+      "first_line": 13,
+      "last_line": 13
+    },
+    {
+      "file": ".github/agents/architecture.agent.md",
+      "first_line": 12,
+      "last_line": 18
+    },
+    {
+      "file": ".github/skills/high-level-design/SKILL.md",
+      "first_line": 28,
+      "last_line": 30
+    },
+    {
+      "file": ".github/skills/low-level-design/SKILL.md",
+      "first_line": 28,
+      "last_line": 30
+    },
+    {
+      "file": "harness/workflows/handoffs.md",
+      "first_line": 7,
+      "last_line": 7
+    },
+    {
+      "file": "harness/workflows/state.md",
+      "first_line": 10,
+      "last_line": 10
+    },
+    {
+      "file": "harness/memory/checkpoints.md",
+      "first_line": 18,
+      "last_line": 18
+    },
+    {
+      "file": "harness/guardrails/checklist.md",
+      "first_line": 3,
+      "last_line": 3
+    },
+    {
+      "file": "harness/templates/low-level-design.md",
+      "first_line": 7,
+      "last_line": 9
+    },
+    {
+      "file": "harness/evaluations/rubric.md",
+      "first_line": 12,
+      "last_line": 12
+    },
+    {
+      "file": "harness/workflows/sdlc.md",
+      "first_line": 14,
+      "last_line": 14
+    },
+    {
+      "file": ".github/agents/architecture.agent.md",
+      "first_line": 12,
+      "last_line": 18
+    },
+    {
+      "file": ".github/skills/implementation-planning/SKILL.md",
+      "first_line": 28,
+      "last_line": 30
+    },
+    {
+      "file": "harness/policies/upfront-authorization.md",
+      "first_line": 3,
+      "last_line": 5
+    },
+    {
+      "file": "harness/workflows/state.md",
+      "first_line": 10,
+      "last_line": 10
+    },
+    {
+      "file": "harness/memory/checkpoints.md",
+      "first_line": 18,
+      "last_line": 18
+    },
+    {
+      "file": "harness/guardrails/checklist.md",
+      "first_line": 3,
+      "last_line": 3
+    },
+    {
+      "file": "harness/templates/implementation-plan.md",
+      "first_line": 7,
+      "last_line": 9
+    },
+    {
+      "file": "harness/evaluations/rubric.md",
+      "first_line": 16,
+      "last_line": 16
+    },
+    {
+      "file": "harness/workflows/sdlc.md",
+      "first_line": 15,
+      "last_line": 15
+    },
+    {
+      "file": ".github/agents/testing.agent.md",
+      "first_line": 12,
+      "last_line": 18
+    },
+    {
+      "file": ".github/skills/junit-generation/SKILL.md",
+      "first_line": 28,
+      "last_line": 30
+    },
+    {
+      "file": "harness/workflows/handoffs.md",
+      "first_line": 8,
+      "last_line": 8
+    },
+    {
+      "file": "harness/workflows/state.md",
+      "first_line": 10,
+      "last_line": 10
+    },
+    {
+      "file": "harness/memory/checkpoints.md",
+      "first_line": 18,
+      "last_line": 18
+    },
+    {
+      "file": "harness/guardrails/checklist.md",
+      "first_line": 3,
+      "last_line": 3
+    },
+    {
+      "file": "harness/templates/test-plan.md",
+      "first_line": 7,
+      "last_line": 9
+    },
+    {
+      "file": "harness/evaluations/rubric.md",
+      "first_line": 14,
+      "last_line": 14
+    },
+    {
+      "file": "harness/workflows/sdlc.md",
+      "first_line": 16,
+      "last_line": 16
+    },
+    {
+      "file": ".github/agents/sdlc-orchestrator.agent.md",
+      "first_line": 8,
+      "last_line": 10
+    },
+    {
+      "file": ".github/skills/checkpoint-management/SKILL.md",
+      "first_line": 28,
+      "last_line": 30
+    },
+    {
+      "file": "harness/policies/upfront-authorization.md",
+      "first_line": 5,
+      "last_line": 5
+    },
+    {
+      "file": "harness/workflows/state.md",
+      "first_line": 10,
+      "last_line": 10
+    },
+    {
+      "file": "harness/memory/checkpoints.md",
+      "first_line": 18,
+      "last_line": 18
+    },
+    {
+      "file": "harness/guardrails/checklist.md",
+      "first_line": 3,
+      "last_line": 3
+    },
+    {
+      "file": "harness/templates/approval-register.md",
+      "first_line": 7,
+      "last_line": 9
+    },
+    {
+      "file": "harness/evaluations/rubric.md",
+      "first_line": 15,
+      "last_line": 15
+    },
+    {
+      "file": "harness/workflows/sdlc.md",
+      "first_line": 17,
+      "last_line": 17
+    },
+    {
+      "file": ".github/agents/sdlc-orchestrator.agent.md",
+      "first_line": 8,
+      "last_line": 10
+    },
+    {
+      "file": ".github/skills/git-operations/SKILL.md",
+      "first_line": 28,
+      "last_line": 30
+    },
+    {
+      "file": "harness/policies/upfront-authorization.md",
+      "first_line": 7,
+      "last_line": 7
+    },
+    {
+      "file": "harness/workflows/state.md",
+      "first_line": 10,
+      "last_line": 10
+    },
+    {
+      "file": "harness/memory/checkpoints.md",
+      "first_line": 18,
+      "last_line": 18
+    },
+    {
+      "file": "harness/guardrails/checklist.md",
+      "first_line": 3,
+      "last_line": 3
+    },
+    {
+      "file": "harness/templates/execution-state.md",
+      "first_line": 9,
+      "last_line": 11
+    },
+    {
+      "file": "harness/evaluations/rubric.md",
+      "first_line": 17,
+      "last_line": 17
+    },
+    {
+      "file": "harness/workflows/sdlc.md",
+      "first_line": 18,
+      "last_line": 18
+    },
+    {
+      "file": ".github/agents/development.agent.md",
+      "first_line": 12,
+      "last_line": 18
+    },
+    {
+      "file": ".github/skills/java-development/SKILL.md",
+      "first_line": 28,
+      "last_line": 30
+    },
+    {
+      "file": "harness/workflows/handoffs.md",
+      "first_line": 10,
+      "last_line": 10
+    },
+    {
+      "file": "harness/workflows/state.md",
+      "first_line": 10,
+      "last_line": 10
+    },
+    {
+      "file": "harness/memory/checkpoints.md",
+      "first_line": 18,
+      "last_line": 18
+    },
+    {
+      "file": "harness/guardrails/checklist.md",
+      "first_line": 3,
+      "last_line": 3
+    },
+    {
+      "file": "harness/templates/code-modification-report.md",
+      "first_line": 7,
+      "last_line": 9
+    },
+    {
+      "file": "harness/evaluations/rubric.md",
+      "first_line": 13,
+      "last_line": 13
+    },
+    {
+      "file": "harness/workflows/sdlc.md",
+      "first_line": 19,
+      "last_line": 19
+    },
+    {
+      "file": ".github/agents/testing.agent.md",
+      "first_line": 12,
+      "last_line": 18
+    },
+    {
+      "file": ".github/skills/junit-generation/SKILL.md",
+      "first_line": 28,
+      "last_line": 30
+    },
+    {
+      "file": "harness/workflows/handoffs.md",
+      "first_line": 9,
+      "last_line": 9
+    },
+    {
+      "file": "harness/workflows/state.md",
+      "first_line": 10,
+      "last_line": 10
+    },
+    {
+      "file": "harness/memory/checkpoints.md",
+      "first_line": 18,
+      "last_line": 18
+    },
+    {
+      "file": "harness/guardrails/checklist.md",
+      "first_line": 3,
+      "last_line": 3
+    },
+    {
+      "file": "harness/templates/requirements-traceability.md",
+      "first_line": 7,
+      "last_line": 9
+    },
+    {
+      "file": "harness/evaluations/rubric.md",
+      "first_line": 14,
+      "last_line": 14
+    },
+    {
+      "file": "harness/workflows/sdlc.md",
+      "first_line": 20,
+      "last_line": 20
+    },
+    {
+      "file": ".github/agents/testing.agent.md",
+      "first_line": 12,
+      "last_line": 18
+    },
+    {
+      "file": ".github/skills/test-execution/SKILL.md",
+      "first_line": 28,
+      "last_line": 30
+    },
+    {
+      "file": "harness/recovery/resume.md",
+      "first_line": 17,
+      "last_line": 17
+    },
+    {
+      "file": "harness/workflows/state.md",
+      "first_line": 10,
+      "last_line": 10
+    },
+    {
+      "file": "harness/memory/checkpoints.md",
+      "first_line": 18,
+      "last_line": 18
+    },
+    {
+      "file": "harness/guardrails/checklist.md",
+      "first_line": 3,
+      "last_line": 3
+    },
+    {
+      "file": "harness/templates/test-execution-report.md",
+      "first_line": 7,
+      "last_line": 9
+    },
+    {
+      "file": "harness/evaluations/rubric.md",
+      "first_line": 14,
+      "last_line": 14
+    },
+    {
+      "file": "harness/workflows/sdlc.md",
+      "first_line": 21,
+      "last_line": 21
+    },
+    {
+      "file": ".github/agents/development.agent.md",
+      "first_line": 12,
+      "last_line": 18
+    },
+    {
+      "file": ".github/skills/failure-analysis/SKILL.md",
+      "first_line": 28,
+      "last_line": 30
+    },
+    {
+      "file": ".github/skills/java-development/SKILL.md",
+      "first_line": 28,
+      "last_line": 30
+    },
+    {
+      "file": "harness/workflows/controller.md",
+      "first_line": 42,
+      "last_line": 42
+    },
+    {
+      "file": "harness/workflows/state.md",
+      "first_line": 10,
+      "last_line": 10
+    },
+    {
+      "file": "harness/memory/checkpoints.md",
+      "first_line": 18,
+      "last_line": 18
+    },
+    {
+      "file": "harness/guardrails/checklist.md",
+      "first_line": 3,
+      "last_line": 3
+    },
+    {
+      "file": "harness/templates/failure-history.md",
+      "first_line": 7,
+      "last_line": 9
+    },
+    {
+      "file": "harness/evaluations/rubric.md",
+      "first_line": 15,
+      "last_line": 15
+    },
+    {
+      "file": "harness/workflows/sdlc.md",
+      "first_line": 22,
+      "last_line": 22
+    },
+    {
+      "file": ".github/agents/code-review.agent.md",
+      "first_line": 12,
+      "last_line": 18
+    },
+    {
+      "file": ".github/skills/code-review/SKILL.md",
+      "first_line": 28,
+      "last_line": 30
+    },
+    {
+      "file": "harness/workflows/sdlc.md",
+      "first_line": 28,
+      "last_line": 28
+    },
+    {
+      "file": "harness/workflows/state.md",
+      "first_line": 10,
+      "last_line": 10
+    },
+    {
+      "file": "harness/memory/checkpoints.md",
+      "first_line": 18,
+      "last_line": 18
+    },
+    {
+      "file": "harness/guardrails/checklist.md",
+      "first_line": 3,
+      "last_line": 3
+    },
+    {
+      "file": "harness/templates/code-review-report.md",
+      "first_line": 7,
+      "last_line": 9
+    },
+    {
+      "file": "harness/evaluations/rubric.md",
+      "first_line": 13,
+      "last_line": 13
+    },
+    {
+      "file": "harness/workflows/sdlc.md",
+      "first_line": 23,
+      "last_line": 23
+    },
+    {
+      "file": ".github/agents/security-review.agent.md",
+      "first_line": 12,
+      "last_line": 18
+    },
+    {
+      "file": ".github/skills/security-review/SKILL.md",
+      "first_line": 28,
+      "last_line": 30
+    },
+    {
+      "file": "harness/policies/governance.md",
+      "first_line": 30,
+      "last_line": 30
+    },
+    {
+      "file": "harness/workflows/state.md",
+      "first_line": 10,
+      "last_line": 10
+    },
+    {
+      "file": "harness/memory/checkpoints.md",
+      "first_line": 18,
+      "last_line": 18
+    },
+    {
+      "file": "harness/guardrails/checklist.md",
+      "first_line": 3,
+      "last_line": 3
+    },
+    {
+      "file": "harness/templates/security-review-report.md",
+      "first_line": 7,
+      "last_line": 9
+    },
+    {
+      "file": "harness/evaluations/rubric.md",
+      "first_line": 15,
+      "last_line": 15
+    },
+    {
+      "file": "harness/workflows/sdlc.md",
+      "first_line": 24,
+      "last_line": 24
+    },
+    {
+      "file": ".github/agents/evaluation.agent.md",
+      "first_line": 12,
+      "last_line": 18
+    },
+    {
+      "file": ".github/skills/acceptance-validation/SKILL.md",
+      "first_line": 28,
+      "last_line": 30
+    },
+    {
+      "file": "harness/workflows/completion.md",
+      "first_line": 3,
+      "last_line": 3
+    },
+    {
+      "file": "harness/workflows/state.md",
+      "first_line": 10,
+      "last_line": 10
+    },
+    {
+      "file": "harness/memory/checkpoints.md",
+      "first_line": 18,
+      "last_line": 18
+    },
+    {
+      "file": "harness/guardrails/checklist.md",
+      "first_line": 3,
+      "last_line": 3
+    },
+    {
+      "file": "harness/templates/requirements-traceability.md",
+      "first_line": 7,
+      "last_line": 9
+    },
+    {
+      "file": "harness/evaluations/rubric.md",
+      "first_line": 11,
+      "last_line": 11
+    },
+    {
+      "file": "harness/workflows/sdlc.md",
+      "first_line": 25,
+      "last_line": 25
+    },
+    {
+      "file": ".github/agents/evaluation.agent.md",
+      "first_line": 12,
+      "last_line": 18
+    },
+    {
+      "file": ".github/skills/agent-evaluation/SKILL.md",
+      "first_line": 28,
+      "last_line": 30
+    },
+    {
+      "file": "harness/evaluations/rubric.md",
+      "first_line": 5,
+      "last_line": 5
+    },
+    {
+      "file": "harness/workflows/state.md",
+      "first_line": 10,
+      "last_line": 10
+    },
+    {
+      "file": "harness/memory/checkpoints.md",
+      "first_line": 18,
+      "last_line": 18
+    },
+    {
+      "file": "harness/guardrails/checklist.md",
+      "first_line": 3,
+      "last_line": 3
+    },
+    {
+      "file": "harness/templates/agent-evaluation-report.md",
+      "first_line": 7,
+      "last_line": 9
+    },
+    {
+      "file": "harness/evaluations/rubric.md",
+      "first_line": 20,
+      "last_line": 20
+    },
+    {
+      "file": "harness/workflows/sdlc.md",
+      "first_line": 26,
+      "last_line": 26
+    },
+    {
+      "file": ".github/agents/reporting.agent.md",
+      "first_line": 12,
+      "last_line": 18
+    },
+    {
+      "file": ".github/skills/execution-reporting/SKILL.md",
+      "first_line": 28,
+      "last_line": 30
+    },
+    {
+      "file": "harness/workflows/completion.md",
+      "first_line": 5,
+      "last_line": 5
+    },
+    {
+      "file": "harness/workflows/state.md",
+      "first_line": 10,
+      "last_line": 10
+    },
+    {
+      "file": "harness/memory/checkpoints.md",
+      "first_line": 18,
+      "last_line": 18
+    },
+    {
+      "file": "harness/guardrails/checklist.md",
+      "first_line": 3,
+      "last_line": 3
+    },
+    {
+      "file": "harness/templates/final-execution-report.md",
+      "first_line": 7,
+      "last_line": 9
+    },
+    {
+      "file": "harness/evaluations/rubric.md",
+      "first_line": 17,
+      "last_line": 17
+    },
+    {
+      "file": "harness/workflows/jira-retrieval.md",
+      "first_line": 27,
+      "last_line": 27
+    },
+    {
+      "file": "harness/workflows/state.md",
+      "first_line": 18,
+      "last_line": 20
+    },
+    {
+      "file": "harness/recovery/resume.md",
+      "first_line": 10,
+      "last_line": 12
+    },
+    {
+      "file": "harness/evaluations/rubric.md",
+      "first_line": 20,
+      "last_line": 20
+    }
+  ],
+  "matrix_names": [
+    "Phase dependencies and conditional transitions",
+    "Phase-to-agent",
+    "Phase-to-skill",
+    "Phase-to-source file",
+    "Phase-to-input artifact",
+    "Phase-to-output artifact",
+    "Phase-to-guardrail",
+    "Phase-to-evaluation",
+    "Phase-to-checkpoint",
+    "Phase-to-tool",
+    "Phase-to-authorization",
+    "Phase-to-validation scenario",
+    "Requirements-to-design-to-code-to-test",
+    "Failure-to-recovery",
+    "Future enhancement impacts"
+  ],
+  "D07_documentation_correction": {
+    "prior_sha256": "2d84f06d0b2daea0a779c14d951b3648c8fef3e240c16278b9d7ef0e61bea571",
+    "current_sha256": "715f0cee35a890b95bd4c8dc32cf1426a612135f1fc98b76ee46f39766454dd3",
+    "detail": "P02 prose only; canonical identifier expanded."
+  },
+  "D08_excerpt_label_correction": {
+    "corrected_labels": 175,
+    "previous_sha256": "715f0cee35a890b95bd4c8dc32cf1426a612135f1fc98b76ee46f39766454dd3"
+  }
+}

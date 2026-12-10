@@ -1,0 +1,5 @@
+# Tool integration guide
+
+Inventory runtime tools before changing prompts. Define provider, least-privilege identity, exact inputs, failure/timeout, redaction, evidence path and side effects. Add the behavioral contract in [tool configuration](../../configuration/tool-config.md), capability verification in [discovery](../../harness/tools/capabilities.md) and relevant role/skill gates. Configure actual connector or runner in the IDE/project under approved owner controls.
+
+For another MCP server use the approved setup pattern in [MCP setup](../06-user-guide/jira-mcp-configuration.md); name it distinctly and verify synthetic read and enforced denial for prohibited writes. For approved CLI tools, record and verify intent before execution and actual outcomes afterward. Integrating a scanner requires the scanner, approved invocation, report parser or review procedure and failure rules. Markdown alone cannot provision or sandbox it. See [tool architecture](../03-agent-engineering/tool-management.md).

@@ -1,0 +1,77 @@
+{
+  "tutorial": {
+    "title": "Illustrative DEMO-101 tutorial",
+    "flow": [
+      "Read AC1–AC3 and check the approved Java module",
+      "Plan exact formatter and JUnit behavior",
+      "Obtain scoped approval, verify branch, implement and test",
+      "Reconcile F1 tests and report verified local outcome"
+    ],
+    "note": "Synthetic Spring Boot example. No native execution here."
+  },
+  "approval": {
+    "title": "Jira read authority and delivery approval",
+    "flow": [
+      "Verified provider connection and exact approved Jira site/key",
+      "Independent read-only controls under ENTERPRISE_STRICT",
+      "Separate development/test scope verified at P08",
+      "Host consent checked before actual tool effects"
+    ],
+    "note": "A Jira story does not grant branch, source edit, test or publication authority."
+  },
+  "lifecycle": {
+    "title": "Developer tutorial through P01–P18",
+    "columns": [
+      [
+        "Understand and plan",
+        "P01–P02 confirm setup and story",
+        "P03–P05 inspect repo, impact and design",
+        "P06–P08 plan tests and match approval"
+      ],
+      [
+        "Deliver and verify",
+        "P09–P11 branch, Java and tests",
+        "P12 run exact approved checks",
+        "P13 repair only on observed failure"
+      ],
+      [
+        "Review and report",
+        "P14–P15 review code and security",
+        "P16–P17 accept and evaluate",
+        "P18 verify completion and evidence"
+      ]
+    ],
+    "note": "READ_ONLY stops after P07; unauthorized effects and uncertain state block delivery."
+  },
+  "resume": {
+    "title": "Recover before continuing",
+    "flow": [
+      "Use the exact story, run and approved root",
+      "Verify old writer stopped and read validated chain",
+      "Compare pending effect to actual Git, diff, process or reports",
+      "Adopt verified outcome once or pause on uncertainty"
+    ],
+    "note": "Never replay uncertain effects merely because the chat stopped."
+  },
+  "troubleshoot": {
+    "title": "Troubleshooting decision tree",
+    "columns": [
+      [
+        "Wrong project or source?",
+        "Compare pinned root, SHA, site and key",
+        "Block and rebind exact authorised target"
+      ],
+      [
+        "Approval or scope missing?",
+        "Compare 06, 07 and trusted 10 decision",
+        "Ask only for uncovered scope"
+      ],
+      [
+        "Prior effect uncertain?",
+        "Compare 09/11, checkpoint and actual state",
+        "Use resume; no retry until reconciled"
+      ]
+    ],
+    "note": "After a verified failure, inspect fresh evidence and the shared repair cap before approved P13."
+  }
+}

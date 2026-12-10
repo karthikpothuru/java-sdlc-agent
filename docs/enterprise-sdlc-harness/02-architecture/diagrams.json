@@ -1,0 +1,1288 @@
+{
+  "context": {
+    "title": "System context",
+    "nodes": [
+      {
+        "id": "o",
+        "label": "Trusted operator",
+        "x": 0,
+        "y": 0,
+        "kind": "human"
+      },
+      {
+        "id": "c",
+        "label": "Copilot Agent session\nSDLC Orchestrator",
+        "x": 1,
+        "y": 0,
+        "kind": "control"
+      },
+      {
+        "id": "j",
+        "label": "Approved Jira Cloud\nthrough official MCP",
+        "x": 2,
+        "y": 0,
+        "kind": "external"
+      },
+      {
+        "id": "g",
+        "label": "Git and Java checkout",
+        "x": 0,
+        "y": 1,
+        "kind": "tool"
+      },
+      {
+        "id": "p",
+        "label": "Installed Markdown\nprocedures",
+        "x": 1,
+        "y": 1,
+        "kind": "data"
+      },
+      {
+        "id": "a",
+        "label": "Ignored run ledger\nand reports",
+        "x": 2,
+        "y": 1,
+        "kind": "data"
+      }
+    ],
+    "edges": [
+      [
+        "o",
+        "c",
+        "Scope, consent"
+      ],
+      [
+        "c",
+        "j",
+        "Scoped reads"
+      ],
+      [
+        "c",
+        "g",
+        "Approved work"
+      ],
+      [
+        "p",
+        "c",
+        "Policy"
+      ],
+      [
+        "c",
+        "a",
+        "Evidence"
+      ]
+    ],
+    "note": "Host permissions surround tool dispatch. The operator supplies authority and receives the verified disposition."
+  },
+  "high-level": {
+    "title": "High-level architecture",
+    "nodes": [
+      {
+        "id": "d",
+        "label": "Trusted decision\nand selected story",
+        "x": 0,
+        "y": 0,
+        "kind": "human"
+      },
+      {
+        "id": "c",
+        "label": "Controller and\nphase eligibility",
+        "x": 1,
+        "y": 0,
+        "kind": "control"
+      },
+      {
+        "id": "a",
+        "label": "Specialist role\nand active skills",
+        "x": 2,
+        "y": 0,
+        "kind": "control"
+      },
+      {
+        "id": "e",
+        "label": "Checkpoint and\ncontext selection",
+        "x": 0,
+        "y": 1,
+        "kind": "data"
+      },
+      {
+        "id": "t",
+        "label": "Host tools and\nobserved outcomes",
+        "x": 1,
+        "y": 1,
+        "kind": "tool"
+      },
+      {
+        "id": "f",
+        "label": "Evaluation and\nverified P18 report",
+        "x": 2,
+        "y": 1,
+        "kind": "data"
+      }
+    ],
+    "edges": [
+      [
+        "d",
+        "c",
+        "Activate"
+      ],
+      [
+        "c",
+        "a",
+        "Handoff"
+      ],
+      [
+        "e",
+        "c",
+        "Reconcile"
+      ],
+      [
+        "a",
+        "t",
+        "Dispatch"
+      ],
+      [
+        "t",
+        "e",
+        "Record"
+      ],
+      [
+        "t",
+        "f",
+        "Prove"
+      ]
+    ],
+    "note": "The orchestrator owns shared state and verifies role results before accepting evidence."
+  },
+  "low-level": {
+    "title": "Low-level operation and write-back",
+    "lanes": [
+      "Controller",
+      "Run ledger",
+      "Host tool"
+    ],
+    "steps": [
+      [
+        0,
+        1,
+        "Read verified chain, scope and budget"
+      ],
+      [
+        1,
+        0,
+        "Select state and approved condition"
+      ],
+      [
+        0,
+        1,
+        "Persist phase entry, keyed intent and slot"
+      ],
+      [
+        1,
+        0,
+        "Verify intent head and projection"
+      ],
+      [
+        0,
+        2,
+        "Recheck authority and dispatch"
+      ],
+      [
+        2,
+        0,
+        "Observe result and postcondition"
+      ],
+      [
+        0,
+        1,
+        "Persist outcome and verify phase exit"
+      ]
+    ],
+    "note": "Uncertain results suspend new side effects. Ledger writes follow their own create and read-back contract."
+  },
+  "deployment": {
+    "title": "Enterprise deployment",
+    "nodes": [
+      {
+        "id": "i",
+        "label": "Windows workstation\nIntelliJ and GitHub Copilot",
+        "x": 0,
+        "y": 0,
+        "kind": "control"
+      },
+      {
+        "id": "s",
+        "label": "Copilot service\napproved model and entitlement",
+        "x": 1,
+        "y": 0,
+        "kind": "external"
+      },
+      {
+        "id": "j",
+        "label": "Atlassian MCP\nOAuth and authorised Jira site",
+        "x": 2,
+        "y": 0,
+        "kind": "external"
+      },
+      {
+        "id": "g",
+        "label": "Authorised Git checkout\ninstalled package and Java project",
+        "x": 0,
+        "y": 1,
+        "kind": "tool"
+      },
+      {
+        "id": "b",
+        "label": "PowerShell and JDK\napproved project wrapper",
+        "x": 1,
+        "y": 1,
+        "kind": "tool"
+      },
+      {
+        "id": "a",
+        "label": "Local protected run folder\ncheckpoints and evidence",
+        "x": 2,
+        "y": 1,
+        "kind": "data"
+      }
+    ],
+    "edges": [
+      [
+        "i",
+        "s",
+        "Model access"
+      ],
+      [
+        "i",
+        "j",
+        "Approved MCP"
+      ],
+      [
+        "i",
+        "g",
+        "Pinned root"
+      ],
+      [
+        "g",
+        "b",
+        "Build inputs"
+      ],
+      [
+        "b",
+        "a",
+        "Observed reports"
+      ]
+    ],
+    "note": "Verify versions, feature discovery, tool scope, network policy and tenant permissions on the actual installation."
+  },
+  "agents": {
+    "title": "Orchestrator and specialist roles",
+    "nodes": [
+      {
+        "id": "h",
+        "label": "SDLC Orchestrator\nP01, P08, P09, ledger owner",
+        "x": 1,
+        "y": 0,
+        "kind": "control"
+      },
+      {
+        "id": "a",
+        "label": "Requirements\nCode analysis\nArchitecture",
+        "x": 0,
+        "y": 1,
+        "kind": "tool"
+      },
+      {
+        "id": "b",
+        "label": "Development\nTesting\nCode review",
+        "x": 1,
+        "y": 1,
+        "kind": "tool"
+      },
+      {
+        "id": "c",
+        "label": "Security review\nEvaluation\nReporting",
+        "x": 2,
+        "y": 1,
+        "kind": "tool"
+      }
+    ],
+    "edges": [
+      [
+        "h",
+        "a",
+        "P02–P06"
+      ],
+      [
+        "h",
+        "b",
+        "P07, P10–P14"
+      ],
+      [
+        "h",
+        "c",
+        "P15–P18"
+      ]
+    ],
+    "note": "Roles receive bounded inputs and return evidence. Native dispatch requires enforceable read-only scope. Sequential execution can use every specialist contract."
+  },
+  "skills": {
+    "title": "Agent-to-skill dependencies",
+    "nodes": [
+      {
+        "id": "g",
+        "label": "Orchestrator\nall phases and recovery",
+        "x": 0,
+        "y": 0,
+        "kind": "control"
+      },
+      {
+        "id": "a",
+        "label": "Requirements, analysis,\nand architecture roles",
+        "x": 1,
+        "y": 0,
+        "kind": "control"
+      },
+      {
+        "id": "b",
+        "label": "Development, testing,\nreview and reporting roles",
+        "x": 2,
+        "y": 0,
+        "kind": "control"
+      },
+      {
+        "id": "l",
+        "label": "4 lifecycle skills\nmemory, context, checkpoint,\nexecution recovery",
+        "x": 0,
+        "y": 1,
+        "kind": "data"
+      },
+      {
+        "id": "r",
+        "label": "9 skills\nJira and requirements, repository,\nimpact, Git, design and planning",
+        "x": 1,
+        "y": 1,
+        "kind": "data"
+      },
+      {
+        "id": "s",
+        "label": "9 skills\nJava, tests, repair, reviews,\nacceptance, scoring and reporting",
+        "x": 2,
+        "y": 1,
+        "kind": "data"
+      }
+    ],
+    "edges": [
+      [
+        "g",
+        "l",
+        "Lifecycle"
+      ],
+      [
+        "a",
+        "r",
+        "Analyze"
+      ],
+      [
+        "b",
+        "s",
+        "Deliver"
+      ]
+    ],
+    "note": "The role and skill tables give every exact name and canonical path. P09 uses Git operations under orchestrator control."
+  },
+  "workflow": {
+    "title": "P01–P18 workflow",
+    "nodes": [
+      {
+        "id": "a",
+        "label": "P01 initialize\nP02 requirements\nP03 repository",
+        "x": 0,
+        "y": 0,
+        "kind": "control"
+      },
+      {
+        "id": "b",
+        "label": "P04 impact\nP05 architecture\nP06 delivery plan",
+        "x": 1,
+        "y": 0,
+        "kind": "control"
+      },
+      {
+        "id": "c",
+        "label": "P07 test planning\nP08 approval\nP09 branch",
+        "x": 2,
+        "y": 0,
+        "kind": "human"
+      },
+      {
+        "id": "d",
+        "label": "P10 implement\nP11 JUnit\nP12 test",
+        "x": 2,
+        "y": 1,
+        "kind": "tool"
+      },
+      {
+        "id": "e",
+        "label": "P13 repair or skip\nP14 code review\nP15 security review",
+        "x": 1,
+        "y": 1,
+        "kind": "tool"
+      },
+      {
+        "id": "f",
+        "label": "P16 acceptance\nP17 evaluation\nP18 final reporting",
+        "x": 0,
+        "y": 1,
+        "kind": "data"
+      }
+    ],
+    "edges": [
+      [
+        "a",
+        "b",
+        "Bound scope"
+      ],
+      [
+        "b",
+        "c",
+        "Approved plan"
+      ],
+      [
+        "c",
+        "d",
+        "Approved branch"
+      ],
+      [
+        "d",
+        "e",
+        "Test outcome"
+      ],
+      [
+        "e",
+        "d",
+        "Retry P12"
+      ],
+      [
+        "e",
+        "f",
+        "Verified reviews"
+      ]
+    ],
+    "note": "P13 loops to P12 after repair. First-pass test success allows P13 to be skipped. Reopened work invalidates dependent evidence."
+  },
+  "states": {
+    "title": "Phase state transitions",
+    "nodes": [
+      {
+        "id": "n",
+        "label": "NOT_STARTED",
+        "x": 0,
+        "y": 0,
+        "kind": "data"
+      },
+      {
+        "id": "i",
+        "label": "IN_PROGRESS",
+        "x": 1,
+        "y": 0,
+        "kind": "control"
+      },
+      {
+        "id": "w",
+        "label": "WAITING_FOR_APPROVAL",
+        "x": 2,
+        "y": 0,
+        "kind": "human"
+      },
+      {
+        "id": "b",
+        "label": "BLOCKED or FAILED",
+        "x": 0,
+        "y": 1,
+        "kind": "external"
+      },
+      {
+        "id": "p",
+        "label": "PASSED or COMPLETED",
+        "x": 1,
+        "y": 1,
+        "kind": "data"
+      },
+      {
+        "id": "s",
+        "label": "SKIPPED",
+        "x": 2,
+        "y": 1,
+        "kind": "data"
+      }
+    ],
+    "edges": [
+      [
+        "n",
+        "i",
+        "Eligible"
+      ],
+      [
+        "i",
+        "w",
+        "Gate"
+      ],
+      [
+        "w",
+        "i",
+        "Approved"
+      ],
+      [
+        "n",
+        "s",
+        "Conditional",
+        "bottom"
+      ],
+      [
+        "i",
+        "b",
+        "Block or fail"
+      ],
+      [
+        "b",
+        "i",
+        "Resolved"
+      ],
+      [
+        "i",
+        "p",
+        "Verify"
+      ],
+      [
+        "p",
+        "i",
+        "Invalidated"
+      ],
+      [
+        "i",
+        "s",
+        "Conditional"
+      ],
+      [
+        "s",
+        "i",
+        "Condition changed"
+      ],
+      [
+        "w",
+        "b",
+        "Gate denied",
+        "right"
+      ],
+      [
+        "b",
+        "b",
+        "FAILED → BLOCKED"
+      ]
+    ],
+    "note": "FAILED and BLOCKED are grouped for readability. The exact 16-edge status table in the source trace remains authoritative."
+  },
+  "context-selection": {
+    "title": "Context selection",
+    "nodes": [
+      {
+        "id": "c",
+        "label": "Validated checkpoint\nand governing controls",
+        "x": 0,
+        "y": 0,
+        "kind": "control"
+      },
+      {
+        "id": "e",
+        "label": "Current approval, scope,\nrequirements and tool evidence",
+        "x": 1,
+        "y": 0,
+        "kind": "data"
+      },
+      {
+        "id": "s",
+        "label": "Reviewed semantic and\nbounded source context",
+        "x": 2,
+        "y": 0,
+        "kind": "data"
+      },
+      {
+        "id": "m",
+        "label": "Phase context manifest\nprovenance, priority and freshness",
+        "x": 1,
+        "y": 1,
+        "kind": "control"
+      },
+      {
+        "id": "p",
+        "label": "Required context fits\nenter eligible phase",
+        "x": 0,
+        "y": 2,
+        "kind": "tool"
+      },
+      {
+        "id": "b",
+        "label": "Mandatory context missing\npause and preserve references",
+        "x": 2,
+        "y": 2,
+        "kind": "external"
+      }
+    ],
+    "edges": [
+      [
+        "c",
+        "m",
+        "First"
+      ],
+      [
+        "e",
+        "m",
+        "Required"
+      ],
+      [
+        "s",
+        "m",
+        "Supporting"
+      ],
+      [
+        "m",
+        "p",
+        "Fits"
+      ],
+      [
+        "m",
+        "b",
+        "Cannot fit"
+      ]
+    ],
+    "note": "Defer unrelated files and old runs. Rebuild context on phase entry, resume and invalidation."
+  },
+  "memory": {
+    "title": "File-based memory architecture",
+    "nodes": [
+      {
+        "id": "p",
+        "label": "Procedural\nreviewed workflows and skills",
+        "x": 0,
+        "y": 0,
+        "kind": "data"
+      },
+      {
+        "id": "s",
+        "label": "Semantic\nreviewed project knowledge",
+        "x": 2,
+        "y": 0,
+        "kind": "data"
+      },
+      {
+        "id": "o",
+        "label": "Single orchestrator writer",
+        "x": 1,
+        "y": 1,
+        "kind": "control"
+      },
+      {
+        "id": "w",
+        "label": "Working\ncheckpoint, 09 and context",
+        "x": 0,
+        "y": 2,
+        "kind": "data"
+      },
+      {
+        "id": "e",
+        "label": "Episodic\n11 and supporting registers",
+        "x": 2,
+        "y": 2,
+        "kind": "data"
+      }
+    ],
+    "edges": [
+      [
+        "p",
+        "o",
+        "Rules"
+      ],
+      [
+        "s",
+        "o",
+        "Facts"
+      ],
+      [
+        "o",
+        "w",
+        "Refresh"
+      ],
+      [
+        "o",
+        "e",
+        "Append"
+      ]
+    ],
+    "note": "Use isolated run storage and validate old records against independent evidence before relying on them."
+  },
+  "checkpoints": {
+    "title": "Checkpoint lifecycle",
+    "lanes": [
+      "Orchestrator",
+      "Checkpoint chain",
+      "Projection and log"
+    ],
+    "steps": [
+      [
+        0,
+        1,
+        "Create BOOTSTRAP, then validate lineage"
+      ],
+      [
+        0,
+        1,
+        "Persist and verify PHASE_ENTRY"
+      ],
+      [
+        0,
+        2,
+        "Append operation ID and expected effect"
+      ],
+      [
+        0,
+        1,
+        "Commit and reread INTENT before dispatch"
+      ],
+      [
+        0,
+        2,
+        "Record observed result under operation ID"
+      ],
+      [
+        0,
+        1,
+        "Commit OUTCOME, then verified PHASE_EXIT"
+      ],
+      [
+        0,
+        2,
+        "Refresh 09 and reread generation"
+      ]
+    ],
+    "note": "A write or read-back failure suspends new effects. PAUSE and RECOVERY capture verified disposition and reconciliation."
+  },
+  "start-sequence": {
+    "title": "Start execution",
+    "lanes": [
+      "Operator",
+      "Orchestrator",
+      "Workspace and ledger"
+    ],
+    "steps": [
+      [
+        0,
+        1,
+        "Start with story, root, base, mode and authority"
+      ],
+      [
+        1,
+        2,
+        "Perform approved read-only root and capability preflight"
+      ],
+      [
+        2,
+        1,
+        "Return repository and storage observations"
+      ],
+      [
+        1,
+        1,
+        "Resolve trusted Jira profile and finite budgets"
+      ],
+      [
+        1,
+        2,
+        "Allocate exact unused run and verify BOOTSTRAP"
+      ],
+      [
+        1,
+        2,
+        "Enter P01 and commit verified exit"
+      ],
+      [
+        1,
+        0,
+        "Continue eligible work or record stop"
+      ]
+    ],
+    "note": "Bootstrap precedes other side effects. New runs use schema 2 and the pinned governance binding."
+  },
+  "resume-sequence": {
+    "title": "Resume execution",
+    "lanes": [
+      "Operator",
+      "Fresh orchestrator",
+      "Ledger",
+      "Git and tool evidence"
+    ],
+    "steps": [
+      [
+        0,
+        1,
+        "Resume exact story and execution ID"
+      ],
+      [
+        1,
+        2,
+        "Confirm single writer and validate lineage"
+      ],
+      [
+        1,
+        3,
+        "Verify actual branch, HEAD, diff and postconditions"
+      ],
+      [
+        3,
+        1,
+        "Return observations for prior effects"
+      ],
+      [
+        1,
+        1,
+        "Revalidate approvals and consumed budgets"
+      ],
+      [
+        1,
+        2,
+        "Persist RECOVERY and refresh 09 if verified"
+      ],
+      [
+        1,
+        0,
+        "Resume earliest eligible phase or report blocker"
+      ]
+    ],
+    "note": "Adopt verified effects under their prior IDs. A safe retry receives a new linked intent."
+  },
+  "refresh-sequence": {
+    "title": "Requirements refresh",
+    "lanes": [
+      "Operator",
+      "Orchestrator",
+      "Approved Jira source",
+      "Run ledger"
+    ],
+    "steps": [
+      [
+        0,
+        1,
+        "Request explicit refresh on open execution"
+      ],
+      [
+        1,
+        3,
+        "Validate binding, reconcile effects and pause downstream"
+      ],
+      [
+        1,
+        2,
+        "Retrieve under current approved scope"
+      ],
+      [
+        2,
+        1,
+        "Return verified source observations"
+      ],
+      [
+        1,
+        3,
+        "Stage candidate and compare with active revision"
+      ],
+      [
+        1,
+        0,
+        "Request adoption only for material change"
+      ],
+      [
+        1,
+        3,
+        "Record result and invalidate dependencies on adoption"
+      ]
+    ],
+    "note": "Unchanged material retains the active revision after revalidation. Failed refresh blocks and preserves the prior selection."
+  },
+  "jira-sequence": {
+    "title": "Jira MCP authentication and retrieval",
+    "lanes": [
+      "Operator and host",
+      "Orchestrator",
+      "Official MCP",
+      "Jira Cloud"
+    ],
+    "steps": [
+      [
+        0,
+        2,
+        "Establish OAuth and verify allowed read access"
+      ],
+      [
+        1,
+        0,
+        "Verify current connection, profile and exact scope"
+      ],
+      [
+        1,
+        2,
+        "Resolve exact approved resource with keyed intent"
+      ],
+      [
+        2,
+        1,
+        "Return scoped cloud identity"
+      ],
+      [
+        1,
+        2,
+        "Dispatch exact issue read after authorization check"
+      ],
+      [
+        2,
+        3,
+        "Read within approved OAuth identity"
+      ],
+      [
+        3,
+        2,
+        "Return issue data or actual failure"
+      ],
+      [
+        2,
+        1,
+        "Verify source and record sanitized receipt"
+      ]
+    ],
+    "note": "Record observed access and enforcement separately. Qualification relies on independent permission evidence."
+  },
+  "approval-sequence": {
+    "title": "Human approval and tool consent",
+    "lanes": [
+      "Operator",
+      "Orchestrator",
+      "Ledger",
+      "Host tool"
+    ],
+    "steps": [
+      [
+        0,
+        1,
+        "Provide trusted envelope and run scope"
+      ],
+      [
+        1,
+        1,
+        "Compare approved scope with P08 plan"
+      ],
+      [
+        1,
+        0,
+        "Ask for missing or expired approval"
+      ],
+      [
+        0,
+        1,
+        "Provide scoped decision when needed"
+      ],
+      [
+        1,
+        2,
+        "Record verified match and approval in 10"
+      ],
+      [
+        1,
+        3,
+        "Recheck approval and request actual host consent"
+      ],
+      [
+        3,
+        1,
+        "Return consent or denial and observable result"
+      ]
+    ],
+    "note": "A denied or stale decision blocks the effect. The intent and current preconditions must also verify."
+  },
+  "repair": {
+    "title": "P12–P13 test and repair loop",
+    "nodes": [
+      {
+        "id": "t",
+        "label": "P12 run authorised tests\nand required build",
+        "x": 0,
+        "y": 0,
+        "kind": "tool"
+      },
+      {
+        "id": "e",
+        "label": "Current report and exit\nverify required checks",
+        "x": 1,
+        "y": 0,
+        "kind": "control"
+      },
+      {
+        "id": "g",
+        "label": "P14 code review\nwhen P13 is accounted for",
+        "x": 2,
+        "y": 0,
+        "kind": "data"
+      },
+      {
+        "id": "r",
+        "label": "P13 classify, reserve attempt,\nrepair within approval",
+        "x": 1,
+        "y": 1,
+        "kind": "tool"
+      },
+      {
+        "id": "b",
+        "label": "Pause on unsafe scope,\nmissing authority or exhausted budget",
+        "x": 2,
+        "y": 1,
+        "kind": "external"
+      }
+    ],
+    "edges": [
+      [
+        "t",
+        "e",
+        "Observe"
+      ],
+      [
+        "e",
+        "g",
+        "Pass"
+      ],
+      [
+        "e",
+        "r",
+        "Observed fail"
+      ],
+      [
+        "r",
+        "t",
+        "Fresh P12"
+      ],
+      [
+        "r",
+        "b",
+        "Stop"
+      ]
+    ],
+    "note": "First-pass success permits P13 SKIPPED. Attempt counts stay consumed across resume and subsequent failures."
+  },
+  "completion": {
+    "title": "Evaluation and completion",
+    "nodes": [
+      {
+        "id": "a",
+        "label": "P16 verify mandatory\nacceptance on current revision",
+        "x": 0,
+        "y": 0,
+        "kind": "data"
+      },
+      {
+        "id": "b",
+        "label": "P17 check hard failures\nand score 100-point rubric",
+        "x": 1,
+        "y": 0,
+        "kind": "control"
+      },
+      {
+        "id": "c",
+        "label": "P18 reconcile outputs\nand draft 17 report",
+        "x": 2,
+        "y": 0,
+        "kind": "control"
+      },
+      {
+        "id": "d",
+        "label": "Read back P18 and 09\nrecord verified disposition",
+        "x": 2,
+        "y": 1,
+        "kind": "data"
+      },
+      {
+        "id": "e",
+        "label": "Interim or failed report\nwith unresolved predicates",
+        "x": 0,
+        "y": 1,
+        "kind": "external"
+      }
+    ],
+    "edges": [
+      [
+        "a",
+        "b",
+        "Criteria pass"
+      ],
+      [
+        "b",
+        "c",
+        "Disposition"
+      ],
+      [
+        "c",
+        "d",
+        "Verify exit"
+      ],
+      [
+        "a",
+        "e",
+        "Blocked"
+      ],
+      [
+        "d",
+        "e",
+        "Failed outcome or read-back"
+      ]
+    ],
+    "note": "P18 may report a non-successful outcome. Success requires rubric PASS and verified current evidence."
+  },
+  "trust": {
+    "title": "Security trust boundaries",
+    "nodes": [
+      {
+        "id": "o",
+        "label": "Trusted operator\nand reviewed procedure",
+        "x": 0,
+        "y": 0,
+        "kind": "human"
+      },
+      {
+        "id": "s",
+        "label": "Copilot session\nverify authority and tool conditions",
+        "x": 1,
+        "y": 0,
+        "kind": "control"
+      },
+      {
+        "id": "j",
+        "label": "Jira fields, source comments\nand tool output as data",
+        "x": 2,
+        "y": 0,
+        "kind": "external"
+      },
+      {
+        "id": "p",
+        "label": "Host controls\nworkspace, tool scope and IAM",
+        "x": 1,
+        "y": 1,
+        "kind": "tool"
+      },
+      {
+        "id": "l",
+        "label": "Protected evidence\nredact before persistence",
+        "x": 2,
+        "y": 1,
+        "kind": "data"
+      }
+    ],
+    "edges": [
+      [
+        "o",
+        "s",
+        "Authority"
+      ],
+      [
+        "j",
+        "s",
+        "Validate data"
+      ],
+      [
+        "s",
+        "p",
+        "Dispatch gate"
+      ],
+      [
+        "s",
+        "l",
+        "Observed facts"
+      ]
+    ],
+    "note": "Documents record intent and observed facts. Technical boundaries depend on host, OS, Jira and repository configuration."
+  },
+  "artifact-flow": {
+    "title": "Artifact and evidence data flow",
+    "nodes": [
+      {
+        "id": "j",
+        "label": "Selected Jira revision\nand retrieval receipts",
+        "x": 0,
+        "y": 0,
+        "kind": "external"
+      },
+      {
+        "id": "r",
+        "label": "01–08 analysis,\ndesign and traceability",
+        "x": 1,
+        "y": 0,
+        "kind": "data"
+      },
+      {
+        "id": "g",
+        "label": "10 approval and 11 events\ncheckpoint chain and 09 view",
+        "x": 2,
+        "y": 0,
+        "kind": "control"
+      },
+      {
+        "id": "t",
+        "label": "Git, diffs, fresh tests\nand review evidence",
+        "x": 0,
+        "y": 1,
+        "kind": "tool"
+      },
+      {
+        "id": "a",
+        "label": "12–16 verification,\nreviews and evaluation",
+        "x": 1,
+        "y": 1,
+        "kind": "data"
+      },
+      {
+        "id": "f",
+        "label": "17 final report\nlinked to verified P18",
+        "x": 2,
+        "y": 1,
+        "kind": "data"
+      }
+    ],
+    "edges": [
+      [
+        "j",
+        "r",
+        "Normalize"
+      ],
+      [
+        "r",
+        "g",
+        "Bind scope"
+      ],
+      [
+        "t",
+        "a",
+        "Observe"
+      ],
+      [
+        "g",
+        "a",
+        "Link IDs"
+      ],
+      [
+        "a",
+        "f",
+        "Reconcile"
+      ],
+      [
+        "g",
+        "f",
+        "Read back"
+      ]
+    ],
+    "note": "Use unique revision references for historical evidence. Store artifacts within the approved ignored local run folder."
+  }
+}

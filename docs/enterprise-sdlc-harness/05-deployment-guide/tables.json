@@ -1,0 +1,641 @@
+{
+  "prerequisites": {
+    "title": "Workstation prerequisite verification",
+    "widths": [
+      0.12,
+      0.16,
+      0.21,
+      0.17,
+      0.13,
+      0.12,
+      0.09
+    ],
+    "rows": [
+      [
+        "Item",
+        "Role/requirement",
+        "Check/version",
+        "Expected",
+        "Failure",
+        "Remediation",
+        "Owner"
+      ],
+      [
+        "Windows 11",
+        "Reference workstation; required for the documented path",
+        "Settings → System → About or winver",
+        "Approved edition/build recorded",
+        "Unsupported image or policy denial",
+        "Use managed workstation image",
+        "Desktop engineering"
+      ],
+      [
+        "IntelliJ IDEA",
+        "Reference Copilot host",
+        "Help → About; record edition/build",
+        "Approved build can open exact Git root",
+        "Project opens wrong folder or feature absent",
+        "Open pinned root; obtain approved build or qualify fallback",
+        "Desktop/IDE engineering"
+      ],
+      [
+        "GitHub Copilot plugin",
+        "Provides Copilot Chat and available tools",
+        "IDE plugin inventory; record approved plugin version",
+        "Enabled, Chat and required features discoverable",
+        "Missing/incompatible/disabled",
+        "Managed catalog or admin-approved plugin deployment",
+        "Copilot platform admin"
+      ],
+      [
+        "Managed Copilot entitlement",
+        "Access to approved account features",
+        "Verify organisation seat and signed-in identity in approved admin/IDE views",
+        "Correct organisation entitlement",
+        "Missing seat or wrong identity",
+        "Assign entitlement through org admin",
+        "Copilot admin"
+      ],
+      [
+        "Approved AI model",
+        "Required model availability for chosen host",
+        "Inspect model picker and admin list in actual Agent session",
+        "Approved model visible",
+        "Missing or policy denied",
+        "Confirm entitlement and model policy; choose only approved model",
+        "AI governance/admin"
+      ],
+      [
+        "Git",
+        "Repository identity and diffs",
+        "git --version; verify root and approved ref/SHA",
+        "Executable and correct checkout",
+        "Git unavailable, wrong root or ref",
+        "Approved Git install/repair; rebind correct root",
+        "SCM owner"
+      ],
+      [
+        "PowerShell",
+        "Documented workstation shell",
+        "$PSVersionTable.PSVersion in approved terminal",
+        "Approved shell with allowed profile/commands",
+        "Wrong shell, capability denied",
+        "Select managed PowerShell; obtain separate command approval",
+        "Desktop engineering"
+      ],
+      [
+        "Application JDK",
+        "Required for actual Java build",
+        "java -version and IDE project/build JVM selection",
+        "Matches application wrapper/CI requirement",
+        "Wrong Java release or IDE JVM",
+        "Select approved installed JDK per application",
+        "Build team"
+      ],
+      [
+        "Maven or Gradle",
+        "Application-specific build runner",
+        "Read pom.xml/settings or build.gradle and wrapper properties; version probe needs approval",
+        "Build chain matches project",
+        "Missing distribution or unsupported parser",
+        "Use verified wrapper/distribution and approved dependency policy",
+        "Build team"
+      ],
+      [
+        "Build wrapper",
+        "Preferred if supplied/required by application",
+        "Inspect wrapper files, manifest and declared distribution; no execution needed for presence",
+        "Expected wrapper paths and version declaration",
+        "Missing, modified or unexpected wrapper",
+        "Review trusted project revision or approved build method",
+        "Build team"
+      ],
+      [
+        "Jira Cloud",
+        "Required for live retrieval; approved rehearsal export alternative",
+        "Confirm tenant/site, project/key and user's authorised identity",
+        "Exact approved issue site and scope",
+        "Wrong tenant, concealed issue or no access",
+        "Jira admin validates allowed identity and permission",
+        "Jira admin"
+      ],
+      [
+        "MCP connectivity",
+        "Required for live approach",
+        "Inspect endpoint, client build and approved tool availability; actual reachability separate",
+        "Official endpoint permitted and verified tool schema discoverable",
+        "Policy blocked, URL wrong or client transport unsupported",
+        "Review policy and approved compatible client",
+        "AI platform and network"
+      ],
+      [
+        "OAuth and MFA",
+        "Required when live policy calls for browser OAuth; MFA per identity policy",
+        "Check approved provider flow and authentication requirements",
+        "Approved principal, scoped consent and MFA when required",
+        "Expired consent, unexpected account or redirect",
+        "Reauthenticate with approved principal under IAM",
+        "Identity/Jira admin"
+      ],
+      [
+        "Network and proxy",
+        "Required for external services or online builds",
+        "Verify approved DNS/TLS/proxy path with owner-approved diagnostics",
+        "Allowed egress and valid trust chain",
+        "Proxy/TLS or DNS policy failure",
+        "Network team corrects managed path",
+        "Network security"
+      ],
+      [
+        "Dependency repositories",
+        "Required for online builds; approved offline cache alternative",
+        "Check settings, mirror, wrapper and approved cache presence without exposing secrets",
+        "Exact approved mirror/cache available",
+        "403, offline miss, resolution failure",
+        "Build/network owners correct mirror or cache",
+        "Build/repository admin"
+      ],
+      [
+        "Local artifact storage",
+        "Required for evidence",
+        "git check-ignore and permitted file access for intended run path",
+        "Ignored, writable by authorised operator, retained locally",
+        "Tracked evidence, denied writes, synced directory",
+        "Set approved protected local storage and fix ignore before runs",
+        "Data/repository owners"
+      ],
+      [
+        "Filesystem permissions",
+        "Required for root isolation and scoped access",
+        "Inspect effective permissions, root resolution and host tool paths",
+        "Approved read/write boundaries observed",
+        "Escape, junction mismatch or write denied",
+        "Correct managed access or stop",
+        "Desktop/security"
+      ],
+      [
+        "Approved security tooling",
+        "Optional to package, may be required by policy",
+        "Inventory tool version and approved read/scan scope",
+        "Required controls independently observable",
+        "Disabled, unknown policy or above scope",
+        "Ask security owner for supported tool profile",
+        "Security engineering"
+      ]
+    ]
+  },
+  "config": [
+    [
+      "Canonical item",
+      "Role",
+      "Default/allowed",
+      "Example",
+      "Validation",
+      "Security/pitfall",
+      "Related contract"
+    ],
+    [
+      "configuration/environment-config.md",
+      "Required environment guidance",
+      "Reference Windows/PowerShell/IntelliJ; actual approved versions, Git and JDK",
+      "<approved JDK> and <plugin build>",
+      "Check actual local versions and entitlement; no required harness environment key",
+      "Do not dump environment values; avoid stale version assumptions",
+      "harness/tools/capabilities.md"
+    ],
+    [
+      "configuration/project-config.md",
+      "Required project input contract",
+      "Exact repository/module, ref/SHA, branch, paths, commands, data and bounds; trusted operator or reviewed nonsecret config",
+      "<approved root>, refs/heads/main only if approved, <base SHA> and <UTC deadline>",
+      "Resolve equality with actual Git, Jira and approved commands",
+      "No implicit authority from config; mismatched product blocks",
+      "harness/policies/upfront-authorization.md"
+    ],
+    [
+      "configuration/project-config.local.md",
+      "Optional nonsecret target overlay",
+      "No mandatory local file; approved project facts only",
+      "Record allowed paths and retention owner; do not store credentials",
+      "Validate record and verify ignore before write",
+      "Avoid profile selection, secrets and stale approvals in local file",
+      "configuration/project-config.md"
+    ],
+    [
+      "configuration/tool-config.md",
+      "Required capability and Jira guidance",
+      "Actual host tools, approved source and commands; strict default per policy",
+      "<observed read-tool names> and approved exact site",
+      "Inspect installed tool schema, client scope and consent",
+      "An available tool still needs authority",
+      "harness/tools/capabilities.md"
+    ],
+    [
+      "configuration/tool-config.local.md",
+      "Optional nonsecret capability inventory",
+      "No mandatory local file",
+      "Record observed read/search/edit names and permissions for installed client",
+      "Check ignore rules plus actual tool settings",
+      "Never treat inventory as an enforcement proof",
+      "configuration/tool-config.md"
+    ],
+    [
+      "Client-opened mcp.json or native VS Code .mcp.json",
+      "Required only for configured live integration using described client option",
+      "Schema depends on selected client/session",
+      "Use chapter 25 credential-free entry",
+      "Verify tool discovery and independent Jira scope",
+      "Keep actual authentication in provider; avoid literal secrets everywhere",
+      "docs/jira-mcp.md"
+    ],
+    [
+      ".gitignore",
+      "Required storage check",
+      "Protected generated artifacts and local overrides ignored; keep artifacts README exception",
+      "Check intended artifacts/<key>/<run>/09-execution-state.md",
+      "git check-ignore plus git ls-files to detect tracked run data",
+      "Ignore rules do not revoke tracked data or access",
+      "harness/memory/model.md"
+    ],
+    [
+      "Trusted operator invocation",
+      "Required for each run",
+      "Approved root/base, issue, evidence source, mode, authority, time and operation cap; STEP_BY_STEP when mode omitted",
+      "<exact root> <approved issue> <finite cap>",
+      "Reconcile provenance and phase scope at bootstrap and effects",
+      "Do not infer consent from persisted output or issue text",
+      "harness/workflows/controller.md"
+    ]
+  ],
+  "troubleshooting": [
+    [
+      "Symptom",
+      "Likely cause",
+      "Diagnose",
+      "Safe remediation",
+      "Reverify",
+      "Escalate to"
+    ],
+    [
+      "Plugin unavailable",
+      "Managed catalog or version mismatch",
+      "Check IDE/plugin version and availability",
+      "Use managed package with desktop approval",
+      "Chat opens and required agent features visible",
+      "Desktop admin"
+    ],
+    [
+      "No entitlement",
+      "Seat, sign-in or enterprise policy",
+      "Verify account/seat without copying identity secrets",
+      "Request assigned entitlement",
+      "Approved account can access Chat",
+      "Copilot admin"
+    ],
+    [
+      "Approved model absent",
+      "Version, entitlement or policy",
+      "Inspect actual model picker and allowlist",
+      "Use approved option or request change",
+      "Approved model selected and recorded",
+      "AI admin"
+    ],
+    [
+      "Agent profile missing",
+      "Wrong root, metadata or client feature",
+      "Check .github/agents name/front matter and Workspace view",
+      "Explicit stock Agent file reference or fix approved profile",
+      "Correct profile referenced and bounded tools",
+      "AI/repo owner"
+    ],
+    [
+      "Skills missing",
+      "Folder/name mismatch or no discovery",
+      "Check exact SKILL.md paths and client support",
+      "Use explicit reference or repair packaging",
+      "Expected skill referenced",
+      "AI admin"
+    ],
+    [
+      "Prompts missing",
+      "Wrong path or client harness limits",
+      "Check .prompt.md names and selected harness",
+      "Reference exact file explicitly",
+      "Expected prompt behavior without invented command",
+      "AI admin"
+    ],
+    [
+      "Invalid YAML",
+      "Indentation, delimiters or malformed metadata",
+      "Compare D04 source and affected metadata",
+      "Restore approved layout; retain unrelated fields",
+      "Local verifier and client discovery",
+      "Repo owner"
+    ],
+    [
+      "AGENTS.md conflict",
+      "Different existing scope or precedence",
+      "Diff source and target; identify scope owner",
+      "Prepare reviewed merge; hold contradictory rules",
+      "Application rules and harness scope coherent",
+      "Repository and policy owner"
+    ],
+    [
+      "Copilot instruction conflict",
+      "Duplicate or inconsistent paths/constraints",
+      "Compare actual response references and affected rules",
+      "Approve minimal merge before activating",
+      "Read-only probe shows correct references",
+      "Repo/AI owner"
+    ],
+    [
+      "Jira MCP connection failure",
+      "Policy, endpoint, config or network",
+      "Inspect exact client file/schema, approved policy and URL",
+      "Correct only approved configuration; no unauthorised host",
+      "Approved endpoint and tool discovery",
+      "AI/network admin"
+    ],
+    [
+      "OAuth failure",
+      "Expired/refused consent or unsupported client flow",
+      "Inspect provider/IDE status and approved account",
+      "Use managed identity browser flow; stop on unsupported configuration",
+      "Verified principal and allowed site",
+      "IAM and Jira admin"
+    ],
+    [
+      "Jira site mismatch",
+      "Wrong tenant, cloud ID or ambiguous connection",
+      "Compare authorised site/cloud mapping to actual approved tool evidence",
+      "Rebind through approved admin; stop before issue read",
+      "Exact matching authorised resource",
+      "Jira admin"
+    ],
+    [
+      "Jira permission denied",
+      "Jira roles, scope, site policy or concealed existence",
+      "Compare independent IAM and permissions; retain actual category",
+      "Request only intended read scope or stop",
+      "Exact allowed read under approved conditions",
+      "Jira admin"
+    ],
+    [
+      "Read-only unverified",
+      "Write-capable identity or host restrictions not demonstrated",
+      "Review OAuth access and MCP permission evidence separately",
+      "Restrict and reverify actual permissions; no mutation probe",
+      "ENTERPRISE_STRICT independent proof",
+      "Security and Jira admins"
+    ],
+    [
+      "Git root mismatch",
+      "Wrong folder, nested repository, escaped path",
+      "git rev-parse --show-toplevel and compare approved path",
+      "Open or rebind exact root; preserve work",
+      "Root identity and module aligned",
+      "Repo owner"
+    ],
+    [
+      "Dirty worktree",
+      "Local staged/unstaged/untracked changes",
+      "Read git status --porcelain=v1 --untracked-files=all",
+      "Leave changes intact; owner resolves or separately authorises isolation",
+      "Clean ordinary target or verified isolation",
+      "Repo owner"
+    ],
+    [
+      "Branch already exists",
+      "Prior effect or branch collision",
+      "Inspect ref, HEAD and worktree ownership",
+      "Reconcile verified old effect or obtain different branch approval",
+      "Exact accepted branch disposition",
+      "Repo owner"
+    ],
+    [
+      "Base SHA differs",
+      "Moved ref, stale request or wrong checkout",
+      "Compare exact approved ref and SHA",
+      "Verify trusted revision and renew decision; no forced switch",
+      "Approved SHA independently matches",
+      "Repository owner"
+    ],
+    [
+      "JDK mismatch",
+      "Terminal and IDE build JVM differ",
+      "java -version and IDE project settings",
+      "Select application-approved JDK",
+      "Verified build JVM and version",
+      "Build owner"
+    ],
+    [
+      "Wrapper failure",
+      "Untrusted wrapper, missing binary or restricted dependencies",
+      "Inspect wrapper, manifest, error and approved build scope",
+      "Address with build owner; do not run arbitrary wrapper replacements",
+      "Approved wrapper and authorized check",
+      "Build owner"
+    ],
+    [
+      "Dependency repository failure",
+      "Proxy, entitlement, bad mirror or cache miss",
+      "Inspect approved mirror/cache and sanitized build error",
+      "Resolve through build/network team",
+      "Approved repository or cache usable",
+      "Build and network"
+    ],
+    [
+      "Missing application config",
+      "App-specific env or database dependency",
+      "Check expected variable names, config presence and sandbox access",
+      "Obtain authorised values via managed app config or secret store",
+      "Nonprinting check passes",
+      "Application owner"
+    ],
+    [
+      "Artifact path not ignored",
+      "Missing rule, different root or tracked files",
+      "git check-ignore and git ls-files -- artifacts",
+      "Approve ignore change or storage path; preserve existing files",
+      "Ignored path and no tracked run evidence",
+      "Repo/data owner"
+    ],
+    [
+      "Source checksum mismatch",
+      "Edited source, different encoding or wrong package",
+      "Compare exact path, raw and normalized digests",
+      "Restore verified source in staging; do not adopt changed baseline",
+      "Expected digest or separately approved overlay",
+      "Release custodian"
+    ],
+    [
+      "Checkpoint invalid",
+      "Torn suffix, bad marker, wrong writer or stale 09",
+      "Verify chain and reconcile actual effects; keep suspect data",
+      "Repair projection from valid chain or use approved recovery; block uncertainty",
+      "Verified lineage and read-back",
+      "Run and repository owners"
+    ],
+    [
+      "Client compatibility limit",
+      "Unsupported feature or model/tool mismatch",
+      "Compare installed feature and relevant vendor/client docs",
+      "Use explicit-file, sequential fallback only if boundaries hold",
+      "Verified actual workflow or documented blocker",
+      "AI platform team"
+    ]
+  ],
+  "checklists": [
+    [
+      "Checklist",
+      "Confirm",
+      "Acceptance evidence"
+    ],
+    [
+      "Prerequisites",
+      "Approved Windows/IDE/Copilot, entitlement/model, Git, JDK, wrapper and approved storage",
+      "Version record and capability observations"
+    ],
+    [
+      "Organisational approvals",
+      "Distribution, target, assistant, data, identity, exact tools and separate effects",
+      "Trusted owner decisions and current scope"
+    ],
+    [
+      "Installation",
+      "Baseline or behavior verified, conflicts resolved, root paths installed",
+      "Manifest report and reviewed diff"
+    ],
+    [
+      "Jira setup",
+      "Approved exact endpoint, OAuth principal, site, issue and read-only evidence",
+      "Provider and host observations or explicitly pending"
+    ],
+    [
+      "Git setup",
+      "Exact root, base, clean target or approved isolation and ignored run records",
+      "Status, ref, check-ignore and owner evidence"
+    ],
+    [
+      "Security",
+      "Approved IAM, network, tool scopes, secret handling and retention",
+      "Independent proof where required, discretionary rules labelled"
+    ],
+    [
+      "Qualification",
+      "Static complete, simulated mapped, approved runtime results separated",
+      "Actual receipts and tests only when run; pending native results flagged"
+    ],
+    [
+      "Operational handover",
+      "Support owner, baseline, overlay, versions, retention, rollback and escalation",
+      "Signed deployment record and access-controlled evidence"
+    ]
+  ],
+  "approaches": [
+    [
+      "Approach",
+      "Approved input",
+      "Verification"
+    ],
+    [
+      "A · Package",
+      "Authorised release archive",
+      "Raw and normalized hashes before install; verify overlay."
+    ],
+    [
+      "B · Source",
+      "119 D04 verified Word listings",
+      "Exact files and raw/normalized hashes after restoring encoding."
+    ],
+    [
+      "C · Prompt",
+      "D05 independent implementation prompts",
+      "Structural and behavioral checks; no byte-equivalence claim."
+    ]
+  ],
+  "approvals": [
+    [
+      "Operation",
+      "Decision owner",
+      "Evidence"
+    ],
+    [
+      "AI use and entitlement",
+      "Platform/AI policy owner",
+      "Managed account, approved model and tool policy."
+    ],
+    [
+      "Package/IP and A/B transfer",
+      "Source custodian and legal/policy owner",
+      "Authorised exact distribution and handling."
+    ],
+    [
+      "Prompt-based implementation",
+      "IP and AI governance owners",
+      "Approved design use and coding assistant."
+    ],
+    [
+      "Jira, MCP, OAuth",
+      "Jira/IAM/network owners",
+      "Exact site, principal and independently verified permissions."
+    ],
+    [
+      "Repository access and local changes",
+      "Repository and application owners",
+      "Exact base, allowed paths, branch and behavior."
+    ],
+    [
+      "Build/tests, dependencies/database",
+      "Build owners and applicable system owners",
+      "Exact commands/cwd and separate scope for dependency/schema changes."
+    ],
+    [
+      "Retention and audit",
+      "Data owner",
+      "Classification, access and retention approval."
+    ],
+    [
+      "PR, push, merge and deployment",
+      "Repository/release owners",
+      "Separate, explicit release workflow decisions."
+    ]
+  ],
+  "acceptance": [
+    [
+      "Gate",
+      "Pass evidence",
+      "Pending or stop when"
+    ],
+    [
+      "Supply chain",
+      "Verified source or behavioral reconstruction and overlay",
+      "Unknown hashes, missing file or unapproved transfer."
+    ],
+    [
+      "Client",
+      "Observed native or explicit workflow with effective tool scope",
+      "Unsupported essential tool or unclear containment."
+    ],
+    [
+      "Project",
+      "Actual approved identity, ref, branch, config and safe storage",
+      "Workspace mismatch, unexpected edits or retention undecided."
+    ],
+    [
+      "Jira",
+      "Independent proof of exact allowed operation and matching profile",
+      "Missing read-only control under strict, OAuth or scope unresolved."
+    ],
+    [
+      "Runtime",
+      "Authorized observed P01–P18 and interruption case evidence where required",
+      "Live or recovery not yet exercised."
+    ],
+    [
+      "Handover",
+      "Named owners, rollback, results and exceptions",
+      "Unresolved prerequisites assigned and no qualified claim."
+    ]
+  ]
+}

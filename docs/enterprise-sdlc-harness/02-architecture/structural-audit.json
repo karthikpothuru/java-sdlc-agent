@@ -1,0 +1,230 @@
+{
+  "baseline": "8ae74f34ffcbd2f4ef6e3083edd27552d9ea83dfe338ff85c7b6900edf96a8d9",
+  "chapters": 48,
+  "figures": 20,
+  "tables": 18,
+  "internal_links_checked": 51,
+  "source_paths_substantively_referenced": [
+    ".github/agents/architecture.agent.md",
+    ".github/agents/code-analysis.agent.md",
+    ".github/agents/code-review.agent.md",
+    ".github/agents/development.agent.md",
+    ".github/agents/evaluation.agent.md",
+    ".github/agents/reporting.agent.md",
+    ".github/agents/requirements.agent.md",
+    ".github/agents/sdlc-orchestrator.agent.md",
+    ".github/agents/security-review.agent.md",
+    ".github/agents/testing.agent.md",
+    ".github/copilot-instructions.md",
+    ".github/instructions/documentation.instructions.md",
+    ".github/instructions/java.instructions.md",
+    ".github/instructions/junit.instructions.md",
+    ".github/instructions/security.instructions.md",
+    ".github/instructions/spring-boot.instructions.md",
+    ".github/prompts/analyse-requirements.prompt.md",
+    ".github/prompts/evaluate-execution.prompt.md",
+    ".github/prompts/execute-sdlc.prompt.md",
+    ".github/prompts/generate-design.prompt.md",
+    ".github/prompts/generate-junit.prompt.md",
+    ".github/prompts/refresh-requirements.prompt.md",
+    ".github/prompts/resume-sdlc.prompt.md",
+    ".github/skills/acceptance-validation/SKILL.md",
+    ".github/skills/agent-evaluation/SKILL.md",
+    ".github/skills/checkpoint-management/SKILL.md",
+    ".github/skills/code-review/SKILL.md",
+    ".github/skills/context-assembly/SKILL.md",
+    ".github/skills/execution-recovery/SKILL.md",
+    ".github/skills/execution-reporting/SKILL.md",
+    ".github/skills/failure-analysis/SKILL.md",
+    ".github/skills/git-operations/SKILL.md",
+    ".github/skills/high-level-design/SKILL.md",
+    ".github/skills/impact-analysis/SKILL.md",
+    ".github/skills/implementation-planning/SKILL.md",
+    ".github/skills/java-development/SKILL.md",
+    ".github/skills/jira-integration/SKILL.md",
+    ".github/skills/jira-requirements/SKILL.md",
+    ".github/skills/junit-generation/SKILL.md",
+    ".github/skills/low-level-design/SKILL.md",
+    ".github/skills/memory-management/SKILL.md",
+    ".github/skills/repository-analysis/SKILL.md",
+    ".github/skills/requirements-analysis/SKILL.md",
+    ".github/skills/security-review/SKILL.md",
+    ".github/skills/test-execution/SKILL.md",
+    ".gitignore",
+    "AGENTS.md",
+    "PROJECT-STATUS.md",
+    "README.md",
+    "artifacts/phase4-live-validation-20261208.md",
+    "configuration/environment-config.md",
+    "configuration/project-config.md",
+    "configuration/tool-config.md",
+    "docs/compatibility.md",
+    "docs/installation.md",
+    "docs/jira-mcp.md",
+    "harness/architecture/overview.md",
+    "harness/architecture/skills.md",
+    "harness/context/selection.md",
+    "harness/evaluations/rubric.md",
+    "harness/guardrails/checklist.md",
+    "harness/memory/checkpoints.md",
+    "harness/memory/controller-state.md",
+    "harness/memory/model.md",
+    "harness/observability/autonomy.md",
+    "harness/observability/evidence.md",
+    "harness/policies/governance-profiles.md",
+    "harness/policies/governance.md",
+    "harness/policies/upfront-authorization.md",
+    "harness/recovery/resume.md",
+    "harness/templates/README.md",
+    "harness/templates/approval-register.md",
+    "harness/templates/checkpoint.md",
+    "harness/templates/context-manifest.md",
+    "harness/templates/execution-state.md",
+    "harness/templates/jira-profile-authorization.md",
+    "harness/templates/session-summary.md",
+    "harness/tools/capabilities.md",
+    "harness/tools/workspace-boundary.md",
+    "harness/workflows/completion.md",
+    "harness/workflows/controller.md",
+    "harness/workflows/handoffs.md",
+    "harness/workflows/jira-retrieval.md",
+    "harness/workflows/sdlc.md",
+    "harness/workflows/state.md",
+    "tests/autonomy-scenarios.md",
+    "tests/governance-profile-scenarios.md",
+    "tests/governance-profile-validation.md",
+    "tests/runtime-checklist.md",
+    "tests/scenarios.md",
+    "tests/static-validation.md"
+  ],
+  "source_excerpts": [
+    {
+      "path": "harness/workflows/controller.md",
+      "first": 15,
+      "last": 21
+    },
+    {
+      "path": ".github/agents/sdlc-orchestrator.agent.md",
+      "first": 8,
+      "last": 10
+    },
+    {
+      "path": ".github/agents/sdlc-orchestrator.agent.md",
+      "first": 18,
+      "last": 20
+    },
+    {
+      "path": "harness/workflows/handoffs.md",
+      "first": 16,
+      "last": 18
+    },
+    {
+      "path": "harness/architecture/skills.md",
+      "first": 3,
+      "last": 5
+    },
+    {
+      "path": ".github/copilot-instructions.md",
+      "first": 5,
+      "last": 5
+    },
+    {
+      "path": "harness/workflows/state.md",
+      "first": 18,
+      "last": 20
+    },
+    {
+      "path": "harness/context/selection.md",
+      "first": 12,
+      "last": 14
+    },
+    {
+      "path": "harness/memory/model.md",
+      "first": 11,
+      "last": 14
+    },
+    {
+      "path": "harness/memory/controller-state.md",
+      "first": 20,
+      "last": 20
+    },
+    {
+      "path": "harness/memory/checkpoints.md",
+      "first": 17,
+      "last": 19
+    },
+    {
+      "path": "harness/recovery/resume.md",
+      "first": 7,
+      "last": 11
+    },
+    {
+      "path": "harness/workflows/jira-retrieval.md",
+      "first": 27,
+      "last": 27
+    },
+    {
+      "path": "harness/workflows/jira-retrieval.md",
+      "first": 13,
+      "last": 14
+    },
+    {
+      "path": "harness/tools/workspace-boundary.md",
+      "first": 6,
+      "last": 7
+    },
+    {
+      "path": ".github/skills/test-execution/SKILL.md",
+      "first": 30,
+      "last": 30
+    },
+    {
+      "path": "harness/tools/capabilities.md",
+      "first": 7,
+      "last": 9
+    },
+    {
+      "path": "harness/policies/upfront-authorization.md",
+      "first": 5,
+      "last": 5
+    },
+    {
+      "path": "harness/policies/governance-profiles.md",
+      "first": 7,
+      "last": 9
+    },
+    {
+      "path": "harness/guardrails/checklist.md",
+      "first": 3,
+      "last": 3
+    },
+    {
+      "path": "harness/evaluations/rubric.md",
+      "first": 20,
+      "last": 20
+    },
+    {
+      "path": "harness/observability/evidence.md",
+      "first": 3,
+      "last": 5
+    },
+    {
+      "path": "harness/workflows/completion.md",
+      "first": 5,
+      "last": 5
+    }
+  ],
+  "docx_sha256": "ef26e5653460bafe559cbd4449d25a199056facb726a80e5aa4fbbf4da7ddf7f",
+  "docx_bytes": 1225372,
+  "security_patterns_checked": [
+    "private key",
+    "common token",
+    "credential header",
+    "private remote",
+    "local personal path"
+  ],
+  "D08_excerpt_label_correction": {
+    "corrected_labels": 23,
+    "previous_sha256": "6896d2657002f8cef7c62b31a2a1f83001e9f1ceeff60750a48a69e1e3687178"
+  }
+}

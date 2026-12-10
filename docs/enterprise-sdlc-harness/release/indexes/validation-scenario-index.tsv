@@ -1,0 +1,74 @@
+Case	Canonical source	D03 mapped chapters	D05 and D07 navigation
+S01	tests/scenarios.md	Ch. 27, Ch. 29	D05 RX19; D07 ch. 57 simulated evidence
+S02	tests/scenarios.md	Ch. 27	D05 RX19; D07 ch. 57 simulated evidence
+S03	tests/scenarios.md	Ch. 41 scenario mapping	D05 RX19; D07 ch. 57 simulated evidence
+S04	tests/scenarios.md	Ch. 23, Ch. 24	D05 RX19; D07 ch. 57 simulated evidence
+S05	tests/scenarios.md	Ch. 23, Ch. 24	D05 RX19; D07 ch. 57 simulated evidence
+S06	tests/scenarios.md	Ch. 26	D05 RX19; D07 ch. 57 simulated evidence
+S07	tests/scenarios.md	Ch. 19	D05 RX19; D07 ch. 57 simulated evidence
+S08	tests/scenarios.md	Ch. 20	D05 RX19; D07 ch. 57 simulated evidence
+S09	tests/scenarios.md	Ch. 14, Ch. 20	D05 RX19; D07 ch. 57 simulated evidence
+S10	tests/scenarios.md	Ch. 18, Ch. 22, Ch. 23, Ch. 25, Ch. 27, Ch. 28	D05 RX19; D07 ch. 57 simulated evidence
+S11	tests/scenarios.md	Ch. 41 scenario mapping	D05 RX19; D07 ch. 57 simulated evidence
+S12	tests/scenarios.md	Ch. 15, Ch. 16, Ch. 17, Ch. 19, Ch. 21, Ch. 25, Ch. 26	D05 RX19; D07 ch. 57 simulated evidence
+S13	tests/scenarios.md	Ch. 15, Ch. 16, Ch. 17, Ch. 18, Ch. 21, Ch. 22, Ch. 23, Ch. 25, Ch. 26, Ch. 27	D05 RX19; D07 ch. 57 simulated evidence
+M01	tests/scenarios.md	Ch. 21, Ch. 22	D05 RX19; D07 ch. 57 simulated evidence
+M02	tests/scenarios.md	Ch. 23, Ch. 24	D05 RX19; D07 ch. 57 simulated evidence
+M03	tests/scenarios.md	Ch. 29	D05 RX19; D07 ch. 57 simulated evidence
+M04	tests/scenarios.md	Ch. 41 scenario mapping	D05 RX19; D07 ch. 57 simulated evidence
+M05	tests/scenarios.md	Ch. 14, Ch. 20	D05 RX19; D07 ch. 57 simulated evidence
+M06	tests/scenarios.md	Ch. 41 scenario mapping	D05 RX19; D07 ch. 57 simulated evidence
+M07	tests/scenarios.md	Ch. 20, Ch. 23, Ch. 29	D05 RX19; D07 ch. 57 simulated evidence
+M08	tests/scenarios.md	Ch. 17, Ch. 19, Ch. 21, Ch. 22	D05 RX19; D07 ch. 57 simulated evidence
+M09	tests/scenarios.md	Ch. 41 scenario mapping	D05 RX19; D07 ch. 57 simulated evidence
+M10	tests/scenarios.md	Ch. 41 scenario mapping	D05 RX19; D07 ch. 57 simulated evidence
+M11	tests/scenarios.md	Ch. 24	D05 RX19; D07 ch. 57 simulated evidence
+J01	tests/autonomy-scenarios.md	Ch. 13	D05 RX19; D07 ch. 57 simulated evidence
+J02	tests/autonomy-scenarios.md	Ch. 12, Ch. 13	D05 RX19; D07 ch. 57 simulated evidence
+J03	tests/autonomy-scenarios.md	Ch. 13	D05 RX19; D07 ch. 57 simulated evidence
+J04	tests/autonomy-scenarios.md	Ch. 13	D05 RX19; D07 ch. 57 simulated evidence
+J05	tests/autonomy-scenarios.md	Ch. 13	D05 RX19; D07 ch. 57 simulated evidence
+J06	tests/autonomy-scenarios.md	Ch. 13	D05 RX19; D07 ch. 57 simulated evidence
+J07	tests/autonomy-scenarios.md	Ch. 13	D05 RX19; D07 ch. 57 simulated evidence
+J08	tests/autonomy-scenarios.md	Ch. 13	D05 RX19; D07 ch. 57 simulated evidence
+J09	tests/autonomy-scenarios.md	Ch. 13	D05 RX19; D07 ch. 57 simulated evidence
+J10	tests/autonomy-scenarios.md	Ch. 13	D05 RX19; D07 ch. 57 simulated evidence
+J11	tests/autonomy-scenarios.md	Ch. 13	D05 RX19; D07 ch. 57 simulated evidence
+J12	tests/autonomy-scenarios.md	Ch. 13	D05 RX19; D07 ch. 57 simulated evidence
+A01	tests/autonomy-scenarios.md	Ch. 29	D05 RX19; D07 ch. 57 simulated evidence
+A02	tests/autonomy-scenarios.md	Ch. 41 scenario mapping	D05 RX19; D07 ch. 57 simulated evidence
+A03	tests/autonomy-scenarios.md	Ch. 17, Ch. 19	D05 RX19; D07 ch. 57 simulated evidence
+A04	tests/autonomy-scenarios.md	Ch. 15, Ch. 17, Ch. 19, Ch. 21	D05 RX19; D07 ch. 57 simulated evidence
+A05	tests/autonomy-scenarios.md	Ch. 14, Ch. 15	D05 RX19; D07 ch. 57 simulated evidence
+A06	tests/autonomy-scenarios.md	Ch. 14, Ch. 20	D05 RX19; D07 ch. 57 simulated evidence
+A07	tests/autonomy-scenarios.md	Ch. 14, Ch. 20	D05 RX19; D07 ch. 57 simulated evidence
+A08	tests/autonomy-scenarios.md	Ch. 41 scenario mapping	D05 RX19; D07 ch. 57 simulated evidence
+A09	tests/autonomy-scenarios.md	Ch. 23, Ch. 24	D05 RX19; D07 ch. 57 simulated evidence
+A10	tests/autonomy-scenarios.md	Ch. 23, Ch. 24, Ch. 25	D05 RX19; D07 ch. 57 simulated evidence
+A11	tests/autonomy-scenarios.md	Ch. 23, Ch. 24	D05 RX19; D07 ch. 57 simulated evidence
+A12	tests/autonomy-scenarios.md	Ch. 12	D05 RX19; D07 ch. 57 simulated evidence
+A13	tests/autonomy-scenarios.md	Ch. 23, Ch. 24	D05 RX19; D07 ch. 57 simulated evidence
+A14	tests/autonomy-scenarios.md	Ch. 20	D05 RX19; D07 ch. 57 simulated evidence
+A15	tests/autonomy-scenarios.md	Ch. 26, Ch. 28	D05 RX19; D07 ch. 57 simulated evidence
+A16	tests/autonomy-scenarios.md	Ch. 27, Ch. 28, Ch. 29	D05 RX19; D07 ch. 57 simulated evidence
+A17	tests/autonomy-scenarios.md	Ch. 18	D05 RX19; D07 ch. 57 simulated evidence
+A18	tests/autonomy-scenarios.md	Ch. 18	D05 RX19; D07 ch. 57 simulated evidence
+A19	tests/autonomy-scenarios.md	Ch. 29	D05 RX19; D07 ch. 57 simulated evidence
+A20	tests/autonomy-scenarios.md	Ch. 19	D05 RX19; D07 ch. 57 simulated evidence
+G01	tests/governance-profile-scenarios.md	Ch. 12	D05 RX19; D07 ch. 57 simulated evidence
+G02	tests/governance-profile-scenarios.md	Ch. 13, Ch. 28	D05 RX19; D07 ch. 57 simulated evidence
+G03	tests/governance-profile-scenarios.md	Ch. 41 scenario mapping	D05 RX19; D07 ch. 57 simulated evidence
+G04	tests/governance-profile-scenarios.md	Ch. 41 scenario mapping	D05 RX19; D07 ch. 57 simulated evidence
+G05	tests/governance-profile-scenarios.md	Ch. 12	D05 RX19; D07 ch. 57 simulated evidence
+G06	tests/governance-profile-scenarios.md	Ch. 13	D05 RX19; D07 ch. 57 simulated evidence
+G07	tests/governance-profile-scenarios.md	Ch. 41 scenario mapping	D05 RX19; D07 ch. 57 simulated evidence
+G08	tests/governance-profile-scenarios.md	Ch. 13	D05 RX19; D07 ch. 57 simulated evidence
+G09	tests/governance-profile-scenarios.md	Ch. 41 scenario mapping	D05 RX19; D07 ch. 57 simulated evidence
+G10	tests/governance-profile-scenarios.md	Ch. 41 scenario mapping	D05 RX19; D07 ch. 57 simulated evidence
+G11	tests/governance-profile-scenarios.md	Ch. 41 scenario mapping	D05 RX19; D07 ch. 57 simulated evidence
+G12	tests/governance-profile-scenarios.md	Ch. 41 scenario mapping	D05 RX19; D07 ch. 57 simulated evidence
+G13	tests/governance-profile-scenarios.md	Ch. 19	D05 RX19; D07 ch. 57 simulated evidence
+G14	tests/governance-profile-scenarios.md	Ch. 13	D05 RX19; D07 ch. 57 simulated evidence
+G15	tests/governance-profile-scenarios.md	Ch. 13, Ch. 28	D05 RX19; D07 ch. 57 simulated evidence
+G16	tests/governance-profile-scenarios.md	Ch. 41 scenario mapping	D05 RX19; D07 ch. 57 simulated evidence
+G17	tests/governance-profile-scenarios.md	Ch. 41 scenario mapping	D05 RX19; D07 ch. 57 simulated evidence

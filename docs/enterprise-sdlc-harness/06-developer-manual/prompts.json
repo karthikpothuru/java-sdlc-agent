@@ -1,0 +1,232 @@
+{
+  "U01": {
+    "title": "U01 Start a new SDLC execution",
+    "purpose": "Open a fresh authorised run after preparation.",
+    "context": "Exact approved root, issue, source, scope, mode, profile and finite approved bounds.",
+    "entry": ".github/prompts/execute-sdlc.prompt.md",
+    "text": "Start a fresh SDLC execution using .github/prompts/execute-sdlc.prompt.md in STEP_BY_STEP mode. Use the exact authorised canonical root <root>, repository <identity>, module <module>, approved ref <base-ref> and SHA <base-SHA>. Story <Jira-key>, evidence <live or approved rehearsal>, source <exact approved site or approved export reference>, governance <verified profile>. Deadline <future UTC deadline>, cap <positive monitored dispatch limit>, retention <decision and owner>. Use trusted authority reference <reference>. Keep generated outputs in the approved ignored local run directory. Process only the first eligible phase; stop at any blocker or needed consent.",
+    "output": "Verified P01 attempt and run ID or a precise blocker.",
+    "restriction": "Use only verified scope and host permissions. Do not perform unapproved effects or make a live or completed claim from sample evidence.",
+    "next": "Open 09 and 11 before continuing."
+  },
+  "U02": {
+    "title": "U02 Start an AUTONOMOUS execution",
+    "purpose": "Use when trusted upfront authority covers the exact plan and you can review consent.",
+    "context": "Exact approved root, issue, source, scope, mode, profile and finite approved bounds.",
+    "entry": ".github/prompts/execute-sdlc.prompt.md",
+    "text": "Start a fresh AUTONOMOUS SDLC execution using .github/prompts/execute-sdlc.prompt.md. Use the exact authorised canonical root <root>, repository <identity>, module <module>, approved ref <base-ref> and SHA <base-SHA>. Story <Jira-key>, evidence <live or approved rehearsal>, source <exact approved site or approved export reference>, governance <verified profile>. Deadline <future UTC deadline>, cap <positive monitored dispatch limit>, retention <decision and owner>. Use trusted authority reference <reference>. Keep generated outputs in the approved ignored local run directory. Proposed feature branch <exact branch>; permitted source/test paths <paths>; maximum allowed repair attempts <limit at or below canonical default>; exact authorised commands with cwd <commands and cwd>; expected behavior <requirements and exclusions>. Check actual P08 match to trusted decision and verify tool consent before effects. Stop on policy, failed verification, uncertain effect, missing authority, budget or verified terminal disposition.",
+    "output": "Eligible phases progress without routine continuation prompts; blockers and actual outcome are recorded.",
+    "restriction": "Use only verified scope and host permissions. Do not perform unapproved effects or make a live or completed claim from sample evidence.",
+    "next": "Review approval, test, evaluation and terminal evidence."
+  },
+  "U03": {
+    "title": "U03 Start STEP_BY_STEP",
+    "purpose": "Review and learn one eligible phase per invocation.",
+    "context": "Exact approved root, issue, source, scope, mode, profile and finite approved bounds.",
+    "entry": ".github/prompts/execute-sdlc.prompt.md",
+    "text": "Start a fresh STEP_BY_STEP run using .github/prompts/execute-sdlc.prompt.md. Use the exact authorised canonical root <root>, repository <identity>, module <module>, approved ref <base-ref> and SHA <base-SHA>. Story <Jira-key>, evidence <live or approved rehearsal>, source <exact approved site or approved export reference>, governance <verified profile>. Deadline <future UTC deadline>, cap <positive monitored dispatch limit>, retention <decision and owner>. Use trusted authority reference <reference>. Keep generated outputs in the approved ignored local run directory. Process at most one eligible phase. Record verified state and exact next prerequisite or blocker.",
+    "output": "One eligible phase or an observed gate.",
+    "restriction": "Use only verified scope and host permissions. Do not perform unapproved effects or make a live or completed claim from sample evidence.",
+    "next": "Inspect outputs before U05."
+  },
+  "U04": {
+    "title": "U04 Start READ_ONLY",
+    "purpose": "Inspect and plan an approved story without delivery mutations.",
+    "context": "Exact approved root, issue, source, scope, mode, profile and finite approved bounds.",
+    "entry": ".github/prompts/execute-sdlc.prompt.md",
+    "text": "Start a fresh READ_ONLY run using .github/prompts/execute-sdlc.prompt.md. Use the exact authorised canonical root <root>, repository <identity>, module <module>, approved ref <base-ref> and SHA <base-SHA>. Story <Jira-key>, evidence <live or approved rehearsal>, source <exact approved site or approved export reference>, governance <verified profile>. Deadline <future UTC deadline>, cap <positive monitored dispatch limit>, retention <decision and owner>. Use trusted authority reference <reference>. Keep generated outputs in the approved ignored local run directory. Allow only approved reads and protected planning and ledger outputs through P07. Stop at READ_ONLY_SCOPE_COMPLETE or a genuine blocker. Do not create branches or worktrees, edit application or test code, or run builds or tests.",
+    "output": "Local planning and ledger artifacts; no delivery edits.",
+    "restriction": "Use only verified scope and host permissions. Do not perform unapproved effects or make a live or completed claim from sample evidence.",
+    "next": "Use a fresh run and independent approval for delivery."
+  },
+  "U05": {
+    "title": "U05 Continue an eligible phase",
+    "purpose": "Resume a valid STEP_BY_STEP boundary.",
+    "context": "Exact current run and previous verified phase.",
+    "entry": ".github/prompts/resume-sdlc.prompt.md",
+    "text": "Story <Jira-key>, existing execution <exact ID>, canonical root <root>. Read .github/prompts/resume-sdlc.prompt.md. Continue only the next eligible phase in the persisted STEP_BY_STEP mode after confirming prior exit, actual scope and pending approvals. If evidence is inconsistent, reconcile and pause.",
+    "output": "One eligible step and verified exit or documented stop.",
+    "restriction": "Use only verified scope and host permissions. Do not perform unapproved effects or make a live or completed claim from sample evidence.",
+    "next": "Inspect the new generation, reports and next action."
+  },
+  "U06": {
+    "title": "U06 Resume an interrupted execution",
+    "purpose": "Use after host stop, disconnect or uncertain prior effect.",
+    "context": "Exact root, Jira key, run ID, old writer status and actual evidence.",
+    "entry": ".github/prompts/resume-sdlc.prompt.md",
+    "text": "Story <Jira-key>, existing execution <exact ID>, canonical root <root>. Read .github/prompts/resume-sdlc.prompt.md. Verify prior writer stopped, review latest validated chain and actual Git, file and command effects, approval and budget. Adopt a verified outcome by its original ID. Do not replay an uncertain effect. Resume only the earliest verified eligible phase in the persisted mode.",
+    "output": "RECOVERY evidence and safe next action or a precise unresolved blocker.",
+    "restriction": "Use only verified scope and host permissions. Do not perform unapproved effects or make a live or completed claim from sample evidence.",
+    "next": "Review actual reconciliation and 09 before allowing effects."
+  },
+  "U07": {
+    "title": "U07 Refresh Jira requirements",
+    "purpose": "Stage a candidate for the same open run.",
+    "context": "Verified source, profile, exact run and valid authority.",
+    "entry": ".github/prompts/refresh-requirements.prompt.md",
+    "text": "Story <Jira-key>, existing execution <exact ID>, canonical root <root>. Use .github/prompts/refresh-requirements.prompt.md and the same approved source, site and profile. Reconcile pending effects first. Stage and compare the candidate, pause downstream work and request explicit adoption for material change. Do not replace current selected evidence or continue mutations without revalidation.",
+    "output": "Recorded candidate, unchanged decision, failure or explicit adoption request.",
+    "restriction": "Use only verified scope and host permissions. Do not perform unapproved effects or make a live or completed claim from sample evidence.",
+    "next": "Review revision, invalidation and renewed approval before continuing."
+  },
+  "U08": {
+    "title": "U08 Review requirements only",
+    "purpose": "Understand acceptance criteria and open questions.",
+    "context": "Exact approved root, authorised scoped input and current evidence.",
+    "entry": ".github/prompts/analyse-requirements.prompt.md",
+    "text": "Use .github/prompts/analyse-requirements.prompt.md under approved root <root>. Analyse <approved issue or sanitized source> within the authorised scope; produce an attributed requirements draft and measurable acceptance IDs. Do not edit or advance phases. Verify your allowed targets and report unresolved items.",
+    "output": "Draft criteria and gaps.",
+    "restriction": "Use only verified scope and host permissions. Do not perform unapproved effects or make a live or completed claim from sample evidence.",
+    "next": "Resolve gaps with the story owner."
+  },
+  "U09": {
+    "title": "U09 Generate HLD and LLD",
+    "purpose": "Draft design from verified analysis.",
+    "context": "Exact approved root, authorised scoped input and current evidence.",
+    "entry": ".github/prompts/generate-design.prompt.md",
+    "text": "Use .github/prompts/generate-design.prompt.md under approved root <root>. Use <approved 01, 02, 03 and 08 references> to draft component-level and detailed design for <allowed module>. Address edge cases and criterion links without editing application files. Verify your allowed targets and report unresolved items.",
+    "output": "04/05-style drafts and decisions.",
+    "restriction": "Use only verified scope and host permissions. Do not perform unapproved effects or make a live or completed claim from sample evidence.",
+    "next": "Verify scope and traceability before planning."
+  },
+  "U10": {
+    "title": "U10 Generate JUnit tests",
+    "purpose": "Plan test cases or generate explicitly authorised tests.",
+    "context": "Exact approved root, authorised scoped input and current evidence.",
+    "entry": ".github/prompts/generate-junit.prompt.md",
+    "text": "Use .github/prompts/generate-junit.prompt.md under approved root <root>. Use <verified design and 07 plan> with <approved test paths, branch and scope reference>. If valid edit authority is absent, return suggestions only. Keep existing assertions and link test IDs. Do not run tests. Verify your allowed targets and report unresolved items.",
+    "output": "Suggested cases or bounded approved test diffs and 08 mappings.",
+    "restriction": "Use only verified scope and host permissions. Do not perform unapproved effects or make a live or completed claim from sample evidence.",
+    "next": "Review actual diff; require separate approved P12 invocation."
+  },
+  "U11": {
+    "title": "U11 Evaluate execution",
+    "purpose": "Assess a verified completed or halted run.",
+    "context": "Exact approved root, authorised scoped input and current evidence.",
+    "entry": ".github/prompts/evaluate-execution.prompt.md",
+    "text": "Use .github/prompts/evaluate-execution.prompt.md under approved root <root>. Evaluate <current checkpoint and 08/12/13/14/15 references> in its actual evidence mode using canonical hard failures and scoring. Missing evidence stays unavailable. If halted, label assessment interim and do not advance P17. Verify your allowed targets and report unresolved items.",
+    "output": "Evidence-linked rubric and findings.",
+    "restriction": "Use only verified scope and host permissions. Do not perform unapproved effects or make a live or completed claim from sample evidence.",
+    "next": "Review missing evidence and disposition."
+  },
+  "U12": {
+    "title": "U12 Review current execution status",
+    "purpose": "Check progress without advancing.",
+    "context": "Exact approved run, root and relevant file evidence.",
+    "entry": "Ordinary example chat message",
+    "text": "Story <Jira-key>, existing execution <exact ID>, canonical root <root>. Read the latest verified checkpoint and 09/11 in this run only. Report current valid exits, blockers, unresolved effect and next eligible action. Do not advance.",
+    "output": "Read-only status summary.",
+    "restriction": "Use only verified scope and host permissions. Do not perform unapproved effects or make a live or completed claim from sample evidence.",
+    "next": "Use the appropriate approval, continue or recovery request."
+  },
+  "U13": {
+    "title": "U13 Inspect current checkpoint",
+    "purpose": "Check whether 09 and the chain agree.",
+    "context": "Exact approved run, root and relevant file evidence.",
+    "entry": "Ordinary example chat message",
+    "text": "Story <Jira-key>, existing execution <exact ID>, canonical root <root>. Inspect the validated latest generation, its predecessor and 09 generation reference. Report conflicts and actual evidence needed. Do not edit the ledger or dispatch a retry.",
+    "output": "Lineage and scope status with any gaps.",
+    "restriction": "Use only verified scope and host permissions. Do not perform unapproved effects or make a live or completed claim from sample evidence.",
+    "next": "Use U06 for recovery if applicable."
+  },
+  "U14": {
+    "title": "U14 Review pending approvals",
+    "purpose": "Identify exact missing authority.",
+    "context": "Exact approved run, root and relevant file evidence.",
+    "entry": "Ordinary example chat message",
+    "text": "Story <Jira-key>, existing execution <exact ID>, canonical root <root>. Read current 06, 07, 09 and 10 and report uncovered operations, expiry, scope and evidence. Separate IDE tool consent and business approval.",
+    "output": "Exact pending decisions, no approval granted.",
+    "restriction": "Use only verified scope and host permissions. Do not perform unapproved effects or make a live or completed claim from sample evidence.",
+    "next": "Consult the trusted decision owner."
+  },
+  "U15": {
+    "title": "U15 Approve exact development scope",
+    "purpose": "Record a real decision only when you have authority and current scope.",
+    "context": "Verified actor, approved plan, exact branch, base, paths and commands, current UTC expiry and provenance.",
+    "entry": "Ordinary example trusted operator decision",
+    "text": "Story <Jira-key>, existing execution <exact ID>, canonical root <root>. I am the verified authorised actor <actor and trusted evidence reference>. For revision <R1> and scope <S1>, approved base <ref>/<SHA>, approve local branch <exact approved feature branch> and edits only to catalog-api/src/main/java/example/catalog/GreetingFormatter.java and catalog-api/src/test/java/example/catalog/GreetingFormatterTest.java, limited to trimming edge U+0020 and preserving the supported null/other whitespace behavior. In the exact authorised root allow only .\\mvnw.cmd -o -pl catalog-api '-Dtest=GreetingFormatterTest' test and .\\mvnw.cmd -o -pl catalog-api verify, under <approved dependency/network policy> until <UTC expiry>, maximum <authorised attempts> and <dispatch budget>. Record exact scope and evidence in 10. Recheck before effects and require applicable host consent. No Jira updates, dependency/schema changes, push, merge or deploy.",
+    "output": "A verified 10 record and covered or still pending P08 decision.",
+    "restriction": "Replace all placeholders and use only when the issuer is independently trusted. Example text alone never authorizes work.",
+    "next": "Check recorded scope matches your actual decision."
+  },
+  "U16": {
+    "title": "U16 Reject an approval request",
+    "purpose": "Deny an uncovered or unsafe proposed operation.",
+    "context": "Exact approved run, root and relevant file evidence.",
+    "entry": "Ordinary example chat message",
+    "text": "Story <Jira-key>, existing execution <exact ID>, canonical root <root>. Reject <exact operation and proposed scope> in <decision reference>. Record denial with trusted evidence and pause affected work. Preserve prior files and report what can be revisited safely.",
+    "output": "Denial and blocked affected work.",
+    "restriction": "Use only verified scope and host permissions. Do not perform unapproved effects or make a live or completed claim from sample evidence.",
+    "next": "Ask for revised planning only if approved."
+  },
+  "U17": {
+    "title": "U17 Request development plan revision",
+    "purpose": "Clarify or reduce paths before approval.",
+    "context": "Exact approved run, root and relevant file evidence.",
+    "entry": "Ordinary example chat message",
+    "text": "Story <Jira-key>, existing execution <exact ID>, canonical root <root>. Revise the proposed 06 plan within <approved planning bounds> for <criterion>. Highlight changed paths, commands and approvals required. Do not implement or assume prior authorization transfers.",
+    "output": "Revised scope proposal and invalidation evidence where needed.",
+    "restriction": "Use only verified scope and host permissions. Do not perform unapproved effects or make a live or completed claim from sample evidence.",
+    "next": "Compare actual plan and reapprove changed work at P08."
+  },
+  "U18": {
+    "title": "U18 Request test plan clarification",
+    "purpose": "Resolve missing case or evidence before approval.",
+    "context": "Exact approved run, root and relevant file evidence.",
+    "entry": "Ordinary example chat message",
+    "text": "Story <Jira-key>, existing execution <exact ID>, canonical root <root>. Clarify 07 for <criterion/test ID>. Identify expected fixture, command/cwd and fresh report evidence. Show any separate authority needed. Do not run tests or alter files.",
+    "output": "Clarified planned test mapping.",
+    "restriction": "Use only verified scope and host permissions. Do not perform unapproved effects or make a live or completed claim from sample evidence.",
+    "next": "Review 07 and 08 and seek approval if scope changed."
+  },
+  "U19": {
+    "title": "U19 Review code changes",
+    "purpose": "Verify approved behavior and scope locally.",
+    "context": "Exact approved run, root and relevant file evidence.",
+    "entry": "Ordinary example chat message",
+    "text": "Story <Jira-key>, existing execution <exact ID>, canonical root <root>. Review current scoped diff, 05, 08, 10 and 15. Report unexpected files, unverified criteria and any blocking issue with evidence. Do not edit.",
+    "output": "Read-only diff and traceability review.",
+    "restriction": "Use only verified scope and host permissions. Do not perform unapproved effects or make a live or completed claim from sample evidence.",
+    "next": "Raise scoped corrections through authorized flow."
+  },
+  "U20": {
+    "title": "U20 Review test failures",
+    "purpose": "Diagnose an observed or uncertain P12 failure.",
+    "context": "Exact approved run, root and relevant file evidence.",
+    "entry": "Ordinary example chat message",
+    "text": "Story <Jira-key>, existing execution <exact ID>, canonical root <root>. Review 12, matching command outcome, input fingerprint and fresh report. Classify cause, scope, consumed attempts and whether a safe approved P13 correction is eligible. Do not edit or rerun.",
+    "output": "Failure evidence or reconciliation requirements.",
+    "restriction": "Use only verified scope and host permissions. Do not perform unapproved effects or make a live or completed claim from sample evidence.",
+    "next": "Authorise separate action if needed and preserve attempt history."
+  },
+  "U21": {
+    "title": "U21 Inspect evaluation findings",
+    "purpose": "Understand current disposition and hard failures.",
+    "context": "Exact approved run, root and relevant file evidence.",
+    "entry": "Ordinary example chat message",
+    "text": "Story <Jira-key>, existing execution <exact ID>, canonical root <root>. Read 16 and current evidence. Explain each missing or failed condition, exact source and whether a hard failure overrides the score. Do not amend results or claim actual release readiness.",
+    "output": "Evidence-based evaluation interpretation.",
+    "restriction": "Use only verified scope and host permissions. Do not perform unapproved effects or make a live or completed claim from sample evidence.",
+    "next": "Resolve blocked evidence through approved workflow."
+  },
+  "U22": {
+    "title": "U22 Review final execution report",
+    "purpose": "Verify terminal proof before handover.",
+    "context": "Exact approved run, root and relevant file evidence.",
+    "entry": "Ordinary example chat message",
+    "text": "Story <Jira-key>, existing execution <exact ID>, canonical root <root>. Reconcile 17, 15, 16, actual Git/build evidence and the verified P18 checkpoint and 09. Distinguish completed reporting from success or interim disposition. Make no external changes.",
+    "output": "Verified outcome or explicit gaps.",
+    "restriction": "Use only verified scope and host permissions. Do not perform unapproved effects or make a live or completed claim from sample evidence.",
+    "next": "Prepare authorized local handover only."
+  },
+  "U23": {
+    "title": "U23 Stop or safely discontinue execution",
+    "purpose": "Request no further dispatch and preserve evidence.",
+    "context": "Exact approved run, root and relevant file evidence.",
+    "entry": "Ordinary example chat message",
+    "text": "Story <Jira-key>, existing execution <exact ID>, canonical root <root>. Stop dispatching new actions. Record only verifiable status, last generation and any unresolved effect if the ledger is trustworthy. Preserve existing work. If uncertain, report in chat and do not write suspect state.",
+    "output": "Latest defensible disposition and needed recovery.",
+    "restriction": "Use only verified scope and host permissions. Do not perform unapproved effects or make a live or completed claim from sample evidence.",
+    "next": "Do not retry before reconciliation; coordinate closure or approved resume."
+  }
+}

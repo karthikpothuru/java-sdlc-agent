@@ -1,0 +1,36 @@
+{
+  "stage": "D04",
+  "gate": "PASS",
+  "baseline_sha256": "8ae74f34ffcbd2f4ef6e3083edd27552d9ea83dfe338ff85c7b6900edf96a8d9",
+  "canonical": 112,
+  "companions": 7,
+  "optional_excluded": {
+    "PROJECT-STATUS.md": "Optional historical evidence contains a private repository reference.",
+    "docs/customer-api-sandbox-qualification.md": "Optional local guide contains workstation and tenant coordinates."
+  },
+  "chapters": 150,
+  "listings": 119,
+  "phases": 18,
+  "figures": 20,
+  "tables": 34,
+  "reference_matrices": 14,
+  "raw_equivalent_after_metadata_restoration": 119,
+  "normalized_equivalent": 119,
+  "relative_edges": 3988,
+  "linked_nodes": 369,
+  "missing_or_wrong_case_targets": 0,
+  "heading_candidates_to_review": [],
+  "unlisted_navigation_or_evidence_nodes": 250,
+  "drift": {
+    "Matched": 84,
+    "Divergent": 23,
+    "Missing": 5
+  },
+  "source_exclusion_requires_no_canonical_change": true,
+  "docx_sha256": "73e9e3144a3e7ec66d6846a7570940e2c8761f574d22ec0d7a61b7b35ada65f0",
+  "visual": "Pending approved renderer",
+  "D08_excerpt_label_correction": {
+    "corrected_labels": 18,
+    "previous_sha256": "8e01549e285923e63d0193836ad17d129314a6c61126a9aba0cdff4f62e0cc85"
+  }
+}

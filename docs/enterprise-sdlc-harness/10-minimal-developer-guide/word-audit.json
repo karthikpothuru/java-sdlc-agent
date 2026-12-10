@@ -1,0 +1,148 @@
+{
+  "sha256": "2a03dc6105020e019d6b49b949351da25ed525afc3bdb9dbf2bf08ff55a3871a",
+  "bytes": 560632,
+  "name": "D10-Minimal-Developer-Architecture-and-Reconstruction-Guide.docx",
+  "chapters": 14,
+  "figures": 9,
+  "tables": 35,
+  "exact_excerpts": 6,
+  "internal_links": 14,
+  "phase_ownership": [
+    {
+      "phase": "P01",
+      "role": ".github/agents/sdlc-orchestrator.agent.md",
+      "skills": [
+        ".github/skills/memory-management/SKILL.md",
+        ".github/skills/context-assembly/SKILL.md",
+        ".github/skills/checkpoint-management/SKILL.md"
+      ]
+    },
+    {
+      "phase": "P02",
+      "role": ".github/agents/requirements.agent.md",
+      "skills": [
+        ".github/skills/jira-integration/SKILL.md",
+        ".github/skills/jira-requirements/SKILL.md",
+        ".github/skills/requirements-analysis/SKILL.md"
+      ]
+    },
+    {
+      "phase": "P03",
+      "role": ".github/agents/code-analysis.agent.md",
+      "skills": [
+        ".github/skills/repository-analysis/SKILL.md",
+        ".github/skills/git-operations/SKILL.md"
+      ]
+    },
+    {
+      "phase": "P04",
+      "role": ".github/agents/code-analysis.agent.md",
+      "skills": [
+        ".github/skills/impact-analysis/SKILL.md"
+      ]
+    },
+    {
+      "phase": "P05",
+      "role": ".github/agents/architecture.agent.md",
+      "skills": [
+        ".github/skills/high-level-design/SKILL.md",
+        ".github/skills/low-level-design/SKILL.md"
+      ]
+    },
+    {
+      "phase": "P06",
+      "role": ".github/agents/architecture.agent.md",
+      "skills": [
+        ".github/skills/implementation-planning/SKILL.md"
+      ]
+    },
+    {
+      "phase": "P07",
+      "role": ".github/agents/testing.agent.md",
+      "skills": [
+        ".github/skills/junit-generation/SKILL.md"
+      ]
+    },
+    {
+      "phase": "P08",
+      "role": ".github/agents/sdlc-orchestrator.agent.md",
+      "skills": [
+        ".github/skills/memory-management/SKILL.md",
+        ".github/skills/context-assembly/SKILL.md",
+        ".github/skills/checkpoint-management/SKILL.md"
+      ]
+    },
+    {
+      "phase": "P09",
+      "role": ".github/agents/sdlc-orchestrator.agent.md",
+      "skills": [
+        ".github/skills/git-operations/SKILL.md"
+      ]
+    },
+    {
+      "phase": "P10",
+      "role": ".github/agents/development.agent.md",
+      "skills": [
+        ".github/skills/java-development/SKILL.md"
+      ]
+    },
+    {
+      "phase": "P11",
+      "role": ".github/agents/testing.agent.md",
+      "skills": [
+        ".github/skills/junit-generation/SKILL.md"
+      ]
+    },
+    {
+      "phase": "P12",
+      "role": ".github/agents/testing.agent.md",
+      "skills": [
+        ".github/skills/test-execution/SKILL.md"
+      ]
+    },
+    {
+      "phase": "P13",
+      "role": ".github/agents/development.agent.md",
+      "skills": [
+        ".github/skills/failure-analysis/SKILL.md",
+        ".github/skills/java-development/SKILL.md"
+      ]
+    },
+    {
+      "phase": "P14",
+      "role": ".github/agents/code-review.agent.md",
+      "skills": [
+        ".github/skills/code-review/SKILL.md"
+      ]
+    },
+    {
+      "phase": "P15",
+      "role": ".github/agents/security-review.agent.md",
+      "skills": [
+        ".github/skills/security-review/SKILL.md"
+      ]
+    },
+    {
+      "phase": "P16",
+      "role": ".github/agents/evaluation.agent.md",
+      "skills": [
+        ".github/skills/acceptance-validation/SKILL.md"
+      ]
+    },
+    {
+      "phase": "P17",
+      "role": ".github/agents/evaluation.agent.md",
+      "skills": [
+        ".github/skills/agent-evaluation/SKILL.md"
+      ]
+    },
+    {
+      "phase": "P18",
+      "role": ".github/agents/reporting.agent.md",
+      "skills": [
+        ".github/skills/execution-reporting/SKILL.md"
+      ]
+    }
+  ],
+  "baseline": "8ae74f34ffcbd2f4ef6e3083edd27552d9ea83dfe338ff85c7b6900edf96a8d9"
+}

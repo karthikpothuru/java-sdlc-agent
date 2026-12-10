@@ -1,0 +1,112 @@
+{
+  "enterprise": {
+    "title": "Enterprise deployment",
+    "flow": [
+      "Approved release, listings or functional specification",
+      "Protected staging, manifest and approved target merge",
+      "Managed workstation, IntelliJ Copilot Agent mode and scoped tools",
+      "Local Git and Java wrapper, official Jira MCP reads, protected artifacts"
+    ],
+    "note": "Separate client, identity, data and repository control owners."
+  },
+  "workstation": {
+    "title": "Managed workstation components",
+    "flow": [
+      "Windows and approved PowerShell",
+      "IntelliJ and approved Copilot plugin, entitlement and model",
+      "Git, application JDK and inspected wrapper",
+      "Protected local staging and ignored run storage"
+    ],
+    "note": "Application dependencies and database requirements are determined by the project."
+  },
+  "package": {
+    "title": "Approach A · Approved package",
+    "flow": [
+      "Obtain approved release and manifest",
+      "Verify bytes and baseline in isolated staging",
+      "Compare existing target instructions and conflicts",
+      "Apply owner-approved overlay and verify discovery"
+    ],
+    "note": "Hold installation on unresolved policy conflicts."
+  },
+  "source": {
+    "title": "Approach B · Source reconstruction",
+    "flow": [
+      "Open D04 source index and select listing",
+      "Restore exact path, UTF-8, line endings and whitespace",
+      "Compare raw and normalized checksums for 119 paths",
+      "Review overlay and verify client discovery"
+    ],
+    "note": "Normalized text equivalence and raw byte equivalence are separate checks."
+  },
+  "prompts": {
+    "title": "Approach C · Independent prompt reconstruction",
+    "flow": [
+      "Approve assistant, target and design access",
+      "RM00 coordinates R00–R20 foundation prompts",
+      "RP01–RP18 phase prompts, then RX01–RX22 cross-cutting prompts",
+      "Verify scope, contracts and behavioral outcomes"
+    ],
+    "note": "A structurally valid reconstruction needs separate native qualification."
+  },
+  "mcp": {
+    "title": "Jira MCP integration",
+    "flow": [
+      "Copilot Agent session selects official remote MCP",
+      "Verify connection and applicable profile before dispatch",
+      "Resolve exact approved resource and read exact issue",
+      "Persist selected revision and sanitized receipts locally"
+    ],
+    "note": "No Jira mutation under either governance profile."
+  },
+  "oauth": {
+    "title": "OAuth identity and consent",
+    "flow": [
+      "Client opens official provider browser flow",
+      "Use managed identity and MFA when required",
+      "Approve exact site and scope under policy",
+      "Verify effective identity and independently enforced access"
+    ],
+    "note": "Browser consent and a successful read do not prove write denial."
+  },
+  "git": {
+    "title": "Git workspace and branch",
+    "flow": [
+      "Open approved canonical root and aligned module",
+      "Verify approved ref/SHA and current observed status",
+      "Match approved branch and scoped ordinary or isolated path",
+      "Reconcile existing effect before permitted mutation"
+    ],
+    "note": "In normal operation P09 records exact intent, result and evidence."
+  },
+  "trust": {
+    "title": "Governance and trust boundaries",
+    "flow": [
+      "Business authorization and host consent checked separately",
+      "Actual root/tool/network scope enforced by managed environment",
+      "ENTERPRISE_STRICT or exact PERSONAL_SANDBOX policy binding",
+      "Protect and redact local artifacts"
+    ],
+    "note": "Instructions describe expected behavior; independently observe enforced controls."
+  },
+  "validation": {
+    "title": "Deployment validation gates",
+    "flow": [
+      "Static source, path, metadata and graph verification",
+      "Installed client and approved tool discovery checks",
+      "Simulated decisions and negative recovery cases",
+      "Separately approved native Jira-to-P18 qualification"
+    ],
+    "note": "Historical or simulated evidence does not establish current live performance."
+  },
+  "upgrade": {
+    "title": "Upgrade and rollback",
+    "flow": [
+      "Record approved prior package and installed overlay",
+      "Compare and test proposed version in isolated staging",
+      "Approve rollout or restore reviewed harness paths",
+      "Preserve artifact and application data, reverify actual client"
+    ],
+    "note": "Pause active runs and reconcile compatibility before resuming."
+  }
+}
